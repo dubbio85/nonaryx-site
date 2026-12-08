@@ -3,135 +3,92 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sudoku Nonaryx – Sudoku gratis per Android</title>
-<meta name="description" content="Sudoku Nonaryx: sudoku classico in cinque difficoltà, sfida del giorno, classifica mondiale, corso con le tecniche e sfide con gli amici. Gratis su Google Play.">
+<title data-en="Nonaryx – Games and tools in one ecosystem">Nonaryx – Giochi e strumenti in un unico ecosistema</title>
+<meta name="description" content="Nonaryx è un ecosistema in crescita: Sudoku Nonaryx per Android e Super Bot AI su Telegram.">
+<meta name="theme-color" content="#0d0f24">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Sudoku Nonaryx">
-<meta property="og:description" content="Sudoku classico, sfida del giorno e classifica mondiale. Gratis su Google Play.">
+<meta property="og:title" content="Nonaryx – Giochi e strumenti in un unico ecosistema">
+<meta property="og:description" content="Nonaryx è un ecosistema in crescita: Sudoku Nonaryx per Android e Super Bot AI su Telegram.">
 <meta property="og:image" content="https://nonaryx.it/icon-256.png">
 <meta property="og:url" content="https://nonaryx.it/">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Sudoku Nonaryx",
-  "operatingSystem": "Android",
-  "applicationCategory": "GameApplication",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.sudokupulse.app",
-  "image": "https://nonaryx.it/icon-256.png"
-}
-</script>
-<style>
-  :root { color-scheme: dark; --bg: #0d1022; --panel: #161a33; --fg: #e8eaf6; --muted: #9aa0c3; --faint: #6b7399; --link: #8fa2ff; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
-  main { max-width: 960px; margin: 0 auto; padding: 40px 20px 32px; }
-  .hero { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 40px; align-items: center; }
-  .icon { width: 96px; height: 96px; border-radius: 22px; display: block; }
-  h1 { font-size: clamp(30px, 6vw, 44px); margin: 18px 0 8px; line-height: 1.1; }
-  .lead { color: var(--muted); font-size: 18px; line-height: 1.5; margin: 0 0 22px; max-width: 34em; }
-  .badge { display: inline-block; }
-  .badge img { height: 80px; width: auto; display: block; margin-left: -12px; }
-  .note { color: var(--faint); font-size: 13px; margin: 4px 0 0; }
-  .slider { width: 100%; max-width: 250px; justify-self: end; margin: 0; }
-  .slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 28px; border: 6px solid #262c52; background: #262c52; }
-  .slides::-webkit-scrollbar { display: none; }
-  .slides img { flex: 0 0 100%; width: 100%; height: auto; scroll-snap-align: start; display: block; border-radius: 22px; }
-  .controls { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 10px; }
-  .controls button { cursor: pointer; border: 0; color: var(--fg); }
-  .arrow { width: 36px; height: 36px; border-radius: 50%; background: var(--panel); font-size: 20px; line-height: 1; }
-  .dots { display: flex; gap: 2px; }
-  .dots button { width: 16px; height: 24px; padding: 0; background: none; }
-  .dots button::before { content: ""; display: block; width: 8px; height: 8px; margin: 0 auto; border-radius: 50%; background: #3a4170; }
-  .dots button[aria-current="true"]::before { background: var(--link); }
-  ul.features { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  ul.features li { background: var(--panel); border-radius: 14px; padding: 16px; }
-  ul.features b { display: block; margin-bottom: 4px; }
-  ul.features span { color: var(--muted); font-size: 14px; line-height: 1.45; }
-  footer { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; }
-  footer a { color: var(--link); }
-  footer a.quiet { color: var(--faint); }
-  .en { color: var(--faint); font-size: 14px; margin: 18px 0 0; }
-  @media (max-width: 720px) {
-    .hero { grid-template-columns: minmax(0, 1fr); text-align: center; }
-    .icon { margin: 0 auto; }
-    .lead { margin-left: auto; margin-right: auto; }
-    .badge img { margin: 0 auto; }
-    .slider { justify-self: center; max-width: 220px; }
-    ul.features { grid-template-columns: minmax(0, 1fr); }
-  }
-</style>
+<link rel="stylesheet" href="/nonaryx.css">
 </head>
 <body>
-<main>
-  <section class="hero">
-    <div>
-      <img class="icon" src="/icon-256.png" width="96" height="96" alt="Icona di Sudoku Nonaryx">
-      <h1>Sudoku Nonaryx</h1>
-      <p class="lead">Il sudoku classico, in cinque difficoltà. Sfida del giorno, classifica mondiale, un corso con le tecniche dei campioni e sfide con gli amici. Si gioca anche senza connessione.</p>
-      <a class="badge" href="https://play.google.com/store/apps/details?id=com.sudokupulse.app&amp;utm_source=nonaryx.it&amp;utm_medium=badge">
-        <img alt="Disponibile su Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/it_badge_web_generic.png">
-      </a>
-      <p class="note">Gratis per Android.</p>
-      <p class="en">Classic sudoku in five difficulty levels, a daily challenge, a world leaderboard and challenges with friends. Free on Google Play.</p>
-    </div>
-    <figure class="slider" aria-roledescription="carosello" aria-label="Schermate di Sudoku Nonaryx">
-      <div class="slides">
-        <img src="/shots/partita.jpg" width="540" height="1050" alt="Una partita di Sudoku Nonaryx">
-        <img src="/shots/home.jpg" width="540" height="1050" loading="lazy" alt="La schermata iniziale con livello e sfide">
-        <img src="/shots/difficolta.jpg" width="540" height="1050" loading="lazy" alt="La scelta della difficoltà">
-        <img src="/shots/vittoria.jpg" width="540" height="1050" loading="lazy" alt="Il riepilogo di un sudoku completato">
-        <img src="/shots/classifica.jpg" width="540" height="1050" loading="lazy" alt="La classifica mondiale">
-        <img src="/shots/stanza.jpg" width="540" height="1050" loading="lazy" alt="La stanza con i giocatori online">
-        <img src="/shots/chat.jpg" width="540" height="1050" loading="lazy" alt="La chat tra amici">
-        <img src="/shots/corso.jpg" width="540" height="1050" loading="lazy" alt="Il corso a lezioni">
-      </div>
-      <div class="controls">
-        <button type="button" class="arrow" data-step="-1" aria-label="Schermata precedente">‹</button>
-        <div class="dots"></div>
-        <button type="button" class="arrow" data-step="1" aria-label="Schermata successiva">›</button>
-      </div>
-    </figure>
-  </section>
+<a class="skip" href="#main">Salta al contenuto</a>
+<header class="nx-top"><div class="wrap">
+  <a class="nx-brand" href="/" aria-label="Nonaryx, pagina iniziale"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="8" height="8" rx="2.5" fill="#fbbf24"/><rect x="11" y="1" width="8" height="8" rx="2.5" fill="#f59e0b"/><rect x="21" y="1" width="8" height="8" rx="2.5" fill="#ec4899"/><rect x="1" y="11" width="8" height="8" rx="2.5" fill="#f472b6"/><rect x="11" y="11" width="8" height="8" rx="2.5" fill="#ec4899"/><rect x="21" y="11" width="8" height="8" rx="2.5" fill="#8b5cf6"/><rect x="1" y="21" width="8" height="8" rx="2.5" fill="#8b5cf6"/><rect x="11" y="21" width="8" height="8" rx="2.5" fill="#6366f1"/><rect x="21" y="21" width="8" height="8" rx="2.5" fill="#22d3ee"/></svg>Nonaryx</a>
+  <nav class="nx-nav" aria-label="App Nonaryx"><a href="/sudoku/">Sudoku</a><a href="/bot/">Bot AI</a><button type="button" id="nx-lang" hidden>EN</button></nav>
+</div></header>
+<main id="main" class="wrap">
+<section aria-labelledby="h">
+  <p class="eyebrow" data-en="The Nonaryx ecosystem">L'ecosistema Nonaryx</p>
+  <h1 id="h"><span data-en="A world of apps">Un mondo di app</span> <span class="gradient" data-en="that keeps growing.">che sta crescendo.</span></h1>
+  <p class="lead" data-en="Games to train your mind and AI tools to create with. Different apps, one home.">Giochi per allenare la testa e strumenti di intelligenza artificiale per creare. App diverse, la stessa casa.</p>
+  <div class="actions"><a class="btn" href="#app" data-en="See the apps">Scopri le app</a></div>
+</section>
 
-  <ul class="features">
-    <li><b>Sfida del giorno</b><span>La stessa griglia per tutti: confronta il tuo tempo con giocatori di tutto il mondo.</span></li>
-    <li><b>Classifiche</b><span>Per difficoltà, per giorno, settimana e mese, e una classifica a punti con tutte le partite.</span></li>
-    <li><b>Corso a lezioni</b><span>Dalle regole all'X-Wing, con esercizi su griglie vere ed esame finale.</span></li>
-    <li><b>Amici e sfide</b><span>Aggiungi amici, scriviti in chat e sfidatevi sulla stessa griglia.</span></li>
+<section id="app" aria-labelledby="h-app">
+  <h2 id="h-app" data-en="Choose where to start">Scegli da dove entrare</h2>
+  <div class="apps">
+    <article class="app sudoku">
+      <div class="app-art"><figure class="slider" aria-roledescription="carosello" aria-label="Schermate di Sudoku Nonaryx">
+<div class="slides">
+<img src="/shots/partita.jpg" width="540" height="1050" alt="Una partita di Sudoku Nonaryx" data-en-alt="A game of Sudoku Nonaryx">
+<img src="/shots/home.jpg" width="540" height="1050" loading="lazy" alt="La schermata iniziale con livello e sfide" data-en-alt="The start screen with level and challenges">
+<img src="/shots/difficolta.jpg" width="540" height="1050" loading="lazy" alt="La scelta della difficoltà" data-en-alt="Choosing the difficulty">
+<img src="/shots/vittoria.jpg" width="540" height="1050" loading="lazy" alt="Il riepilogo di un sudoku completato" data-en-alt="Summary of a completed sudoku">
+<img src="/shots/classifica.jpg" width="540" height="1050" loading="lazy" alt="La classifica mondiale" data-en-alt="The world leaderboard">
+<img src="/shots/stanza.jpg" width="540" height="1050" loading="lazy" alt="La stanza con i giocatori online" data-en-alt="The room with online players">
+<img src="/shots/chat.jpg" width="540" height="1050" loading="lazy" alt="La chat tra amici" data-en-alt="Chat between friends">
+<img src="/shots/corso.jpg" width="540" height="1050" loading="lazy" alt="Il corso a lezioni" data-en-alt="The lessons course">
+</div>
+<div class="controls">
+<button type="button" class="arrow" data-step="-1" aria-label="Schermata precedente">‹</button>
+<div class="dots"></div>
+<button type="button" class="arrow" data-step="1" aria-label="Schermata successiva">›</button>
+</div>
+</figure></div>
+      <div class="app-body">
+        <span class="status" data-en="On Google Play">Su Google Play</span>
+        <h3>Sudoku Nonaryx</h3>
+        <p data-en="Five difficulty levels, a daily challenge, a world leaderboard and duels with friends. Free for Android.">Cinque difficoltà, sfida del giorno, classifica mondiale e sfide con gli amici. Gratis per Android.</p>
+        <div class="actions"><a class="btn sudoku" href="https://play.google.com/store/apps/details?id=com.sudokupulse.app&amp;utm_source=nonaryx.it&amp;utm_medium=badge" data-en="Get it from the Play Store">Scarica dal Play Store</a></div>
+        <p style="margin:14px 0 0;font-size:14px;text-align:center"><a href="/sudoku/" data-en="Learn more">Scopri di più</a></p>
+      </div>
+    </article>
+    <article class="app bot">
+      <div class="app-art"><div class="phone mock" aria-hidden="true"><b class="t" data-en="What will you create?">Cosa vuoi creare?</b><div><span style="--c:#7c3aed"><i>🎵</i><em style="font-style:normal" data-en="Music">Musica</em></span><span style="--c:#db2777"><i>🖼️</i><em style="font-style:normal" data-en="Photos">Foto</em></span><span style="--c:#c2410c"><i>🎬</i><em style="font-style:normal" data-en="Video">Video</em></span><span style="--c:#0e7490"><i>🎙️</i><em style="font-style:normal" data-en="Audio">Audio</em></span><span style="--c:#15803d"><i>📄</i><em style="font-style:normal" data-en="Files">File</em></span><span style="--c:#4338ca"><i>💬</i><em style="font-style:normal" data-en="Chat">Chat</em></span></div></div></div>
+      <div class="app-body">
+        <span class="status" data-en="On Telegram">Su Telegram</span>
+        <h3>Super Bot AI</h3>
+        <p data-en="Music, images, video, voice, documents and AI chat, right inside Telegram.">Musica, immagini, video, voce, documenti e chat con l'intelligenza artificiale, dentro Telegram.</p>
+        <div class="actions"><a class="btn bot" href="/bot/" data-en="Explore the AI Bot">Scopri il Bot AI</a><a class="btn ghost" href="https://t.me/IA_center_bot" data-en="Open in Telegram">Apri su Telegram</a></div>
+      </div>
+    </article>
+  </div>
+  <div class="next"><strong data-en="More on the way">Altro in arrivo</strong><span data-en="Nonaryx is still growing: new apps will show up here.">Nonaryx è in fase di crescita: le nuove app compariranno qui.</span></div>
+</section>
+
+<section aria-labelledby="h-why">
+  <h2 id="h-why" data-en="What ties them together">Cosa le tiene insieme</h2>
+  <ul class="grid">
+    <li class="card"><span class="ico" aria-hidden="true">👋</span><h3 data-en="Easy to use">Facili da usare</h3><p data-en="Explained step by step, built for beginners too.">Spiegate passo passo, pensate anche per chi comincia adesso.</p></li>
+    <li class="card"><span class="ico" aria-hidden="true">📱</span><h3 data-en="On your phone">Nel telefono</h3><p data-en="Designed for the small screen, where you actually use them.">Nate per lo schermo piccolo, dove si usano davvero.</p></li>
+    <li class="card"><span class="ico" aria-hidden="true">🌱</span><h3 data-en="Growing">In crescita</h3><p data-en="New features arrive over time, including ideas from the people who use them.">Funzioni nuove si aggiungono con il tempo, anche dalle idee di chi le usa.</p></li>
   </ul>
-
-  <footer>
-    <a href="/classifica/">🏆 Classifica mondiale</a>
-    <a href="/regole.html">Regole del sudoku</a>
-    <a class="quiet" href="/privacy.html">Privacy policy</a>
-    <span class="quiet" style="color:var(--faint)">Google Play e il logo di Google Play sono marchi di Google LLC.</span>
-  </footer>
+</section>
 </main>
-<script>
-(() => {
-  const box = document.querySelector('.slider'), track = box.querySelector('.slides'), dots = box.querySelector('.dots');
-  const count = track.children.length;
-  const current = () => Math.round(track.scrollLeft / track.clientWidth);
-  const go = i => track.scrollTo({ left: ((i + count) % count) * track.clientWidth, behavior: 'smooth' });
-  const mark = () => [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === current()));
-  for (let i = 0; i < count; i++) {
-    const d = document.createElement('button');
-    d.type = 'button'; d.setAttribute('aria-label', 'Schermata ' + (i + 1)); d.onclick = () => { stop(); go(i); };
-    dots.appendChild(d);
-  }
-  box.querySelectorAll('[data-step]').forEach(b => b.onclick = () => { stop(); go(current() + Number(b.dataset.step)); });
-  track.addEventListener('scroll', mark, { passive: true });
-  mark();
-  // scorre da solo finché il visitatore non lo tocca
-  let timer = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : setInterval(() => go(current() + 1), 3500);
-  function stop() { clearInterval(timer); }
-  track.addEventListener('pointerdown', stop);
-  track.addEventListener('wheel', stop, { passive: true });
-})();
-</script>
+<footer class="nx-foot"><div class="wrap">
+  <a href="/" data-en="Nonaryx home">Home Nonaryx</a>
+  <a href="/sudoku/" data-en="Sudoku">Sudoku</a>
+  <a href="/bot/" data-en="AI Bot">Bot AI</a>
+  <a href="/classifica/" data-en="Sudoku leaderboard">Classifica Sudoku</a>
+  <a href="/regole.html" data-en="Community rules">Regole della community</a>
+  <a href="/privacy.html" data-en="Sudoku privacy policy">Privacy del Sudoku</a>
+  <small data-en="Google Play and the Google Play logo are trademarks of Google LLC.">Google Play e il logo di Google Play sono marchi di Google LLC.</small>
+</div></footer>
+<script src="/nonaryx.js"></script>
 </body>
 </html>

@@ -1,0 +1,121 @@
+/* Stile comune a tutto l'ecosistema Nonaryx: sito, Sudoku e Bot AI. */
+:root {
+  color-scheme: dark;
+  --bg: #0d0f24; --surface: #171a38; --surface-2: #20244a; --line: #333970;
+  --fg: #f5f6ff; --muted: #bdc1e8; --link: #a9bbff;
+  --sudoku: #7c9cff; --bot: #e879f9;
+  --brand: linear-gradient(90deg, #fbbf24, #ec4899, #8b5cf6, #22d3ee);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; color: var(--fg); line-height: 1.55;
+  font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background:
+    radial-gradient(800px 500px at 100% -10%, #8b5cf640, transparent),
+    radial-gradient(700px 500px at -15% 25%, #06b6d42e, transparent),
+    var(--bg);
+}
+a { color: var(--link); }
+img { max-width: 100%; }
+:focus-visible { outline: 3px solid #22d3ee; outline-offset: 3px; border-radius: 6px; }
+.skip { position: absolute; left: -9999px; top: 8px; background: #fff; color: #0d0f24; padding: 10px 16px; border-radius: 10px; font-weight: 700; z-index: 20; }
+.skip:focus { left: 8px; }
+
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+/* barra in alto, uguale ovunque */
+.nx-top { position: sticky; top: 0; z-index: 10; background: #0d0f24e6; backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.nx-top .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding-top: 10px; padding-bottom: 10px; }
+.nx-brand { display: flex; align-items: center; gap: 10px; color: var(--fg); text-decoration: none; font-weight: 900; font-size: 19px; letter-spacing: .02em; }
+.nx-brand svg { width: 28px; height: 28px; flex: none; }
+.nx-nav { display: flex; align-items: center; gap: 4px; }
+.nx-nav a, .nx-nav button {
+  color: var(--muted); text-decoration: none; font: 700 15px/1 inherit; background: none; border: 0;
+  padding: 13px 12px; border-radius: 12px; cursor: pointer;
+}
+.nx-nav a:hover, .nx-nav button:hover { color: var(--fg); background: var(--surface); }
+.nx-nav a[aria-current="page"] { color: var(--fg); background: var(--surface-2); }
+
+h1 { font-size: clamp(34px, 7vw, 60px); line-height: 1.06; margin: 0 0 16px; letter-spacing: -.02em; text-wrap: balance; }
+h2 { font-size: clamp(24px, 4vw, 32px); line-height: 1.2; margin: 0 0 10px; text-wrap: balance; }
+h3 { font-size: 19px; margin: 0 0 6px; }
+.gradient { background: var(--brand); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lead { color: var(--muted); font-size: clamp(18px, 2.6vw, 21px); margin: 0 0 26px; max-width: 36em; }
+.eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: 13px; font-weight: 800; color: var(--muted); margin: 0 0 12px; }
+section { padding: 56px 0 0; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 12px 24px;
+  border-radius: 16px; font-weight: 800; text-decoration: none; color: #0d0f24; background: #fff; border: 2px solid transparent;
+}
+.btn:hover { filter: brightness(.93); }
+.btn.ghost { background: transparent; color: var(--fg); border-color: var(--line); }
+.btn.ghost:hover { border-color: var(--fg); }
+.btn.sudoku { background: var(--sudoku); }
+.btn.bot { background: var(--bot); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); margin-top: 24px; padding: 0; list-style: none; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 22px; }
+.card p { color: var(--muted); margin: 0; font-size: 16px; }
+.card .ico { font-size: 30px; display: block; margin-bottom: 8px; }
+
+/* le due app, ognuna col suo colore */
+.apps { display: grid; gap: 22px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 26px; }
+.app { display: flex; flex-direction: column; overflow: hidden; border-radius: 28px; border: 1px solid var(--line); background: var(--surface); }
+.app-art { height: 500px; display: flex; justify-content: center; align-items: flex-start; padding-top: 28px; overflow: hidden; }
+.app.sudoku .app-art { background: linear-gradient(160deg, #3b57c9, #1a2050); }
+.app.bot .app-art { background: linear-gradient(160deg, #a31fb4, #2a1558); }
+.app-body { padding: 24px; display: flex; flex-direction: column; flex: 1; }
+.app-body p { color: var(--muted); margin: 0 0 20px; }
+.app-body .actions { margin-top: auto; }
+.status { align-self: flex-start; font-size: 13px; font-weight: 800; border: 1px solid var(--line); border-radius: 99px; padding: 4px 12px; margin-bottom: 12px; }
+
+.phone { width: 220px; border-radius: 30px; border: 7px solid #0b0d1e; box-shadow: 0 24px 60px #0009; display: block; background: #14102b; }
+img.phone { height: auto; }
+/* schermate del Sudoku a scorrimento */
+.slider { width: 100%; max-width: 220px; margin: 0; }
+.slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 30px; border: 7px solid #0b0d1e; background: #0b0d1e; box-shadow: 0 24px 60px #0009; }
+.slides::-webkit-scrollbar { display: none; }
+.slides img { flex: 0 0 100%; width: 100%; height: auto; scroll-snap-align: start; display: block; border-radius: 23px; }
+.controls { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 10px; }
+.controls button { cursor: pointer; border: 0; color: var(--fg); }
+.arrow { flex: none; width: 34px; height: 34px; border-radius: 50%; background: #0d0f24b3; font-size: 20px; line-height: 1; }
+.dots { display: flex; }
+.dots button { width: 16px; height: 24px; padding: 0; background: none; }
+.dots button::before { content: ""; display: block; width: 8px; height: 8px; margin: 0 auto; border-radius: 50%; background: #ffffff55; }
+.dots button[aria-current="true"]::before { background: #fff; }
+
+/* anteprima disegnata della web app del bot */
+.mock { padding: 14px 12px 40px; }
+.mock b.t { display: block; font-size: 16px; margin: 4px 2px 12px; }
+.mock div { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.mock span { border-radius: 16px; padding: 12px 10px; min-height: 84px; font-size: 13px; font-weight: 800; line-height: 1.25; background: var(--c); }
+.mock i { display: block; font-style: normal; font-size: 26px; margin-bottom: 4px; }
+
+.next { margin-top: 22px; border: 2px dashed var(--line); border-radius: 22px; padding: 22px; text-align: center; color: var(--muted); }
+.next strong { color: var(--fg); display: block; font-size: 19px; margin-bottom: 4px; }
+
+.split { display: grid; gap: 40px; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+
+.steps { counter-reset: s; }
+.steps li { counter-increment: s; }
+.steps li::before {
+  content: counter(s); display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%;
+  font-weight: 900; color: #0d0f24; background: #fff; margin-bottom: 10px;
+}
+
+footer.nx-foot { margin-top: 72px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
+footer.nx-foot .wrap { padding-top: 24px; padding-bottom: 32px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+footer.nx-foot a { display: inline-block; padding: 4px 0; }
+footer.nx-foot small { flex-basis: 100%; font-size: 13px; }
+
+@media (max-width: 760px) {
+  .apps, .split { grid-template-columns: minmax(0, 1fr); }
+  .split { justify-items: center; }
+  section { padding-top: 40px; }
+  .actions .btn { flex: 1 1 100%; }
+  .nx-nav a, .nx-nav button { padding: 12px 9px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

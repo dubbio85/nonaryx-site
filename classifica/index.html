@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sudoku Nonaryx — Classifica mondiale</title>
+<link rel="stylesheet" href="/nonaryx.css">
 <style>
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
   body {
-    margin: 0; min-height: 100vh;
-    background: #0d1022; color: #e8eaf6;
+    margin: 0; background: #0d1022; color: #e8eaf6;
     font-family: system-ui, -apple-system, sans-serif;
-    padding: 24px;
+    padding: 0 0 24px;
   }
-  .wrap { max-width: 560px; margin: 0 auto; }
+  body > div.wrap { max-width: 560px; padding-top: 24px; }
   header { text-align: center; margin-bottom: 20px; }
   .logo { font-size: 40px; }
   h1 { font-size: 22px; margin: 6px 0 4px; }
@@ -41,7 +41,12 @@
 </style>
 </head>
 <body>
-<div class="wrap">
+<a class="skip" href="#main">Salta al contenuto</a>
+<header class="nx-top"><div class="wrap">
+  <a class="nx-brand" href="/" aria-label="Nonaryx, pagina iniziale"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="8" height="8" rx="2.5" fill="#fbbf24"/><rect x="11" y="1" width="8" height="8" rx="2.5" fill="#f59e0b"/><rect x="21" y="1" width="8" height="8" rx="2.5" fill="#ec4899"/><rect x="1" y="11" width="8" height="8" rx="2.5" fill="#f472b6"/><rect x="11" y="11" width="8" height="8" rx="2.5" fill="#ec4899"/><rect x="21" y="11" width="8" height="8" rx="2.5" fill="#8b5cf6"/><rect x="1" y="21" width="8" height="8" rx="2.5" fill="#8b5cf6"/><rect x="11" y="21" width="8" height="8" rx="2.5" fill="#6366f1"/><rect x="21" y="21" width="8" height="8" rx="2.5" fill="#22d3ee"/></svg>Nonaryx</a>
+  <nav class="nx-nav" aria-label="App Nonaryx"><a href="/sudoku/" aria-current="page">Sudoku</a><a href="/bot/">Bot AI</a></nav>
+</div></header>
+<div class="wrap" id="main">
   <header>
     <div class="logo">🧩</div>
     <h1>Sudoku Nonaryx</h1>
