@@ -151,3 +151,8 @@ footer.nx-foot small { flex-basis: 100%; font-size: 13px; }
 .alt a { color: var(--muted); font-size: 15px; font-weight: 600; text-decoration: none; padding: 6px 2px; }
 .alt a::after { content: " \203A"; opacity: .7; }
 .alt a:hover, .alt a:focus-visible { color: var(--fg); }
+
+/* il pulsante Telegram ha i colori di Telegram */
+.btn.tgbtn { background: #229ED9; color: #fff; border-color: #229ED9; }
+.btn.tgbtn:hover, .btn.tgbtn:focus-visible { background: #1b8bc2; border-color: #1b8bc2; filter: none; }
+.btn.tgbtn .tg { color: #fff; }
