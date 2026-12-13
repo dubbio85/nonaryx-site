@@ -111,11 +111,23 @@ footer.nx-foot .wrap { padding-top: 24px; padding-bottom: 32px; display: flex; f
 footer.nx-foot a { display: inline-block; padding: 4px 0; }
 footer.nx-foot small { flex-basis: 100%; font-size: 13px; }
 
+
+/* schermate grandi e cliccabili, due pulsanti affiancati */
+.app-art { height: auto; padding: 32px 0 0; }
+.slider { max-width: 280px; }
+.app-art .phone { width: 280px; }
+.slides a, .app-art a.shot { display: block; flex: 0 0 100%; scroll-snap-align: start; border-radius: 23px; }
+.app-art a.shot { flex: none; border-radius: 30px; transition: transform .2s; }
+.app-art a.shot:hover, .app-art a.shot:focus-visible { transform: translateY(-4px); }
+.slides a img { flex: none; }
+.actions.two { flex-wrap: nowrap; align-items: stretch; }
+.actions.two .btn { flex: 1 1 0; min-width: 0; justify-content: center; text-align: center; }
+
 @media (max-width: 760px) {
   .apps, .split { grid-template-columns: minmax(0, 1fr); }
   .split { justify-items: center; }
   section { padding-top: 40px; }
-  .actions .btn { flex: 1 1 100%; }
+  .actions:not(.two) .btn { flex: 1 1 100%; }
   .nx-nav a, .nx-nav button { padding: 12px 9px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
