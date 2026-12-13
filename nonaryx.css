@@ -156,3 +156,12 @@ footer.nx-foot small { flex-basis: 100%; font-size: 13px; }
 .btn.tgbtn { background: #229ED9; color: #fff; border-color: #229ED9; }
 .btn.tgbtn:hover, .btn.tgbtn:focus-visible { background: #1b8bc2; border-color: #1b8bc2; filter: none; }
 .btn.tgbtn .tg { color: #fff; }
+
+/* secondo pulsante delle schede: contorno, icona, stessa altezza di quello principale */
+.app-body .actions { gap: 12px; }
+.btn.webbtn { gap: 10px; font-weight: 700; background: #ffffff0d; color: var(--fg); border: 1.5px solid #ffffff38; }
+.btn.webbtn .ic { flex: none; opacity: .9; }
+.btn.webbtn:hover, .btn.webbtn:focus-visible { background: #ffffff1c; border-color: #ffffff66; filter: none; }
+.hint { margin: -2px 0 0; text-align: center; font-size: 14px; color: var(--muted); }
+.app-body .actions .hint { margin: -4px 0 0; }
+.app-body .actions .btn, .app-body .actions .gp { flex: 0 0 auto; }
