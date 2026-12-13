@@ -131,3 +131,23 @@ footer.nx-foot small { flex-basis: 100%; font-size: 13px; }
   .nx-nav a, .nx-nav button { padding: 12px 9px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* pulsante ufficiale Google Play: il disegno ha un margine trasparente, quindi si ingrandisce un po' */
+.gp { display: flex; align-items: center; justify-content: center; flex: 1 1 0; min-width: 0; }
+.gp img { height: 68px; width: auto; max-width: 100%; display: block; }
+.actions.two .gp { margin: -8px 0; }
+.actions:not(.two) .gp { flex: 0 0 auto; margin: -8px 0; }
+
+.tgbtn { gap: 10px; }
+.tgbtn .tg { flex: none; }
+.nologin { margin: -2px 0 2px; text-align: center; font-size: 14px; color: var(--muted); }
+
+/* fondo delle schede: pulsante principale a tutta larghezza, sotto due collegamenti discreti */
+.app-body .actions { display: flex; flex-direction: column; gap: 0; }
+.app-body .actions .btn, .app-body .actions .gp { width: 100%; box-sizing: border-box; }
+.app-body .actions .btn { min-height: 56px; border-radius: 16px; font-size: 17px; }
+.app-body .actions .gp { justify-content: center; }
+.alt { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 26px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.alt a { color: var(--muted); font-size: 15px; font-weight: 600; text-decoration: none; padding: 6px 2px; }
+.alt a::after { content: " \203A"; opacity: .7; }
+.alt a:hover, .alt a:focus-visible { color: var(--fg); }

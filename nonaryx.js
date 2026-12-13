@@ -12,6 +12,7 @@
     var en = lang === 'en';
     els.forEach(function (e) { e.textContent = en ? e.dataset.en : e.dataset.it; });
     alts.forEach(function (e) { e.alt = en ? e.dataset.enAlt : e.dataset.itAlt; });
+    document.querySelectorAll('[data-en-src]').forEach(function (e) { if (!e.dataset.itSrc) e.dataset.itSrc = e.getAttribute('src'); e.setAttribute('src', en ? e.dataset.enSrc : e.dataset.itSrc); });
     document.documentElement.lang = lang;
     button.textContent = en ? 'IT' : 'EN';
     button.setAttribute('aria-label', en ? 'Passa all\u2019italiano' : 'Switch to English');
