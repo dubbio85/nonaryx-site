@@ -165,3 +165,8 @@ footer.nx-foot small { flex-basis: 100%; font-size: 13px; }
 .hint { margin: -2px 0 0; text-align: center; font-size: 14px; color: var(--muted); }
 .app-body .actions .hint { margin: -4px 0 0; }
 .app-body .actions .btn, .app-body .actions .gp { flex: 0 0 auto; }
+
+/* secondo pulsante ben visibile: bianco pieno, testo scuro */
+.btn.webbtn { background: #f3f4ff; color: #121338; border: 2px solid #ffffff; font-weight: 800; box-shadow: 0 6px 18px #0006; }
+.btn.webbtn .ic { opacity: 1; color: #3b3fd6; }
+.btn.webbtn:hover, .btn.webbtn:focus-visible { background: #ffffff; border-color: #ffffff; filter: none; transform: translateY(-1px); }
