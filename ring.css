@@ -1,0 +1,20 @@
+/* telefoni che girano (pagina Sudoku) */
+.rstage{overflow:hidden;text-align:center;perspective:1100px;padding:8px 0 4px;user-select:none;-webkit-user-select:none;touch-action:pan-y;cursor:grab}
+.rstage:active{cursor:grabbing}
+.ring{position:relative;width:min(210px,52vw);aspect-ratio:540/1050;margin:34px auto 22px;transform-style:preserve-3d;will-change:transform}
+.rph{position:absolute;inset:0;display:block;transform-style:preserve-3d;-webkit-tap-highlight-color:transparent}
+.rph img{width:100%;height:100%;object-fit:cover;display:block;border-radius:26px;border:3px solid #6d5fd0;background:#14102b;box-shadow:0 22px 50px #0009,0 0 40px #7c9cff33;backface-visibility:hidden;-webkit-backface-visibility:hidden;pointer-events:none;transition:filter .4s}
+.rph:not(.front) img{filter:brightness(.78)}
+.rctl{display:flex;align-items:center;justify-content:center;gap:14px}
+.rctl button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--fg);font-size:24px;cursor:pointer}
+.rdots{display:flex;gap:7px}.rdots i{width:8px;height:8px;border-radius:99px;background:#ffffff33;cursor:pointer;transition:width .3s}
+.rdots i.on{width:24px;background:linear-gradient(90deg,#7c9cff,#e879f9)}
+.rstage small{display:block;margin-top:10px;color:var(--muted)}
+/* elenco funzioni */
+.fgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px;margin-top:24px}
+.fg{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:22px;scroll-margin-top:90px}
+.fg h3{margin:0 0 14px;font-size:21px;display:flex;align-items:center;gap:10px}.fg h3 span{font-size:28px}.fg h3 i{font-style:normal}
+.fg ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fg li{color:var(--muted);font-size:16px;line-height:1.5}.fg li b{display:block;color:var(--fg);font-size:16.5px}
+.fg:target{border-color:var(--sudoku);box-shadow:0 0 0 2px #7c9cff55}
+@media (prefers-reduced-motion:reduce){.rph img{transition:none}}
