@@ -36,6 +36,7 @@
   <p class="sub" id="subtitle">Hai ricevuto una sfida!</p>
 
   <a class="primary" id="openApp" href="#" hidden>Accetta la sfida</a>
+  <a class="primary" id="playWeb" href="/sudoku/app/" style="background:#7c3aed" hidden>Gioca nel browser</a>
   <a class="primary" id="playStore" href="https://play.google.com/store/apps/details?id=com.sudokupulse.app" style="background:#0f9d58">Scarica dal Play Store</a>
 
   <div class="steps" id="steps"></div>
@@ -86,6 +87,8 @@
   var openApp = document.getElementById('openApp');
   var playStore = document.getElementById('playStore');
   var steps = document.getElementById('steps');
+  var playWeb = document.getElementById('playWeb');
+  playWeb.textContent = it ? 'Gioca nel browser' : 'Play in the browser';
 
   openApp.textContent = it ? 'Accetta la sfida' : 'Accept this challenge';
   playStore.textContent = it ? 'Scarica dal Play Store' : 'Get it on Google Play';
@@ -118,9 +121,10 @@
         + 'S.browser_fallback_url=' + encodeURIComponent('https://play.google.com/store/apps/details?id=com.sudokupulse.app')
         + ';end';
       openApp.setAttribute('href', isAndroid ? intentUrl : deep);
+      if (code) { playWeb.setAttribute('href', '/sudoku/app/?code=' + encodeURIComponent(code)); playWeb.hidden = false; }
       steps.textContent = it
-        ? 'Se non hai ancora l\'app, scaricala dal Play Store per accettare la sfida.'
-        : 'If you do not have the app yet, get it from Google Play to accept the challenge.';
+        ? 'Non hai l\'app? Puoi accettare la sfida direttamente nel browser, oppure scaricare l\'app dal Play Store.'
+        : 'No app? You can accept the challenge right in your browser, or get the app from Google Play.';
     })
     .catch(function () {
       subtitle.textContent = it ? 'Link non valido o scaduto' : 'Invalid or expired link';

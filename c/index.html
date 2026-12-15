@@ -40,6 +40,7 @@
 
   <a class="primary" id="openApp" href="#">Accetta la sfida</a>
   <a class="primary" id="playStore" href="https://play.google.com/store/apps/details?id=com.sudokupulse.app" style="background:#0f9d58">Scarica dal Play Store</a>
+  <a class="primary" id="playWeb" href="/sudoku/app/" style="background:#7c3aed" hidden>Gioca nel browser</a>
   <button class="secondary" id="copyBtn" hidden>Copia il codice</button>
 
   <div class="steps" id="steps"></div>
@@ -59,9 +60,12 @@
   document.getElementById('openApp').textContent = it ? 'Accetta la sfida' : 'Accept this challenge';
   document.getElementById('playStore').textContent = it ? 'Scarica dal Play Store' : 'Get it on Google Play';
   copyButton.textContent = it ? 'Copia il codice' : 'Copy the code';
+  var web = document.getElementById('playWeb');
+  web.textContent = it ? 'Gioca nel browser' : 'Play in the browser';
+  if (code) { web.setAttribute('href', '/sudoku/app/?code=' + encodeURIComponent(code)); web.hidden = false; }
   document.getElementById('steps').innerHTML = it
-    ? 'Se non hai ancora l\'app, scaricala dal Play Store per accettare la sfida.'
-    : 'If you do not have the app yet, get it from Google Play to accept the challenge.';
+    ? 'Non hai l\'app? Puoi accettare la sfida direttamente nel browser, oppure scaricare l\'app dal Play Store.'
+    : 'No app? You can accept the challenge right in your browser, or get the app from Google Play.';
 
   var intentUrl = 'intent://challenge?code=' + encodeURIComponent(code)
     + '#Intent;scheme=sudokupulse;package=com.sudokupulse.app;'
