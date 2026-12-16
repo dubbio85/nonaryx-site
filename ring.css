@@ -64,3 +64,7 @@
 .fg:target{border-color:var(--sudoku);box-shadow:0 0 0 2px #7c9cff55}
 @media (prefers-reduced-motion:reduce){.rph img{transition:none}}
 body{overflow-x:clip}
+
+/* frecce e pallini sempre sopra ai telefoni 3D (la prospettiva li ingrandisce sopra i comandi) */
+.l-rctl,.l-rdots,.l-hint{position:relative;z-index:30}
+.l-ringbox{overflow:visible}.l-ring{z-index:1}
