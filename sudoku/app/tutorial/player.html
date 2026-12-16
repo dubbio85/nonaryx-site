@@ -145,7 +145,7 @@ function show(i){cur=i;const sc=SC[i];document.querySelectorAll('.sc').forEach(e
  
  aud.src=meta[i].a;aud.play().catch(()=>{});}
 aud.onended=()=>{if(cur<meta.length-1)show(cur+1);else{playing=false;$('#pl').textContent='▶ Rivedi'}};
-$('#howRoom').onclick=e=>{e.stopPropagation();$('#tut').classList.add('on')};
+$('#howRoom').onclick=e=>{e.stopPropagation();$('#tut').classList.add('on');setTimeout(()=>{if(!playing)$('#pl').click()},350)};
 $('#tx').onclick=()=>{$('#tut').classList.remove('on');aud.pause();playing=false;$('#pl').textContent='▶ Avvia'};
 $('#pl').onclick=()=>{if(!meta.length)return;if(!playing){playing=true;$('#pl').textContent='⏸ Pausa';if(cur<0||cur>=meta.length-1&&aud.ended)show(0);else aud.play()}else{playing=false;aud.pause();$('#pl').textContent='▶ Continua'}};
 $('#rs').onclick=()=>{playing=true;$('#pl').textContent='⏸ Pausa';show(0)};
@@ -161,7 +161,7 @@ function show2(i){c2=i;$('#sb2').textContent=m2[i].t;$('#pg2').style.width=((i+1
  const y=ks.length?Math.max(0,$('#sr_'+ks[0]).offsetTop-70):0;sl.style.transform='translateY(-'+y+'px)';
  a2.src=m2[i].a;a2.play().catch(()=>{});}
 a2.onended=()=>{if(c2<m2.length-1)show2(c2+1);else{p2=false;$('#pl2').textContent='▶ Rivedi'}};
-$('#howSet').onclick=()=>$('#tut2').classList.add('on');
+$('#howSet').onclick=()=>{$('#tut2').classList.add('on');setTimeout(()=>{if(!p2)$('#pl2').click()},350)};
 $('#tx2').onclick=()=>{$('#tut2').classList.remove('on');a2.pause();p2=false;$('#pl2').textContent='▶ Avvia'};
 $('#pl2').onclick=()=>{if(!m2.length)return;if(!p2){p2=true;$('#pl2').textContent='⏸ Pausa';if(c2<0||(c2>=m2.length-1&&a2.ended))show2(0);else a2.play()}else{p2=false;a2.pause();$('#pl2').textContent='▶ Continua'}};
 $('#rs2').onclick=()=>{p2=true;$('#pl2').textContent='⏸ Pausa';show2(0)};
@@ -169,14 +169,15 @@ $('#rs2').onclick=()=>{p2=true;$('#pl2').textContent='⏸ Pausa';show2(0)};
 /* ---------- player generico ---------- */
 const TUTS={daily:'Sfida giornaliera',duel:'Batti un amico',multi:'Multiplayer',rank:'Classifica',corso:'Il Corso',stat:'Statistiche e obiettivi',gara:'Gara del mese'};
 const g3={d:null,i:-1,on:false,a:new Audio()};
-function fitGm(){const ph=$('#sc3').parentElement,gm=$('#sc3 .gm'),tb=$('#tut3 .tbox');if(!gm){ph.style.height='';return}
+function fitGm(){const sc=$('#sc3'),ph=sc.parentElement,gm=$('#sc3 .gm'),tb=$('#tut3 .tbox');sc.style.zoom=1;g3.z=1;
+ if(!gm){const k0=parseFloat(tb.style.zoom)||1;ph.style.height=Math.max(430,innerHeight/k0-290)+'px';const l=sc.lastElementChild;if(l){const h0=l.offsetTop+l.offsetHeight+16;const z=Math.max(1,Math.min(1.7,ph.clientHeight/h0));sc.style.zoom=z;g3.z=z}return}
  const k=parseFloat(tb.style.zoom)||1;ph.style.height=Math.max(430,innerHeight/k-290)+'px';
  const gz=gm.querySelector('.gz'),ex=gm.querySelector('.bn')?30:0;gz.style.width=Math.max(150,Math.min(ph.clientWidth-28,ph.clientHeight-188-ex))+'px'}
 addEventListener('resize',()=>{if($('#tut3').classList.contains('on'))fitGm()});
 function g3show(i){g3.i=i;const p=g3.d.passi[i];setHTML($('#sc3'),p.s);fitGm();$('#sb3').textContent=p.t;$('#pg3').style.width=((i+1)/g3.d.passi.length*100)+'%';
  const f=$('#fg3');let fx=p.f[0],fy=p.f[1];
  if(typeof p.f==='string'){const el=document.querySelector('#sc3 [data-k="'+p.f+'"]');if(el){const ph=$('#sc3').parentElement;let x=el.offsetWidth*.5-10,y=el.offsetHeight*.62-4,e=el;while(e&&e!==ph){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent}fx=x;fy=y}else{fx=-60;fy=-60}}
- f.style.left=fx+'px';f.style.top=fy+'px';f.classList.remove('tap');void f.offsetWidth;setTimeout(()=>f.classList.add('tap'),900);
+ if(typeof p.f!=='string'){fx*=g3.z||1;fy*=g3.z||1}f.style.left=fx+'px';f.style.top=fy+'px';f.classList.remove('tap');void f.offsetWidth;setTimeout(()=>f.classList.add('tap'),900);
  g3.a.src=p.a;g3.a.play().catch(()=>{});}
 g3.a.onended=()=>{if(g3.i<g3.d.passi.length-1)g3show(g3.i+1);else{g3.on=false;$('#pl3').textContent='▶ Rivedi'}};
 async function g3open(id){const r=await fetch('tut/'+id+'.json');g3.d=await r.json();g3.i=-1;g3.on=false;$('#t3t').textContent=g3.d.icona+' '+g3.d.titolo+' · mini tutorial';$('#sc3').replaceChildren();$('#sb3').textContent='Premi Avvia per ascoltare.';$('#pg3').style.width='0';$('#pl3').textContent='▶ Avvia';$('#tut3').classList.add('on');setTimeout(()=>$('#pl3').click(),350)}
