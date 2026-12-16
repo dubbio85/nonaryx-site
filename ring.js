@@ -87,7 +87,7 @@ function startRing(L, RING, RING_LINK){
     if (was.on) vel = Math.max(-.6, Math.min(.6, was.v));   // il dito molla: l'inerzia continua e poi rallenta
     else {                                                  // tocco fermo rilasciato
       const hit = e && e.target && e.target.closest ? e.target.closest('.l-ph') : null;
-      if (hit && phs.indexOf(hit) === front() && box.contains(hit)){
+      if (hit && e.pointerType === 'mouse' && phs.indexOf(hit) === front() && box.contains(hit)){
         const key = RING[front()];
         if (RING_LINK && RING_LINK[key]){ location.href = RING_LINK[key]; return; }
         const go = hit.dataset.go && document.querySelector(hit.dataset.go); if (go) go.scrollIntoView({behavior: 'smooth', block: 'start'});
