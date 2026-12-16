@@ -1,0 +1,136 @@
+{
+ "titolo": "Come si gioca a Sudoku",
+ "icona": "🧩",
+ "passi": [
+  {
+   "t": "Se non hai mai giocato a Sudoku, niente paura: è più semplice di quello che sembra. Ti spiego come si gioca, con un esempio. Non serve saper fare calcoli.",
+   "a": "audio/impara-1.mp3",
+   "ms": 10104,
+   "s": "<h4>Come si gioca</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    200,
+    200
+   ]
+  },
+  {
+   "t": "Lo scopo è riempire tutte le caselle vuote con i numeri da uno a nove.",
+   "a": "audio/impara-2.mp3",
+   "ms": 4536,
+   "s": "<h4>Lo scopo</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    200,
+    200
+   ]
+  },
+  {
+   "t": "La regola è una sola. Ogni numero da uno a nove deve comparire una volta sola in ogni riga. La riga è una fila orizzontale.",
+   "a": "audio/impara-3.mp3",
+   "ms": 9456,
+   "s": "<h4>Le righe</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"h\">4</i><i class=\"h\"></i><i class=\"h\"></i><i class=\"h\">8</i><i class=\"h\"></i><i class=\"h\">3</i><i class=\"h\"></i><i class=\"h\"></i><i class=\"h\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    60,
+    230
+   ]
+  },
+  {
+   "t": "Una volta sola in ogni colonna. La colonna è una fila verticale.",
+   "a": "audio/impara-4.mp3",
+   "ms": 5136,
+   "s": "<h4>Le colonne</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"h\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"h\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"h\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"h\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"h\"></i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"h\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"h\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"h\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"h\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    200,
+    120
+   ]
+  },
+  {
+   "t": "E una volta sola in ogni riquadro da tre per tre, quelli separati dalle linee più marcate.",
+   "a": "audio/impara-5.mp3",
+   "ms": 5616,
+   "s": "<h4>I riquadri</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"h\"></i><i class=\"h\">6</i><i class=\"h\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"h\">8</i><i class=\"h\"></i><i class=\"h\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"h\"></i><i class=\"h\">2</i><i class=\"h\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    200,
+    200
+   ]
+  },
+  {
+   "t": "Non si tira a indovinare: ogni numero si trova con il ragionamento. Facciamo un esempio. Guarda la casella con il bordo viola, al centro.",
+   "a": "audio/impara-6.mp3",
+   "ms": 10176,
+   "s": "<h4>Un esempio</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"gh\"></i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    200,
+    200
+   ]
+  },
+  {
+   "t": "Nella sua riga ci sono già il quattro, l'otto, il tre e l'uno. Quindi in quella casella non possono stare.",
+   "a": "audio/impara-7.mp3",
+   "ms": 6888,
+   "s": "<h4>La sua riga</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"h\">4</i><i class=\"h\"></i><i class=\"h\"></i><i class=\"h\">8</i><i class=\"h\"></i><i class=\"h\">3</i><i class=\"h\"></i><i class=\"h\"></i><i class=\"h\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    60,
+    230
+   ]
+  },
+  {
+   "t": "Nella sua colonna ci sono il sette, il nove, il sei, il due, l'uno e l'otto. Anche questi non possono stare.",
+   "a": "audio/impara-8.mp3",
+   "ms": 9144,
+   "s": "<h4>La sua colonna</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"h\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"h\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"h\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"h\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"h\"></i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"h\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"h\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"h\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"h\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    200,
+    120
+   ]
+  },
+  {
+   "t": "E nel suo riquadro ci sono il sei, l'otto, il tre e il due.",
+   "a": "audio/impara-9.mp3",
+   "ms": 4728,
+   "s": "<h4>Il suo riquadro</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"h\"></i><i class=\"h\">6</i><i class=\"h\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"h\">8</i><i class=\"h\"></i><i class=\"h\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"h\"></i><i class=\"h\">2</i><i class=\"h\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    200,
+    200
+   ]
+  },
+  {
+   "t": "Mettiamo tutto insieme: sono usati tutti i numeri, tranne il cinque. Quindi in quella casella può andare solo il cinque. Trovato!",
+   "a": "audio/impara-10.mp3",
+   "ms": 8808,
+   "s": "<h4>Il numero giusto</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"gh\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    200,
+    200
+   ]
+  },
+  {
+   "t": "Per scriverlo, nel gioco tocchi la casella e poi il numero sul tastierino. Se sbagli, perdi una vita: ne hai cinque.",
+   "a": "audio/impara-11.mp3",
+   "ms": 7968,
+   "s": "<h4>Scrivi il numero</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"gh\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div><div style=\"display:flex;gap:3px;margin-top:10px\"><div style=\"flex:1;border:1px solid #ffffff30;border-radius:8px;background:#ffffff14;text-align:center;padding:6px 0;font-weight:800;\">1<small style=\"display:block;font-size:8px;color:#b6aee6;font-weight:600\">rim. 5</small></div><div style=\"flex:1;border:1px solid #ffffff30;border-radius:8px;background:#ffffff14;text-align:center;padding:6px 0;font-weight:800;\">2<small style=\"display:block;font-size:8px;color:#b6aee6;font-weight:600\">rim. 3</small></div><div style=\"flex:1;border:1px solid #ffffff30;border-radius:8px;background:#ffffff14;text-align:center;padding:6px 0;font-weight:800;\">3<small style=\"display:block;font-size:8px;color:#b6aee6;font-weight:600\">rim. 4</small></div><div style=\"flex:1;border:1px solid #ffffff30;border-radius:8px;background:#ffffff14;text-align:center;padding:6px 0;font-weight:800;\">4<small style=\"display:block;font-size:8px;color:#b6aee6;font-weight:600\">rim. 5</small></div><div style=\"flex:1;border:1px solid #ffffff30;border-radius:8px;background:#ffffff14;text-align:center;padding:6px 0;font-weight:800;outline:2px solid #fbbf24;\">5<small style=\"display:block;font-size:8px;color:#b6aee6;font-weight:600\">rim. 3</small></div><div style=\"flex:1;border:1px solid #ffffff30;border-radius:8px;background:#ffffff14;text-align:center;padding:6px 0;font-weight:800;\">6<small style=\"display:block;font-size:8px;color:#b6aee6;font-weight:600\">rim. 4</small></div><div style=\"flex:1;border:1px solid #ffffff30;border-radius:8px;background:#ffffff14;text-align:center;padding:6px 0;font-weight:800;\">7<small style=\"display:block;font-size:8px;color:#b6aee6;font-weight:600\">rim. 3</small></div><div style=\"flex:1;border:1px solid #ffffff30;border-radius:8px;background:#ffffff14;text-align:center;padding:6px 0;font-weight:800;\">8<small style=\"display:block;font-size:8px;color:#b6aee6;font-weight:600\">rim. 4</small></div><div style=\"flex:1;border:1px solid #ffffff30;border-radius:8px;background:#ffffff14;text-align:center;padding:6px 0;font-weight:800;\">9<small style=\"display:block;font-size:8px;color:#b6aee6;font-weight:600\">rim. 3</small></div></div>",
+   "f": [
+    200,
+    330
+   ]
+  },
+  {
+   "t": "Questo è il segreto: cerca una casella dove può stare un solo numero, e riempila. Poi ricomincia, finché la griglia è piena. All'inizio scegli il livello Facile.",
+   "a": "audio/impara-12.mp3",
+   "ms": 10656,
+   "s": "<h4>Ricomincia</h4><div class=\"ctr\"><div class='big'>🧩</div><div class='gs'>Una casella alla volta</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  },
+  {
+   "t": "Se vuoi essere accompagnato mossa dopo mossa, prova la partita guidata. Per vedere gli strumenti, apri il Tour della partita. Buona partita!",
+   "a": "audio/impara-13.mp3",
+   "ms": 9264,
+   "s": "<h4>Pronto!</h4><div class=\"ctr\"><div class='big'>🎉</div><div class=\"gb hl\">Inizia a giocare</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  }
+ ]
+}
