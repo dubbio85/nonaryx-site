@@ -1,0 +1,145 @@
+{
+  "id": "05-07",
+  "title": "Colorazione semplice: il color wrap",
+  "grid": "309047216240069378006320495963482751400736982020900643034690027092003564600204039",
+  "steps": [
+    {
+      "text": "Torniamo alla colorazione semplice, sul cinque. Disegniamo i link forti e coloriamo la catena, alternando verde e rosso.",
+      "audio": "course/audio/05-07/m1.mp3",
+      "durationMs": 8784,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8584
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 5",
+        "colora candidato r7c1 5 verde",
+        "colora candidato r6c6 5 verde",
+        "colora candidato r9c5 5 verde",
+        "colora candidato r7c6 5 rosso",
+        "colora candidato r6c1 5 rosso",
+        "colora candidato r6c5 5 rosso",
+        "link forte r7c1:5 - r7c6:5",
+        "link forte r6c1:5 - r7c1:5",
+        "link forte r6c5:5 - r9c5:5",
+        "link forte r6c6:5 - r7c6:5",
+        "link forte r6c5:5 - r6c6:5",
+        "link forte r7c6:5 - r9c5:5"
+      ]
+    },
+    {
+      "text": "Succede una cosa strana: due celle dello stesso colore, rosso, si vedono tra loro. Sono riga sei, colonna uno e riga sei, colonna cinque.",
+      "audio": "course/audio/05-07/m2.mp3",
+      "durationMs": 10224,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10004
+        }
+      ],
+      "scene": [
+        "evidenzia cella r6c1",
+        "evidenzia cella r6c5"
+      ]
+    },
+    {
+      "text": "Se il colore rosso fosse quello vero, avremmo un cinque in tutte le celle di quel colore. Ma quelle due si vedono, e due cinque che si vedono non sono permessi. Quindi il colore rosso è quello falso.",
+      "audio": "course/audio/05-07/m3.mp3",
+      "durationMs": 13008,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 12778
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r7c6 5 rosso",
+        "colora candidato r6c1 5 rosso",
+        "colora candidato r6c5 5 rosso"
+      ]
+    },
+    {
+      "text": "Allora in tutte le celle rosso il cinque non può stare. Lo togliamo da tutte: riga sette, colonna sei, riga sei, colonna uno e riga sei, colonna cinque.",
+      "audio": "course/audio/05-07/m4.mp3",
+      "durationMs": 12744,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 12494
+        }
+      ],
+      "scene": [
+        "togli r7c6: 5",
+        "togli r6c1: 5",
+        "togli r6c5: 5"
+      ]
+    },
+    {
+      "text": "Il colore verde è quello vero: le sue celle sono tutte cinque.",
+      "audio": "course/audio/05-07/m5.mp3",
+      "durationMs": 5784,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 5254
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r7c1 verde",
+        "colora r6c6 verde",
+        "colora r9c5 verde"
+      ]
+    },
+    {
+      "text": "Questo si chiama color wrap, perché la catena si avvolge su sé stessa e si contraddice.",
+      "audio": "course/audio/05-07/m6.mp3",
+      "durationMs": 6768,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 5968
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa succede se due celle dello stesso colore si vedono?",
+      "choices": [
+        "non succede niente",
+        "quel colore è falso",
+        "quel colore è vero"
+      ],
+      "correct": 1,
+      "why": "Due cifre uguali non possono vedersi, quindi quel colore non può essere vero."
+    },
+    {
+      "q": "Cosa si fa alle celle del colore falso?",
+      "choices": [
+        "si scrive la cifra",
+        "si lasciano",
+        "si toglie la cifra"
+      ],
+      "correct": 2,
+      "why": "Quella cifra non può stare in nessuna delle celle del colore falso."
+    },
+    {
+      "q": "Quale colore è vero?",
+      "choices": [
+        "l'altro colore",
+        "il colore falso",
+        "nessuno"
+      ],
+      "correct": 0,
+      "why": "Uno dei due colori è vero: se uno è falso, è vero l'altro."
+    }
+  ]
+}

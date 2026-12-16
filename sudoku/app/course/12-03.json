@@ -1,0 +1,169 @@
+{
+  "id": "12-03",
+  "title": "Sudoku irregolare (jigsaw)",
+  "grid": "630200708000437906004000105000002010050008060060590300910800403143600000208100000",
+  "steps": [
+    {
+      "text": "Nel Sudoku irregolare spariscono i riquadri da tre per tre. Al loro posto ci sono nove zone, ognuna di nove caselle, con forme strane. Ogni zona deve avere i numeri da uno a nove, una volta sola. Righe e colonne valgono come sempre.",
+      "audio": "course/audio/12-03/m1.mp3",
+      "durationMs": 15528,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 15298
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "colora r2c5 blu",
+        "colora r2c6 blu",
+        "colora r3c5 blu",
+        "colora r3c6 blu",
+        "colora r3c7 blu",
+        "colora r4c6 blu",
+        "colora r4c7 blu",
+        "colora r5c6 blu",
+        "colora r6c6 blu"
+      ]
+    },
+    {
+      "text": "La cosa importante: le zone non sono ordinate. Non puoi più guardare i riquadri a colpo d'occhio, devi seguire il bordo. Prima di cominciare, ripassa con il dito il contorno di ogni zona.",
+      "audio": "course/audio/12-03/m2.mp3",
+      "durationMs": 13296,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 13096
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r2c5 blu",
+        "colora r2c6 blu",
+        "colora r3c5 blu",
+        "colora r3c6 blu",
+        "colora r3c7 blu",
+        "colora r4c6 blu",
+        "colora r4c7 blu",
+        "colora r5c6 blu",
+        "colora r6c6 blu"
+      ]
+    },
+    {
+      "text": "Le tecniche sono quelle di sempre. Il singolo nascosto, per esempio, si cerca nella zona. Guarda questa zona: ha quattro caselle vuote. Dove può andare il quattro?",
+      "audio": "course/audio/12-03/m3.mp3",
+      "durationMs": 11856,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 11686
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r2c5 blu",
+        "colora r2c6 blu",
+        "colora r3c5 blu",
+        "colora r3c6 blu",
+        "colora r3c7 blu",
+        "colora r4c6 blu",
+        "colora r4c7 blu",
+        "colora r5c6 blu",
+        "colora r6c6 blu",
+        "evidenzia cifra 4"
+      ]
+    },
+    {
+      "text": "Nella casella riga tre, colonna cinque, e in riga tre, colonna sei, non può andare: nella riga tre c'è già un quattro, in colonna tre.",
+      "audio": "course/audio/12-03/m4.mp3",
+      "durationMs": 9216,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 9036
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c5",
+        "evidenzia cella r3c6",
+        "evidenzia cella r3c3"
+      ]
+    },
+    {
+      "text": "Nella casella riga quattro, colonna sette, non può andare: nella colonna sette c'è già un quattro, in riga sette.",
+      "audio": "course/audio/12-03/m5.mp3",
+      "durationMs": 7896,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 7446
+        }
+      ],
+      "scene": [
+        "evidenzia cella r4c7",
+        "evidenzia cella r7c7"
+      ]
+    },
+    {
+      "text": "Resta una sola casella, riga sei, colonna sei. Il quattro va lì. È un singolo nascosto in una zona irregolare.",
+      "audio": "course/audio/12-03/m6.mp3",
+      "durationMs": 9528,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 9018
+        }
+      ],
+      "scene": [
+        "evidenzia cella r6c6",
+        "scrivi r6c6=4"
+      ]
+    },
+    {
+      "text": "Un consiglio: colora le zone con una matita di tinta leggera. Guardare il colore è più rapido che seguire il bordo.",
+      "audio": "course/audio/12-03/m7.mp3",
+      "durationMs": 8088,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 7768
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa sostituisce i riquadri nel Sudoku irregolare?",
+      "choices": [
+        "nove diagonali",
+        "nulla, restano i riquadri",
+        "nove zone di forma diversa"
+      ],
+      "correct": 2,
+      "why": "Le zone hanno nove caselle ciascuna, ma forma irregolare."
+    },
+    {
+      "q": "Le righe e le colonne valgono ancora?",
+      "choices": [
+        "no",
+        "sì, come nel Sudoku classico",
+        "solo le righe"
+      ],
+      "correct": 1,
+      "why": "La regola cambia solo i riquadri."
+    },
+    {
+      "q": "Cosa cambia nel cercare un singolo nascosto?",
+      "choices": [
+        "lo cerchi nella zona, non nel riquadro",
+        "lo cerchi solo in diagonale",
+        "non lo puoi cercare"
+      ],
+      "correct": 0,
+      "why": "L'unità è la zona: la tecnica resta la stessa."
+    }
+  ]
+}

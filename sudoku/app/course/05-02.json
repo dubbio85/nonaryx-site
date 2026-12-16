@@ -1,0 +1,132 @@
+{
+  "id": "05-02",
+  "title": "XYZ-Wing: il perno ha tre candidati",
+  "grid": "003718054074536028580942037758391462030427815040685793367154289815279346400863571",
+  "steps": [
+    {
+      "text": "L'XYZ-Wing è un parente del Y-Wing. Qui il perno ha tre candidati invece di due. Guarda.",
+      "audio": "course/audio/05-02/m1.mp3",
+      "durationMs": 8064,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 7834
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "note r1c1: 2 6 9",
+        "note r1c2: 2 9",
+        "note r5c1: 6 9"
+      ]
+    },
+    {
+      "text": "Il perno è riga uno, colonna uno e ha due, sei e nove. La prima ala è riga uno, colonna due: ha due e nove. La seconda è riga cinque, colonna uno: ha sei e nove. Il perno vede tutte e due le ali.",
+      "audio": "course/audio/05-02/m2.mp3",
+      "durationMs": 15936,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 15766
+        }
+      ],
+      "scene": [
+        "colora r1c1 giallo",
+        "colora r1c2 blu",
+        "colora r5c1 verde"
+      ]
+    },
+    {
+      "text": "La cifra che sta in tutte e tre le celle è il nove. Vediamo cosa succede. Se il perno è nove, abbiamo un nove nel perno. Se il perno è due, la prima ala deve essere nove. Se il perno è sei, è la seconda ala a essere nove. Il nove c'è sempre, in una delle tre celle.",
+      "audio": "course/audio/05-02/m3.mp3",
+      "durationMs": 20256,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 20036
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c1",
+        "evidenzia cella r1c2",
+        "evidenzia cella r5c1"
+      ]
+    },
+    {
+      "text": "Quindi ogni cella che vede tutte e tre le celle del disegno non può essere nove. Qui è la cella riga due, colonna uno.",
+      "audio": "course/audio/05-02/m4.mp3",
+      "durationMs": 8256,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 7946
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r2c1",
+        "note r2c1: 1 9"
+      ]
+    },
+    {
+      "text": "Togliamo il nove da riga due, colonna uno.",
+      "audio": "course/audio/05-02/m5.mp3",
+      "durationMs": 4056,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 3156
+        }
+      ],
+      "scene": [
+        "togli r2c1: 9"
+      ]
+    },
+    {
+      "text": "La differenza dal Y-Wing: serve vedere anche il perno, non solo le due ali.",
+      "audio": "course/audio/05-02/m6.mp3",
+      "durationMs": 5544,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 5264
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quanti candidati ha il perno dell'XYZ-Wing?",
+      "choices": [
+        "tre",
+        "due",
+        "quattro"
+      ],
+      "correct": 0,
+      "why": "Il perno ha tre candidati, le ali due ciascuna."
+    },
+    {
+      "q": "Quale cella perde il candidato?",
+      "choices": [
+        "una che vede solo le ali",
+        "il perno stesso",
+        "una che vede perno e tutte e due le ali"
+      ],
+      "correct": 2,
+      "why": "La cifra comune è sempre in una delle tre celle, quindi chi le vede tutte e tre non la può avere."
+    },
+    {
+      "q": "Quale cifra sta in tutte e tre le celle del disegno?",
+      "choices": [
+        "nessuna",
+        "una cifra qualsiasi",
+        "la cifra comune a perno e ali"
+      ],
+      "correct": 2,
+      "why": "È la cifra che il perno condivide con entrambe le ali."
+    }
+  ]
+}

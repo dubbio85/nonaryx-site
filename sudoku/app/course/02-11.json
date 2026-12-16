@@ -1,0 +1,128 @@
+{
+  "id": "02-11",
+  "title": "Trovare l'errore già fatto — tornare indietro senza ricominciare",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Hai scritto una serie di numeri, e a un certo punto una casella resta senza candidati. Qualcosa è andato storto. Cosa fai? Non ricominci da zero. Cerchi dove è partito l'errore.",
+      "audio": "course/audio/02-11/m1.mp3",
+      "durationMs": 11208,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 11178
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Un esempio. Nella casella riga tre, colonna nove i candidati sono due, quattro e sette. Scegliamo il due, senza una vera ragione.",
+      "audio": "course/audio/02-11/m2.mp3",
+      "durationMs": 9528,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 9108
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c9",
+        "note r3c9: 2 4 7",
+        "scrivi r3c9=2"
+      ]
+    },
+    {
+      "text": "Ora le mosse sembrano filare. Riga tre, colonna uno: un uno. Riga tre, colonna quattro: un tre. Riga tre, colonna cinque: un quattro.",
+      "audio": "course/audio/02-11/m3.mp3",
+      "durationMs": 12696,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 12436
+        }
+      ],
+      "scene": [
+        "scrivi r3c1=1",
+        "scrivi r3c4=3",
+        "scrivi r3c5=4"
+      ]
+    },
+    {
+      "text": "E adesso la casella riga tre, colonna sei non ha più nessun candidato.",
+      "audio": "course/audio/02-11/m4.mp3",
+      "durationMs": 4776,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 4446
+        }
+      ],
+      "scene": [
+        "colora r3c6 rosso"
+      ]
+    },
+    {
+      "text": "Come tornare indietro? Risali dall'ultima mossa. Ogni mossa dopo la prima era forzata: dipendeva da quella prima. L'unica scelta senza ragione era il due. Quel numero è il sospettato.",
+      "audio": "course/audio/02-11/m5.mp3",
+      "durationMs": 12768,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 12588
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r3c9"
+      ]
+    },
+    {
+      "text": "Togli il due e tutto ciò che è venuto dopo. Metti da parte quel numero e scegli un altro candidato, o meglio cerca una ragione prima di scrivere. Ricominciare dalla casella sospetta costa pochi secondi, non l'intera partita.",
+      "audio": "course/audio/02-11/m6.mp3",
+      "durationMs": 13488,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 13278
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Una casella resta senza candidati. Cosa significa?",
+      "choices": [
+        "il Sudoku non ha soluzione",
+        "hai vinto",
+        "c'è un errore fra i numeri già scritti"
+      ],
+      "correct": 2,
+      "why": "Il Sudoku ha una soluzione: se manca un candidato, un numero scritto prima è sbagliato."
+    },
+    {
+      "q": "Quale mossa è la più sospetta?",
+      "choices": [
+        "quella scritta senza una ragione",
+        "la prima della partita",
+        "l'ultima, sempre"
+      ],
+      "correct": 0,
+      "why": "Le mosse forzate seguono le altre: l'errore sta nella scelta senza ragione."
+    },
+    {
+      "q": "Dopo aver trovato l'errore, cosa si fa?",
+      "choices": [
+        "si ricomincia da zero",
+        "si toglie quel numero e le mosse che ne dipendono",
+        "si lascia così"
+      ],
+      "correct": 1,
+      "why": "Si torna al punto prima dell'errore, non all'inizio."
+    }
+  ]
+}

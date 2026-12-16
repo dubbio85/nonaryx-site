@@ -1,0 +1,147 @@
+{
+  "id": "03-08",
+  "title": "Come riconoscere un sottoinsieme a colpo d'occhio",
+  "grid": "180340070204710003367528149873451926001672438642983517016034700430067001728195364",
+  "steps": [
+    {
+      "text": "Come si fa a vedere queste coppie senza cercare per ore? Con un metodo, in due passi. Prendiamo la riga otto.",
+      "audio": "course/audio/03-08/m1.mp3",
+      "durationMs": 7296,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 7186
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia riga 8",
+        "note r8c3: 5 9",
+        "note r8c4: 2 8",
+        "note r8c7: 2 8",
+        "note r8c8: 5 8 9"
+      ]
+    },
+    {
+      "text": "Primo passo: cerca le caselle con due soli candidati. Qui ce ne sono tre.",
+      "audio": "course/audio/03-08/m2.mp3",
+      "durationMs": 5976,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 5696
+        }
+      ],
+      "scene": [
+        "evidenzia cella r8c3",
+        "evidenzia cella r8c4",
+        "evidenzia cella r8c7"
+      ]
+    },
+    {
+      "text": "Due di queste hanno gli stessi numeri: due e otto. Ecco la coppia nuda.",
+      "audio": "course/audio/03-08/m3.mp3",
+      "durationMs": 6048,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 5698
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r8c4 giallo",
+        "colora r8c7 giallo"
+      ]
+    },
+    {
+      "text": "Via l'otto dalla casella riga otto, colonna otto.",
+      "audio": "course/audio/03-08/m4.mp3",
+      "durationMs": 4296,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 4016
+        }
+      ],
+      "scene": [
+        "togli r8c8: 8"
+      ]
+    },
+    {
+      "text": "Secondo passo: guarda i numeri che hanno solo due posti nella riga. Il cinque e il nove stanno solo in riga otto colonna tre e riga otto colonna otto. Ecco la coppia nascosta.",
+      "audio": "course/audio/03-08/m5.mp3",
+      "durationMs": 11616,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 11386
+        }
+      ],
+      "scene": [
+        "colora r8c3 verde",
+        "colora r8c8 verde"
+      ]
+    },
+    {
+      "text": "Guarda: le due viste dicono la stessa cosa. Su una riga con quattro caselle, una coppia nuda e una nascosta sono due modi di leggere lo stesso schema.",
+      "audio": "course/audio/03-08/m6.mp3",
+      "durationMs": 9288,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 9238
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "In pratica: prima le caselle con due candidati, poi i numeri con due posti. Poi, se serve, le triple.",
+      "audio": "course/audio/03-08/m7.mp3",
+      "durationMs": 7776,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 7526
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Qual è il primo passo per cercare una coppia?",
+      "choices": [
+        "cambiare griglia",
+        "scrivere tutti i numeri",
+        "cercare caselle con due soli candidati"
+      ],
+      "correct": 2,
+      "why": "Le coppie nude si vedono dalle caselle con solo due candidati."
+    },
+    {
+      "q": "E per la coppia nascosta?",
+      "choices": [
+        "cercare caselle vuote",
+        "cercare numeri che in una riga hanno solo due posti",
+        "contare le cifre scritte"
+      ],
+      "correct": 1,
+      "why": "Un numero con due posti è il segnale della coppia nascosta."
+    },
+    {
+      "q": "In una riga con quattro caselle libere, coppia nuda e nascosta cosa sono?",
+      "choices": [
+        "incompatibili",
+        "due errori",
+        "due viste dello stesso schema"
+      ],
+      "correct": 2,
+      "why": "Se due caselle sono prese da due numeri, le altre due lo sono dagli altri."
+    }
+  ]
+}

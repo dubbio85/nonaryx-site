@@ -1,0 +1,96 @@
+{
+ "titolo": "Il Corso",
+ "icona": "🎓",
+ "passi": [
+  {
+   "t": "Il Corso: impari il Sudoku dal primo passo fino alle tecniche da campione. Sono quattordici moduli e centoquarantotto lezioni, con una voce che ti guida.",
+   "a": "audio/corso-1.mp3",
+   "ms": 9936,
+   "s": "<h4>Il Corso</h4><div class=\"ctr\"><div class='big'>🎓</div><div class='gs'>14 moduli · 148 lezioni</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  },
+  {
+   "t": "Lo apri dalla Home. Vedi l'elenco dei moduli e, per ognuno, quante lezioni hai già superato.",
+   "a": "audio/corso-2.mp3",
+   "ms": 6768,
+   "s": "<h4>Moduli</h4><div class=\"g2 hl\"><i>1️⃣</i><span>Le basi<small>3 di 8 superate</small></span></div><div class=\"g2\"><i>2️⃣</i><span>Prime tecniche<small>0 di 10</small></span></div><div class=\"g2\"><i>3️⃣</i><span>Candidati<small>0 di 12</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Dentro una lezione una voce spiega, mentre sulla griglia si accendono righe, colonne e cifre proprio nel momento in cui le nomina.",
+   "a": "audio/corso-3.mp3",
+   "ms": 9168,
+   "s": "<h4>Lezione</h4><div class=\"mg\"><i class=\"h\">5</i><i class=\"h\">3</i><i class=\"h\"></i><i class=\"h\"></i><i class=\"h\">7</i><i class=\"h\"></i><i class=\"h\"></i><i class=\"h\"></i><i class=\"h\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    200,
+    230
+   ]
+  },
+  {
+   "t": "Puoi mettere in pausa quando vuoi, e riprendere dal punto in cui eri.",
+   "a": "audio/corso-4.mp3",
+   "ms": 4128,
+   "s": "<h4>Lezione</h4><div class=\"ctr\"><div class='big'>⏸</div><div class='gs'>passo 4 di 9</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  },
+  {
+   "t": "Alla fine di ogni lezione c'è un breve quiz per controllare di aver capito. Quando lo superi, la lezione risulta fatta.",
+   "a": "audio/corso-5.mp3",
+   "ms": 8736,
+   "s": "<h4>Quiz</h4><div class=\"gc\"><b>Dove va il 5 in questa riga?</b></div><div class=\"gb\" style=\"background:#334155\">A</div><div class=\"gb hl\" style=\"background:#16a34a\">B ✓</div>",
+   "f": [
+    200,
+    270
+   ]
+  },
+  {
+   "t": "Le prime venticinque lezioni sono gratuite: bastano per imparare le basi e le prime tecniche.",
+   "a": "audio/corso-6.mp3",
+   "ms": 6648,
+   "s": "<h4>Gratis</h4><div class=\"g2 hl\"><i>✅</i><span>Moduli 1 e 2<small>gratis</small></span></div><div class=\"g2 hl\"><i>✅</i><span>Primi passi del modulo 3<small>gratis</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Da lì in avanti, le tecniche avanzate sono contrassegnate PRO e hanno un lucchetto. Toccandole vedi di cosa si tratta.",
+   "a": "audio/corso-7.mp3",
+   "ms": 7944,
+   "s": "<h4>Tecniche avanzate</h4><div class=\"g2 hl\"><i>🔒</i><span>Modulo 4<small>PRO</small></span></div><div class=\"g2 hl\"><i>🔒</i><span>Modulo 5<small>PRO</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Alla fine di ogni modulo c'è un esame. Completato tutto il corso, ottieni il diploma: l'obiettivo Diplomato.",
+   "a": "audio/corso-8.mp3",
+   "ms": 7848,
+   "s": "<h4>Diploma</h4><div class=\"ctr\"><div class='big'>🎓</div><div class=\"gb hl\">Diplomato!</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  },
+  {
+   "t": "Nessuna fretta: ogni lezione è breve. Comincia dalla prima e vai al tuo ritmo.",
+   "a": "audio/corso-9.mp3",
+   "ms": 4704,
+   "s": "<h4>Il Corso</h4><div class=\"gb hl\">▶ Inizia la lezione 1</div>",
+   "f": [
+    200,
+    120
+   ]
+  }
+ ]
+}

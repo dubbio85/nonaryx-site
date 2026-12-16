@@ -1,0 +1,157 @@
+{
+  "id": "03-02",
+  "title": "Candidati bloccati, tipo 2 — dalla riga al riquadro",
+  "grid": "490610583163958274085004169678129345319546827524080691940800750850090430030405918",
+  "steps": [
+    {
+      "text": "Ora il caso inverso. Prima il riquadro puntava fuori. Adesso è la riga che chiude il numero dentro un riquadro. Guardiamo il due.",
+      "audio": "course/audio/03-02/m1.mp3",
+      "durationMs": 8448,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8258
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 2"
+      ]
+    },
+    {
+      "text": "Prendiamo l'ultima riga, la nove. Dove può andare il due?",
+      "audio": "course/audio/03-02/m2.mp3",
+      "durationMs": 5616,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 5306
+        }
+      ],
+      "scene": [
+        "evidenzia riga 9"
+      ]
+    },
+    {
+      "text": "Nella colonna cinque c'è già un due, quindi la casella al centro è fuori.",
+      "audio": "course/audio/03-02/m3.mp3",
+      "durationMs": 5856,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 4856
+        }
+      ],
+      "scene": [
+        "barra colonna 5 nel riquadro 8"
+      ]
+    },
+    {
+      "text": "Le altre caselle della riga sono già piene. Restano riga nove, colonna uno e riga nove, colonna tre.",
+      "audio": "course/audio/03-02/m4.mp3",
+      "durationMs": 7008,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 6738
+        }
+      ],
+      "scene": [
+        "note r9c1: 2 7",
+        "note r9c3: 2 6 7",
+        "evidenzia cella r9c1",
+        "evidenzia cella r9c3"
+      ]
+    },
+    {
+      "text": "Sono tutte e due nel riquadro sette, in basso a sinistra. Il due della riga nove sta là dentro, per forza.",
+      "audio": "course/audio/03-02/m5.mp3",
+      "durationMs": 6864,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 6574
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 7"
+      ]
+    },
+    {
+      "text": "Allora nel resto del riquadro sette il due non può stare. Guarda: riga sette, colonna tre, e riga otto, colonna tre.",
+      "audio": "course/audio/03-02/m6.mp3",
+      "durationMs": 8856,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 8446
+        }
+      ],
+      "scene": [
+        "note r7c3: 1 2 6",
+        "note r8c3: 1 2 6 7"
+      ]
+    },
+    {
+      "text": "Togliamo il due da tutte e due.",
+      "audio": "course/audio/03-02/m7.mp3",
+      "durationMs": 1704,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 1554
+        }
+      ],
+      "scene": [
+        "togli r7c3: 2",
+        "togli r8c3: 2"
+      ]
+    },
+    {
+      "text": "Riassunto: se in una riga un numero può stare solo dentro un riquadro, lo togli dal resto di quel riquadro.",
+      "audio": "course/audio/03-02/m8.mp3",
+      "durationMs": 6936,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 6646
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa chiude il due della riga nove dentro il riquadro sette?",
+      "choices": [
+        "il due è già nel riquadro",
+        "la riga è piena",
+        "le sue uniche caselle possibili sono tutte nel riquadro sette"
+      ],
+      "correct": 2,
+      "why": "Se tutte le possibilità sono in un riquadro, il due della riga sta lì."
+    },
+    {
+      "q": "Dove si toglie il due?",
+      "choices": [
+        "dal resto della riga",
+        "dal resto del riquadro, fuori dalla riga",
+        "da tutta la colonna"
+      ],
+      "correct": 1,
+      "why": "Il due della riga è nel riquadro, quindi gli altri del riquadro non possono averlo."
+    },
+    {
+      "q": "Pointing e claiming: qual è la differenza?",
+      "choices": [
+        "sono uguali",
+        "claiming vale solo per le colonne",
+        "pointing parte dal riquadro e toglie nella linea, claiming parte dalla linea e toglie nel riquadro"
+      ],
+      "correct": 2,
+      "why": "Cambia la direzione: da riquadro a linea, o da linea a riquadro."
+    }
+  ]
+}

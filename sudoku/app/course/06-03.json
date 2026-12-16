@@ -1,0 +1,147 @@
+{
+  "id": "06-03",
+  "title": "Rettangolo unico tipi 2 e 3",
+  "grid": "256174983009523716371896542520017009007000201100200057715432698000700124002001375",
+  "steps": [
+    {
+      "text": "Due varianti. Nel tipo 2, due angoli hanno solo la coppia, quattro e otto, e gli altri due hanno la coppia più la stessa cifra in più, il tre. Qui: riga quattro, colonna sette e riga sei, colonna sette hanno solo la coppia, riga quattro, colonna tre e riga sei, colonna tre hanno anche il tre.",
+      "audio": "course/audio/06-03/m1.mp3",
+      "durationMs": 21744,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 21484
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "note r4c3: 3 4 8",
+        "note r4c7: 4 8",
+        "note r6c3: 3 4 8",
+        "note r6c7: 4 8",
+        "colora r4c7 giallo",
+        "colora r6c7 giallo",
+        "colora r4c3 blu",
+        "colora r6c3 blu"
+      ]
+    },
+    {
+      "text": "Questo vale perché una griglia ben fatta ha una sola soluzione. Se non ci fosse un tre in uno dei due angoli, resterebbe il rettangolo mortale. Quindi il tre sta per forza in uno dei due angoli blu.",
+      "audio": "course/audio/06-03/m2.mp3",
+      "durationMs": 12024,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 11814
+        }
+      ],
+      "scene": [
+        "evidenzia cella r4c3",
+        "evidenzia cella r6c3"
+      ]
+    },
+    {
+      "text": "Una cella che li vede entrambi non può essere tre: riga otto, colonna tre, riga cinque, colonna due e riga sei, colonna due.",
+      "audio": "course/audio/06-03/m3.mp3",
+      "durationMs": 8856,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 8636
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r8c3",
+        "evidenzia cella r5c2",
+        "evidenzia cella r6c2",
+        "togli r8c3: 3",
+        "togli r5c2: 3",
+        "togli r6c2: 3"
+      ]
+    },
+    {
+      "text": "Nel tipo 3 gli angoli con cifre in più hanno cifre diverse. Prendiamo l'altro rettangolo: riga due, colonna uno, riga due, colonna due, riga nove, colonna uno e riga nove, colonna due, con la coppia quattro e otto. I due angoli riga nove, colonna uno e riga nove, colonna due hanno cifre in più, e una di quelle è vera.",
+      "audio": "course/audio/06-03/m4.mp3",
+      "durationMs": 24888,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 24668
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r2c1: 4 8",
+        "note r2c2: 4 8",
+        "note r9c1: 4 6 8 9",
+        "note r9c2: 4 6 8 9",
+        "colora r2c1 giallo",
+        "colora r2c2 giallo",
+        "colora r9c1 blu",
+        "colora r9c2 blu"
+      ]
+    },
+    {
+      "text": "Insieme, quei due angoli e la cella riga nove, colonna quattro si comportano come una coppia nuda sulle cifre sei e nove. Allora quelle cifre vanno via dalle altre celle della stessa unità: riga nove, colonna cinque.",
+      "audio": "course/audio/06-03/m5.mp3",
+      "durationMs": 15408,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 15188
+        }
+      ],
+      "scene": [
+        "evidenzia cella r9c4",
+        "togli r9c5: 6"
+      ]
+    },
+    {
+      "text": "Ricorda: tipo 2, stessa cifra in più su due angoli. Tipo 3, cifre diverse che fanno una coppia nuda con un'altra cella.",
+      "audio": "course/audio/06-03/m6.mp3",
+      "durationMs": 10008,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 9688
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Nel tipo 2, cosa hanno in comune i due angoli con cifre in più?",
+      "choices": [
+        "la stessa riga",
+        "la stessa cifra in più",
+        "niente"
+      ],
+      "correct": 1,
+      "why": "Una di quelle due celle deve avere la cifra in più, altrimenti c'è il rettangolo mortale."
+    },
+    {
+      "q": "Chi perde la cifra nel tipo 2?",
+      "choices": [
+        "gli angoli stessi",
+        "la riga più lontana",
+        "le celle che vedono entrambi gli angoli"
+      ],
+      "correct": 2,
+      "why": "La cifra è in uno dei due angoli, chi li vede entrambi non può averla."
+    },
+    {
+      "q": "Nel tipo 3 i due angoli con cifre in più si comportano come",
+      "choices": [
+        "una riga",
+        "una cella sola con le cifre in più",
+        "due celle separate"
+      ],
+      "correct": 1,
+      "why": "Insieme formano una coppia nuda con un'altra cella."
+    }
+  ]
+}

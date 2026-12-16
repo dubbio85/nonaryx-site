@@ -1,0 +1,86 @@
+{
+ "titolo": "Statistiche e obiettivi",
+ "icona": "📊",
+ "passi": [
+  {
+   "t": "Statistiche e obiettivi: qui vedi come stai migliorando. Li trovi nella sezione Profilo.",
+   "a": "audio/stat-1.mp3",
+   "ms": 5688,
+   "s": "<h4>Profilo</h4><div class=\"g2 hl\"><i>📊</i><span>Statistiche</span></div><div class=\"g2 hl\"><i>🎯</i><span>Obiettivi</span></div>",
+   "f": [
+    200,
+    120
+   ]
+  },
+  {
+   "t": "Nella Home c'è il tuo livello, con una barra di punti esperienza. Ogni partita completata ti dà punti.",
+   "a": "audio/stat-2.mp3",
+   "ms": 6264,
+   "s": "<h4>Livello</h4><div class=\"gc hl\"><b>Livello 1</b><small>0 / 535 XP · 0 partite</small></div>",
+   "f": [
+    200,
+    120
+   ]
+  },
+  {
+   "t": "Salendo di livello sblocchi i colori del gioco: quelli con il lucchetto ti dicono a quale livello si aprono.",
+   "a": "audio/stat-3.mp3",
+   "ms": 6528,
+   "s": "<h4>Colori</h4><div class=\"g2\"><i>🔵</i><span>Blu Pulse</span></div><div class=\"g2 hl\"><i>🔒</i><span>Viola<small>livello 3</small></span></div><div class=\"g2 hl\"><i>🔒</i><span>Smeraldo<small>livello 6</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Nelle Statistiche trovi il tuo tempo migliore e quante partite hai completato.",
+   "a": "audio/stat-4.mp3",
+   "ms": 4968,
+   "s": "<h4>Statistiche</h4><div class=\"gc hl\"><b>Migliore 04:12</b><small>Completati: 27</small></div>",
+   "f": [
+    200,
+    120
+   ]
+  },
+  {
+   "t": "Gli Obiettivi sono piccole sfide. Primi passi, Prima vittoria, Precisione assoluta per una partita senza errori, e Mente indipendente per una senza suggerimenti.",
+   "a": "audio/stat-5.mp3",
+   "ms": 10368,
+   "s": "<h4>Obiettivi</h4><div class=\"g2 hl\"><i>🏁</i><span>Primi passi</span></div><div class=\"g2 hl\"><i>🏆</i><span>Prima vittoria</span></div><div class=\"g2 hl\"><i>🎯</i><span>Precisione assoluta</span></div><div class=\"g2 hl\"><i>🧠</i><span>Mente indipendente</span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Poi ci sono obiettivi per costanza: In allenamento, con dieci vittorie, Esperto costante con cinquanta, Maestro del Sudoku con cento. E Oltre il limite, per un Sudoku Estremo.",
+   "a": "audio/stat-6.mp3",
+   "ms": 12576,
+   "s": "<h4>Obiettivi</h4><div class=\"g2 hl\"><i>🥉</i><span>In allenamento<small>10 vittorie</small></span></div><div class=\"g2 hl\"><i>🥈</i><span>Esperto costante<small>50 vittorie</small></span></div><div class=\"g2 hl\"><i>🥇</i><span>Maestro del Sudoku<small>100 vittorie</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Altri obiettivi arrivano dalle sfide: Sfida accettata, Una settimana di slancio, Mese perfetto. Dal multiplayer: Insieme e Testa a testa. E dal Corso: Diplomato.",
+   "a": "audio/stat-7.mp3",
+   "ms": 12048,
+   "s": "<h4>Obiettivi</h4><div class=\"g2 hl\"><i>📅</i><span>Sfida accettata</span></div><div class=\"g2 hl\"><i>🤝</i><span>Insieme</span></div><div class=\"g2 hl\"><i>🎓</i><span>Diplomato</span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Se vuoi ricominciare da capo, in Impostazioni, alla voce Gestione dati, puoi azzerare statistiche e progressione. Ti chiede sempre una conferma.",
+   "a": "audio/stat-8.mp3",
+   "ms": 9624,
+   "s": "<h4>Gestione dati</h4><div class=\"g2 hl\"><i>♻️</i><span>Azzera statistiche</span></div><div class=\"g2 hl\"><i>♻️</i><span>Azzera progressione</span></div>",
+   "f": [
+    200,
+    135
+   ]
+  }
+ ]
+}

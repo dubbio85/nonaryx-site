@@ -1,0 +1,151 @@
+{
+  "id": "12-10",
+  "title": "Killer: innies e outies",
+  "grid": "000000000070000000000000000000000000000000000000000000000002800000000000000000000",
+  "steps": [
+    {
+      "text": "Ora il trucco più famoso del Killer. Ogni riquadro, riga e colonna somma quarantacinque. Se conosci le somme delle gabbie, puoi trovare numeri senza guardare le cifre.",
+      "audio": "course/audio/12-10/m1.mp3",
+      "durationMs": 12264,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 11874
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Guarda il riquadro del centro. Dentro ci sono tre gabbie intere: quindici, undici e quattordici. Insieme fanno quaranta.",
+      "audio": "course/audio/12-10/m2.mp3",
+      "durationMs": 9984,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 9544
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 5",
+        "colora r5c4 giallo",
+        "colora r5c5 giallo",
+        "colora r4c5 giallo",
+        "colora r5c6 blu",
+        "colora r4c6 blu",
+        "colora r6c6 blu",
+        "colora r6c4 viola",
+        "colora r6c5 viola"
+      ]
+    },
+    {
+      "text": "Il riquadro vale quarantacinque, quindi nella casella che resta, riga quattro colonna quattro, ci va quarantacinque meno quaranta: cinque. Questa si chiama innie: un numero che sta dentro l'unità.",
+      "audio": "course/audio/12-10/m3.mp3",
+      "durationMs": 12336,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 12116
+        }
+      ],
+      "scene": [
+        "evidenzia cella r4c4",
+        "scrivi r4c4=5"
+      ]
+    },
+    {
+      "text": "Lo stesso nel riquadro in basso a sinistra. Due gabbie intere, diciannove e venticinque: quarantaquattro. La casella che resta, riga sette, colonna tre, vale uno.",
+      "audio": "course/audio/12-10/m4.mp3",
+      "durationMs": 11256,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10976
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia riquadro 7",
+        "evidenzia cella r7c3",
+        "scrivi r7c3=1"
+      ]
+    },
+    {
+      "text": "Poi l'outie, il contrario. Guarda la colonna nove. Le gabbie che la coprono sommano quindici, cinque, diciotto e otto: quarantasei. Ma la colonna vale quarantacinque, quindi la parte che sporge fuori vale uno.",
+      "audio": "course/audio/12-10/m5.mp3",
+      "durationMs": 13224,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 12984
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia colonna 9"
+      ]
+    },
+    {
+      "text": "Quella parte che sporge è una sola casella, riga nove, colonna otto. Vale uno. Un outie è un numero che sta fuori dall'unità.",
+      "audio": "course/audio/12-10/m6.mp3",
+      "durationMs": 10488,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 10258
+        }
+      ],
+      "scene": [
+        "evidenzia cella r9c8",
+        "scrivi r9c8=1"
+      ]
+    },
+    {
+      "text": "Per cercarli: scegli una riga, una colonna o un riquadro, e guarda se le gabbie lo coprono tutto con una sola casella di troppo, o se ne lasciano scoperta una sola. Funziona in modo meccanico, e in gara è una delle prime cose da controllare.",
+      "audio": "course/audio/12-10/m7.mp3",
+      "durationMs": 15024,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 14814
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quanto somma ogni riga, colonna o riquadro?",
+      "choices": [
+        "cento",
+        "trenta",
+        "quarantacinque"
+      ],
+      "correct": 2,
+      "why": "Uno più due fino a nove fa quarantacinque."
+    },
+    {
+      "q": "Le gabbie intere in un riquadro sommano quaranta. Quanto vale la casella scoperta?",
+      "choices": [
+        "cinque",
+        "quarantacinque",
+        "quaranta"
+      ],
+      "correct": 0,
+      "why": "Quarantacinque meno quaranta fa cinque."
+    },
+    {
+      "q": "Cos'è un outie?",
+      "choices": [
+        "un numero dato",
+        "una casella fuori dall'unità che completa le gabbie sporgenti",
+        "una gabbia da una casella"
+      ],
+      "correct": 1,
+      "why": "Le gabbie sommano più di quarantacinque: la differenza è la casella che sporge."
+    }
+  ]
+}

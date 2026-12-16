@@ -1,0 +1,198 @@
+{
+  "id": "04-09",
+  "title": "Jellyfish",
+  "grid": "384965721021743800000281403403150280210830000859072310108020570042517038705098142",
+  "steps": [
+    {
+      "text": "Il Jellyfish, la medusa. È il fratello più grande dell'X-Wing e dello Swordfish: quattro righe e quattro colonne. È raro, ma lo schema è sempre lo stesso. Guardiamo il sei.",
+      "audio": "course/audio/04-09/m1.mp3",
+      "durationMs": 10536,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 10446
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 6"
+      ]
+    },
+    {
+      "text": "Prendiamo quattro righe: la quattro, la sei, la sette e la nove. In ognuna il sei ha pochi posti.",
+      "audio": "course/audio/04-09/m2.mp3",
+      "durationMs": 7896,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 7686
+        }
+      ],
+      "scene": [
+        "evidenzia riga 4",
+        "evidenzia riga 6",
+        "evidenzia riga 7",
+        "evidenzia riga 9"
+      ]
+    },
+    {
+      "text": "Riga quattro: colonne due, sei e nove. Riga sei: colonne quattro e nove. Riga sette: colonne due, quattro, sei e nove. Riga nove: colonne due e quattro.",
+      "audio": "course/audio/04-09/m3.mp3",
+      "durationMs": 12648,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 12408
+        }
+      ],
+      "scene": [
+        "note r4c2: 6 7",
+        "note r4c6: 6 9",
+        "note r4c9: 6 7 9",
+        "note r6c4: 4 6",
+        "note r6c9: 4 6",
+        "note r7c2: 3 6 9",
+        "note r7c4: 3 4 6",
+        "note r7c6: 4 6",
+        "note r7c9: 6 9",
+        "note r9c2: 3 6",
+        "note r9c4: 3 6"
+      ]
+    },
+    {
+      "text": "Guarda le colonne: in tutto solo quattro. La due, la quattro, la sei e la nove. Mai una quinta.",
+      "audio": "course/audio/04-09/m4.mp3",
+      "durationMs": 8664,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 8444
+        }
+      ],
+      "scene": [
+        "schema jellyfish"
+      ]
+    },
+    {
+      "text": "Ragiona. Quattro righe devono mettere quattro sei, e hanno soltanto quattro colonne a disposizione. Quindi ogni colonna prende un sei, e proprio da queste righe. Il resto di quelle colonne non ne ha bisogno.",
+      "audio": "course/audio/04-09/m5.mp3",
+      "durationMs": 13056,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 12906
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "schema jellyfish"
+      ]
+    },
+    {
+      "text": "Riga tre, colonna due: via il sei.",
+      "audio": "course/audio/04-09/m6.mp3",
+      "durationMs": 3288,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 3088
+        }
+      ],
+      "scene": [
+        "note r3c2: 6 7 9",
+        "togli r3c2: 6"
+      ]
+    },
+    {
+      "text": "Riga cinque, colonna sei: via.",
+      "audio": "course/audio/04-09/m7.mp3",
+      "durationMs": 3024,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 2814
+        }
+      ],
+      "scene": [
+        "note r5c6: 4 6 9",
+        "togli r5c6: 6"
+      ]
+    },
+    {
+      "text": "Riga due, colonna nove: via.",
+      "audio": "course/audio/04-09/m8.mp3",
+      "durationMs": 3888,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 3498
+        }
+      ],
+      "scene": [
+        "note r2c9: 5 6 9",
+        "togli r2c9: 6"
+      ]
+    },
+    {
+      "text": "E riga cinque, colonna nove.",
+      "audio": "course/audio/04-09/m9.mp3",
+      "durationMs": 2616,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 2396
+        }
+      ],
+      "scene": [
+        "note r5c9: 4 5 6 7 9",
+        "togli r5c9: 6"
+      ]
+    },
+    {
+      "text": "La regola è sempre la stessa, qualunque sia la dimensione: tante righe quante colonne, il numero ha posto solo lì. Si toglie dal resto delle colonne. Nella pratica il Jellyfish serve di rado: prima cerca X-Wing e Swordfish.",
+      "audio": "course/audio/04-09/m10.mp3",
+      "durationMs": 14424,
+      "markers": [
+        {
+          "mark": "m10",
+          "atMs": 14174
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quante righe e colonne ha un Jellyfish?",
+      "choices": [
+        "due e due",
+        "quattro righe che usano in tutto quattro colonne",
+        "tre e tre"
+      ],
+      "correct": 1,
+      "why": "Il nome viene dal quattro."
+    },
+    {
+      "q": "Dove si toglie il sei?",
+      "choices": [
+        "dalle quattro righe",
+        "da tutta la griglia",
+        "dal resto delle quattro colonne"
+      ],
+      "correct": 2,
+      "why": "Le righe usano già un sei per colonna."
+    },
+    {
+      "q": "Perché si cerca il Jellyfish solo dopo gli altri pesci?",
+      "choices": [
+        "perché è più veloce",
+        "è raro e più difficile da vedere",
+        "perché è sbagliato"
+      ],
+      "correct": 1,
+      "why": "Se non c'è altro, si cerca il pesce più grande."
+    }
+  ]
+}

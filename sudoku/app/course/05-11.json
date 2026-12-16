@@ -1,0 +1,170 @@
+{
+  "id": "05-11",
+  "title": "Esercizio guidato: tre mosse in una griglia difficile",
+  "grid": "400903200023500490090800315040700631000600529900130700279300800004200073008407052",
+  "steps": [
+    {
+      "text": "Questa griglia è difficile: i singoli sono finiti e non ci sono coppie o triple utili. Proviamo le tecniche di questo modulo, una dopo l'altra. Cominciamo dalla colorazione semplice sul quattro.",
+      "audio": "course/audio/05-11/m1.mp3",
+      "durationMs": 12456,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 12216
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 4",
+        "link forte r3c5:4 - r3c6:4",
+        "link forte r5c5:4 - r5c6:4",
+        "link forte r3c5:4 - r5c5:4"
+      ]
+    },
+    {
+      "text": "Coloriamo la catena. riga sei, colonna sei vede due celle di colori opposti, riga cinque, colonna sei e riga cinque, colonna cinque. Quindi il quattro non può stare in riga sei, colonna sei.",
+      "audio": "course/audio/05-11/m2.mp3",
+      "durationMs": 16584,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 16374
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r3c5 4 verde",
+        "colora candidato r5c6 4 verde",
+        "colora candidato r5c5 4 rosso",
+        "colora candidato r3c6 4 rosso",
+        "link forte r3c5:4 - r3c6:4",
+        "link forte r5c5:4 - r5c6:4",
+        "link forte r3c5:4 - r5c5:4",
+        "evidenzia cella r6c6",
+        "togli r6c6: 4"
+      ]
+    },
+    {
+      "text": "Seconda mossa: la 3D Medusa. Coloriamo i candidati attraverso le celle con due candidati e i link forti di tutte le cifre.",
+      "audio": "course/audio/05-11/m3.mp3",
+      "durationMs": 8424,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 8244
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r1c8 6 verde",
+        "colora candidato r7c8 4 verde",
+        "colora candidato r7c9 6 verde",
+        "colora candidato r6c8 8 verde",
+        "colora candidato r6c9 4 verde",
+        "colora candidato r7c8 6 rosso",
+        "colora candidato r1c8 8 rosso",
+        "colora candidato r7c9 4 rosso",
+        "colora candidato r6c8 4 rosso",
+        "colora candidato r6c9 8 rosso"
+      ]
+    },
+    {
+      "text": "Ecco cosa si può togliere: otto da riga sei, colonna due, perché vede la stessa cifra in tutti e due i colori; otto da riga sei, colonna sei, perché vede la stessa cifra in tutti e due i colori; sei da riga sette, colonna cinque, perché vede la stessa cifra in tutti e due i colori; sei da riga sette, colonna sei, perché vede la stessa cifra in tutti e due i colori.",
+      "audio": "course/audio/05-11/m4.mp3",
+      "durationMs": 22848,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 22508
+        }
+      ],
+      "scene": [
+        "togli r6c2: 8",
+        "togli r6c6: 8",
+        "togli r7c5: 6",
+        "togli r7c6: 6"
+      ]
+    },
+    {
+      "text": "Terza mossa: un XYZ-Wing. Il perno è riga sei, colonna tre e le ali sono riga quattro, colonna tre e riga sei, colonna due. La cifra comune è il cinque.",
+      "audio": "course/audio/05-11/m5.mp3",
+      "durationMs": 13248,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 13028
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r6c3: 2 5 6",
+        "note r4c3: 2 5",
+        "note r6c2: 5 6",
+        "colora r6c3 giallo",
+        "colora r4c3 blu",
+        "colora r6c2 verde"
+      ]
+    },
+    {
+      "text": "La cella riga quattro, colonna uno le vede tutte e tre: perde il cinque.",
+      "audio": "course/audio/05-11/m6.mp3",
+      "durationMs": 5736,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 5246
+        }
+      ],
+      "scene": [
+        "evidenzia cella r4c1",
+        "togli r4c1: 5"
+      ]
+    },
+    {
+      "text": "Da qui in poi bastano i singoli: la griglia si riempie fino in fondo. Tre tecniche diverse, in ordine, e la griglia difficile è risolta. Ricorda: dopo ogni eliminazione riguarda i singoli.",
+      "audio": "course/audio/05-11/m7.mp3",
+      "durationMs": 13536,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 13326
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Come si procede in una griglia difficile?",
+      "choices": [
+        "tutte insieme",
+        "a caso",
+        "una tecnica alla volta, poi di nuovo i singoli"
+      ],
+      "correct": 2,
+      "why": "Dopo ogni eliminazione si cerca di nuovo."
+    },
+    {
+      "q": "Quale tecnica toglie un candidato a una cella che vede entrambi i colori?",
+      "choices": [
+        "W-Wing",
+        "XYZ-Wing",
+        "colorazione semplice"
+      ],
+      "correct": 2,
+      "why": "È il color trap."
+    },
+    {
+      "q": "Cosa serve per un XYZ-Wing?",
+      "choices": [
+        "un perno con tre candidati e due ali",
+        "tre celle uguali",
+        "una cella vuota"
+      ],
+      "correct": 0,
+      "why": "Il perno ha tre candidati e le ali due ciascuna."
+    }
+  ]
+}

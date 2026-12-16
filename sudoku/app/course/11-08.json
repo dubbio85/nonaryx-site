@@ -1,0 +1,123 @@
+{
+  "id": "11-08",
+  "title": "Come usare il corso — ripassi, ripetizione a intervalli, obiettivi",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Siamo alla fine del modulo sulla testa. Vediamo come usare tutto il corso nel modo migliore.",
+      "audio": "course/audio/11-08/m1.mp3",
+      "durationMs": 6096,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 5876
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Primo, il ripasso a intervalli. Quando impari una tecnica, riguardala dopo un giorno, poi dopo tre, poi dopo una settimana, poi dopo due settimane, poi dopo un mese. Ogni ripasso dura pochi minuti. Gli intervalli sono una scelta comoda: se ti serve, falli più brevi.",
+      "audio": "course/audio/11-08/m2.mp3",
+      "durationMs": 16368,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 16148
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "L'app ti aiuta: se una tecnica non la rivedi da tempo, ti torna come esercizio breve. Non saltarlo: è il pezzo che fa restare le cose.",
+      "audio": "course/audio/11-08/m3.mp3",
+      "durationMs": 9816,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9576
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Secondo, gli obiettivi piccoli. Non scrivere \"voglio diventare campione\". Scrivi \"questa settimana faccio sei griglie con il metodo a fasce\". Un obiettivo si può misurare e si può raggiungere.",
+      "audio": "course/audio/11-08/m4.mp3",
+      "durationMs": 12936,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 12746
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Terzo, l'ordine. Le lezioni si sbloccano una dopo l'altra, e l'esame di modulo serve a controllare che le basi tengano. Se prendi meno di quattro su cinque, torna a ripassare e riprova: non è un fallimento.",
+      "audio": "course/audio/11-08/m5.mp3",
+      "durationMs": 13944,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 13724
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Quarto, il diario. Dopo ogni sessione una riga. Dopo un mese rileggilo: vedrai quanta strada hai fatto. E adesso tocca all'esame del modulo.",
+      "audio": "course/audio/11-08/m6.mp3",
+      "durationMs": 8664,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 8624
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quando si ripassa una tecnica nuova?",
+      "choices": [
+        "dopo un giorno, tre, sette, quattordici e trenta",
+        "solo a fine corso",
+        "mai"
+      ],
+      "correct": 0,
+      "why": "Il ripasso a intervalli fa restare le cose più a lungo."
+    },
+    {
+      "q": "Quale obiettivo è fatto bene?",
+      "choices": [
+        "sei griglie con il metodo a fasce questa settimana",
+        "fare bene",
+        "diventare campione"
+      ],
+      "correct": 0,
+      "why": "Un obiettivo è misurabile e piccolo."
+    },
+    {
+      "q": "Se prendi meno di quattro su cinque all'esame di modulo?",
+      "choices": [
+        "ripassi e riprovi",
+        "abbandoni",
+        "salti il modulo"
+      ],
+      "correct": 0,
+      "why": "L'esame serve a controllare che le basi tengano."
+    }
+  ]
+}

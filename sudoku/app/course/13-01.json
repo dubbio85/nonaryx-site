@@ -1,0 +1,125 @@
+{
+  "id": "13-01",
+  "title": "Quante griglie esistono e perché basta una soluzione",
+  "grid": "534678910600195000098000060800060000400800000700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Quante griglie di Sudoku complete esistono? Più di seimila miliardi di miliardi. Un numero con ventidue cifre. Eppure, se le consideri uguali quando una si ottiene dall'altra scambiando i numeri o spostando righe e colonne nel modo giusto, ne restano circa cinque miliardi e mezzo. Le vedremo meglio nella prossima lezione, quella sulle simmetrie.",
+      "audio": "course/audio/13-01/m1.mp3",
+      "durationMs": 22464,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 22234
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Ma una griglia completa non è ancora un problema. Il problema nasce quando togliamo dei numeri. E qui serve una regola: la soluzione deve essere una sola. Guarda questa griglia. Ha un difetto.",
+      "audio": "course/audio/13-01/m2.mp3",
+      "durationMs": 13008,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 12758
+        }
+      ],
+      "scene": [
+        "evidenzia cella r4c6",
+        "evidenzia cella r4c9",
+        "evidenzia cella r5c6",
+        "evidenzia cella r5c9"
+      ]
+    },
+    {
+      "text": "Queste quattro caselle sono vuote, e formano un rettangolo. Dentro ci possono andare un uno e un tre.",
+      "audio": "course/audio/13-01/m3.mp3",
+      "durationMs": 7728,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 7418
+        }
+      ],
+      "scene": [
+        "note r4c6: 1 3",
+        "note r4c9: 1 3",
+        "note r5c6: 1 3",
+        "note r5c9: 1 3"
+      ]
+    },
+    {
+      "text": "Se scrivi uno e tre in questa diagonale, la griglia è corretta. Se li scrivi nell'altra diagonale, la griglia è corretta lo stesso. Due soluzioni, tutte e due valide.",
+      "audio": "course/audio/13-01/m4.mp3",
+      "durationMs": 10944,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10724
+        }
+      ],
+      "scene": [
+        "colora r4c6 rosso",
+        "colora r5c9 rosso",
+        "colora r4c9 blu",
+        "colora r5c6 blu"
+      ]
+    },
+    {
+      "text": "Nessuna logica può scegliere fra le due. Chi risolve dovrebbe tirare a indovinare. Per questo ogni Sudoku ben fatto ha una sola soluzione: perché ogni numero si possa dedurre, mai tirare a sorte.",
+      "audio": "course/audio/13-01/m5.mp3",
+      "durationMs": 13368,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 12788
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ricordalo, ci servirà quando costruiremo le nostre griglie: ogni volta che togli un numero, devi controllare che la soluzione resti una sola.",
+      "audio": "course/audio/13-01/m6.mp3",
+      "durationMs": 9048,
+      "markers": [],
+      "scene": []
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Perché un buon Sudoku deve avere una sola soluzione?",
+      "choices": [
+        "perché lo dice il computer",
+        "perché ogni numero si deve poter dedurre senza tirare a indovinare",
+        "perché così la griglia ha meno numeri"
+      ],
+      "correct": 1,
+      "why": "Con due soluzioni nessuna logica può scegliere fra le due: chi risolve dovrebbe tirare a sorte."
+    },
+    {
+      "q": "Quattro caselle vuote ai quattro angoli di un rettangolo, in due riquadri, che ammettono un uno e un tre in due modi: cosa causano?",
+      "choices": [
+        "nessuna soluzione",
+        "una soluzione più facile",
+        "due soluzioni"
+      ],
+      "correct": 2,
+      "why": "Si può scrivere uno e tre in una diagonale oppure nell'altra, e tutte e due le versioni sono valide."
+    },
+    {
+      "q": "Quante griglie di Sudoku complete esistono, circa?",
+      "choices": [
+        "qualche migliaio",
+        "centinaia di milioni",
+        "più di seimila miliardi di miliardi"
+      ],
+      "correct": 2,
+      "why": "Sono circa 6,7 per dieci alla ventunesima, un numero di ventidue cifre."
+    }
+  ]
+}

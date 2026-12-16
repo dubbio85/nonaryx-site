@@ -1,0 +1,96 @@
+{
+  "id": "08-09",
+  "title": "Double Exocet",
+  "grid": "007615423165432879342090001450280016020061004671543298700154082200070145514020907",
+  "steps": [
+    {
+      "text": "Il Double Exocet è due Exocet nella stessa griglia, uno su una fascia di righe e uno su una fascia di colonne. Le due strutture si sostengono a vicenda, e il disegno è più forte di un Exocet semplice.",
+      "audio": "course/audio/08-09/m1.mp3",
+      "durationMs": 13656,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 13396
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Il risultato è che in molte caselle si possono togliere parecchi candidati in una volta sola.",
+      "audio": "course/audio/08-09/m2.mp3",
+      "durationMs": 5976,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 5676
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Riconoscerlo a mano è un lavoro da specialisti. Qui ti basta sapere che esiste e che ha lo stesso scopo del semplice: obbligare le cifre della base a stare nei bersagli.",
+      "audio": "course/audio/08-09/m3.mp3",
+      "durationMs": 10296,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 10266
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Chi fa campionati lo incontra raramente. Meglio imparare bene le catene e gli insiemi quasi bloccati, che sono molto più frequenti.",
+      "audio": "course/audio/08-09/m4.mp3",
+      "durationMs": 8208,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 7988
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cos'è un Double Exocet?",
+      "choices": [
+        "un pesce doppio",
+        "un Exocet con due cifre",
+        "due Exocet incrociati nella stessa griglia"
+      ],
+      "correct": 2,
+      "why": "Due strutture, una per righe e una per colonne."
+    },
+    {
+      "q": "Quanto è comune?",
+      "choices": [
+        "presente in ogni sudoku",
+        "molto raro",
+        "comunissimo"
+      ],
+      "correct": 1,
+      "why": "È una tecnica da specialisti."
+    },
+    {
+      "q": "Qual è lo scopo, come nell'Exocet semplice?",
+      "choices": [
+        "togliere le righe",
+        "contare le caselle libere",
+        "obbligare le cifre della base a finire nei bersagli"
+      ],
+      "correct": 2,
+      "why": "È la stessa idea, rafforzata."
+    }
+  ]
+}

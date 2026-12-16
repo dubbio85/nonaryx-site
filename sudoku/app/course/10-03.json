@@ -1,0 +1,135 @@
+{
+  "id": "10-03",
+  "title": "Annotare \"o questo o quello\" sul bordo",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Quando una cifra ha solo due posti in un riquadro, si può segnare in modo molto economico: la scrivi una volta sola, sul bordo tra le due caselle. Se scrivi la cifra dentro ogni casella la scrivi due volte; sul bordo una.",
+      "audio": "course/audio/10-03/m1.mp3",
+      "durationMs": 14904,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 14644
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia riquadro 3"
+      ]
+    },
+    {
+      "text": "Guarda il nove nel riquadro in alto a destra. Può stare solo in riga uno, colonna sette, o in riga uno, colonna otto. Le due caselle sono vicine. Il nove va sul bordo tra le due.",
+      "audio": "course/audio/10-03/m2.mp3",
+      "durationMs": 12336,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 12146
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 9",
+        "nota bordo r1c7 r1c8: 9"
+      ]
+    },
+    {
+      "text": "Questo segno dice: o a sinistra o a destra, ma il nove è lì. E ha un vantaggio che si vede subito: in tutta la riga uno il nove può stare solo in quelle due caselle, quindi il nove della riga e quello del riquadro sono lo stesso nove.",
+      "audio": "course/audio/10-03/m3.mp3",
+      "durationMs": 15984,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 15754
+        }
+      ],
+      "scene": [
+        "evidenzia riga 1"
+      ]
+    },
+    {
+      "text": "Un secondo vantaggio: ogni volta che riguardi la griglia, vedi i bordi senza fatica. Se in una delle due colonne arriva un nove, il segno ti dice subito quale delle due caselle resta.",
+      "audio": "course/audio/10-03/m4.mp3",
+      "durationMs": 12264,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 12064
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Un terzo vantaggio: il centro della casella resta libero per i numeri veri, o per altre note. Non si riempie di scarabocchi.",
+      "audio": "course/audio/10-03/m5.mp3",
+      "durationMs": 8064,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 7774
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Non è l'unico modo, e puoi inventare il tuo. Ma il principio vale per tutti: segna meno cose, e segnale dove l'occhio le vede subito.",
+      "audio": "course/audio/10-03/m6.mp3",
+      "durationMs": 9024,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 8754
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quando si scrive una cifra sul bordo?",
+      "choices": [
+        "quando in un riquadro ha solo due posti vicini",
+        "quando ha tre posti",
+        "quando è già scritta"
+      ],
+      "correct": 0,
+      "why": "Il segno sul bordo vale per due caselle vicine e dice \"o questa o quella\"."
+    },
+    {
+      "q": "Qual è un vantaggio della nota sul bordo?",
+      "choices": [
+        "è obbligatoria",
+        "non si può cancellare",
+        "si scrive una volta sola e si vede subito"
+      ],
+      "correct": 2,
+      "why": "Una scrittura, lettura immediata, centro libero."
+    },
+    {
+      "q": "Nel riquadro in alto a destra, quali sono i due posti del nove?",
+      "choices": [
+        "r1c9 e r2c9",
+        "r1c7 e r1c8",
+        "r2c7 e r3c8"
+      ],
+      "correct": 1,
+      "why": "Sono le uniche due caselle libere per il nove nel riquadro 3."
+    },
+    {
+      "q": "ESERCIZIO: nella stessa griglia segna sul bordo, in meno di venti secondi, i casi con due caselle vicine: il 7 in r2c2-r2c3, il 3 in r3c4-r3c5, il 2 in r4c8-r5c8.",
+      "choices": [
+        "Fatto entro il tempo",
+        "Fatto ma più lento",
+        "Non l'ho ancora provato"
+      ],
+      "correct": 0,
+      "why": "Ripeti l'esercizio finché il tempo scende: è l'allenamento della lezione."
+    }
+  ]
+}

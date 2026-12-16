@@ -1,0 +1,165 @@
+{
+  "id": "04-03",
+  "title": "X-Wing sulle colonne e come cercarlo senza note complete",
+  "grid": "958060072217009650634572891429637518576000009381005706165423987743008265892756100",
+  "steps": [
+    {
+      "text": "L'X-Wing funziona anche girato di lato. Stavolta guardiamo le colonne, e il quattro.",
+      "audio": "course/audio/04-03/m1.mp3",
+      "durationMs": 7704,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 7034
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 4"
+      ]
+    },
+    {
+      "text": "Nella colonna sei il quattro può stare solo in due caselle: riga uno e riga cinque.",
+      "audio": "course/audio/04-03/m2.mp3",
+      "durationMs": 6264,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 5964
+        }
+      ],
+      "scene": [
+        "evidenzia colonna 6",
+        "note r1c6: 1 4",
+        "note r5c6: 1 4",
+        "colora candidato r1c6 4 verde",
+        "colora candidato r5c6 4 verde",
+        "link forte r1c6:4 - r5c6:4"
+      ]
+    },
+    {
+      "text": "Nella colonna sette è lo stesso: riga uno e riga cinque.",
+      "audio": "course/audio/04-03/m3.mp3",
+      "durationMs": 4368,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 4088
+        }
+      ],
+      "scene": [
+        "evidenzia colonna 7",
+        "note r1c7: 3 4",
+        "note r5c7: 3 4",
+        "colora candidato r1c7 4 verde",
+        "colora candidato r5c7 4 verde",
+        "link forte r1c7:4 - r5c7:4"
+      ]
+    },
+    {
+      "text": "Ancora un rettangolo: righe uno e cinque, colonne sei e sette.",
+      "audio": "course/audio/04-03/m4.mp3",
+      "durationMs": 5544,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 5274
+        }
+      ],
+      "scene": [
+        "schema x-wing"
+      ]
+    },
+    {
+      "text": "In una delle due colonne il quattro è in alto, nell'altra in basso. Quindi le righe uno e cinque hanno già il loro quattro. Nel resto della riga cinque non può esserci. Riga cinque, colonna cinque: via.",
+      "audio": "course/audio/04-03/m5.mp3",
+      "durationMs": 14784,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 14574
+        }
+      ],
+      "scene": [
+        "note r5c5: 1 4 8",
+        "togli r5c5: 4"
+      ]
+    },
+    {
+      "text": "Riga cinque, colonna otto: via.",
+      "audio": "course/audio/04-03/m6.mp3",
+      "durationMs": 2976,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 2756
+        }
+      ],
+      "scene": [
+        "note r5c8: 2 3 4",
+        "togli r5c8: 4"
+      ]
+    },
+    {
+      "text": "Ora una domanda pratica: come lo cerco senza avere scritto tutti i candidati? Scegli un numero e guarda le righe. Conta quanti posti ha il numero in ogni riga, uno per uno.",
+      "audio": "course/audio/04-03/m7.mp3",
+      "durationMs": 11544,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 11334
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cifra 4"
+      ]
+    },
+    {
+      "text": "Cerca righe o colonne dove i posti sono solo due. Se ne trovi due che si allineano sulle stesse colonne, hai l'X-Wing. Scrivi le note solo per quel numero.",
+      "audio": "course/audio/04-03/m8.mp3",
+      "durationMs": 9216,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 8976
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In un X-Wing sulle colonne, dove si toglie il quattro?",
+      "choices": [
+        "dai quattro angoli",
+        "dal resto delle due righe",
+        "dal resto delle due colonne"
+      ],
+      "correct": 1,
+      "why": "Le colonne sono bloccate sulle righe uno e cinque: il quattro si toglie dal resto delle righe."
+    },
+    {
+      "q": "Come si cerca un X-Wing senza note complete?",
+      "choices": [
+        "a caso",
+        "scrivendo tutto",
+        "scegliendo un numero e contando i suoi posti in ogni riga o colonna"
+      ],
+      "correct": 2,
+      "why": "Si lavora su un numero alla volta."
+    },
+    {
+      "q": "Se due colonne hanno due posti ciascuna ma in righe diverse, c'è X-Wing?",
+      "choices": [
+        "solo se vicine",
+        "no, servono le stesse due righe",
+        "sì"
+      ],
+      "correct": 1,
+      "why": "I quattro angoli devono formare un rettangolo."
+    }
+  ]
+}

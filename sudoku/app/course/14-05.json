@@ -1,0 +1,128 @@
+{
+  "id": "14-05",
+  "title": "Round di varianti, strategie",
+  "grid": "000000000000200500020000000103000000508000400200000089000603800900004630000000001",
+  "steps": [
+    {
+      "text": "In un round di varianti la griglia ha una regola in più. La prima domanda è sempre: che regola è, e dove pesa di più? Questa griglia è un Sudoku X: oltre alle regole normali, ognuna delle due diagonali deve contenere tutte le cifre da uno a nove.",
+      "audio": "course/audio/14-05/m1.mp3",
+      "durationMs": 16368,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 16138
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cella r1c1",
+        "evidenzia cella r2c2",
+        "evidenzia cella r3c3",
+        "evidenzia cella r4c4",
+        "evidenzia cella r5c5",
+        "evidenzia cella r6c6",
+        "evidenzia cella r7c7",
+        "evidenzia cella r8c8",
+        "evidenzia cella r9c9"
+      ]
+    },
+    {
+      "text": "Ho controllato con un programma che con questa regola la soluzione è una sola. E senza la regola delle diagonali, la stessa griglia ha almeno cinque soluzioni. Vuol dire che la regola in più fa lavoro vero.",
+      "audio": "course/audio/14-05/m2.mp3",
+      "durationMs": 13896,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 13636
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Prima strategia: leggi le regole una volta, bene, anche se ti sembra di conoscerle. In gara le varianti hanno dettagli che cambiano. Un minuto di lettura risparmia dieci di errori.",
+      "audio": "course/audio/14-05/m3.mp3",
+      "durationMs": 12168,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 11858
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Seconda: parti da dove la regola extra è più forte. Qui sono le caselle sulle diagonali: vedono più cifre del solito, quindi hanno meno candidati.",
+      "audio": "course/audio/14-05/m4.mp3",
+      "durationMs": 11136,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10856
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Terza: nelle varianti ci sono molti passi nuovi, ma i vecchi funzionano sempre. I singoli nudi e nascosti non smettono di valere. E prima di dichiarare finita una variante, ricontrolla la regola in più, non solo righe e colonne.",
+      "audio": "course/audio/14-05/m5.mp3",
+      "durationMs": 14568,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 14348
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa devi fare prima di cominciare una variante?",
+      "choices": [
+        "cominciare subito a scrivere",
+        "saltarla",
+        "leggere con attenzione la regola in più"
+      ],
+      "correct": 2,
+      "why": "Le regole cambiano da griglia a griglia, e un errore di lettura costa caro."
+    },
+    {
+      "q": "Perché partire dalla zona dove la regola extra pesa di più?",
+      "choices": [
+        "perché è più bella",
+        "perché le altre non servono",
+        "lì le caselle hanno meno candidati"
+      ],
+      "correct": 2,
+      "why": "Una regola in più vuol dire più vincoli, quindi più possibilità di singoli."
+    },
+    {
+      "q": "Nel Sudoku X, cosa deve contenere ogni diagonale?",
+      "choices": [
+        "solo numeri pari",
+        "tutte le cifre da uno a nove",
+        "la stessa cifra"
+      ],
+      "correct": 1,
+      "why": "È la regola in più che si somma a righe, colonne e riquadri."
+    },
+    {
+      "q": "ESERCIZIO: Sudoku X 000000000000200500020000000103000000508000400200000089000603800900004630000000001 con le diagonali — obiettivo 15 minuti",
+      "choices": [
+        "Fatto entro il tempo",
+        "Più lento",
+        "Non provato"
+      ],
+      "correct": 0,
+      "why": "Griglia a soluzione unica solo con le diagonali. Obiettivo provvisorio."
+    }
+  ]
+}

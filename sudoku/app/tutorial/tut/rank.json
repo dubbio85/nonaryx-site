@@ -1,0 +1,86 @@
+{
+ "titolo": "Classifica",
+ "icona": "🏆",
+ "passi": [
+  {
+   "t": "La Classifica: qui vedi come vanno i giocatori e a che punto sei tu. La trovi nella Home.",
+   "a": "audio/rank-1.mp3",
+   "ms": 6408,
+   "s": "<h4>Classifica</h4><div class=\"ctr\"><div class='big'>🏆</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  },
+  {
+   "t": "In alto scegli tra Mondo e Record sul dispositivo. Mondo ti confronta con tutti; Record mostra i tuoi tempi migliori su questo telefono.",
+   "a": "audio/rank-2.mp3",
+   "ms": 8856,
+   "s": "<h4>Classifica</h4><div class=\"gc hl\"><b>🌍 Mondo</b>  ·  <b>📱 Record sul dispositivo</b></div>",
+   "f": [
+    160,
+    62
+   ]
+  },
+  {
+   "t": "Poi scegli il periodo: Oggi, Settimana, Mese oppure Sempre. Con le frecce vai ai periodi precedenti e successivi.",
+   "a": "audio/rank-3.mp3",
+   "ms": 7848,
+   "s": "<h4>Periodo</h4><div class=\"gc hl\"><b>◀ &nbsp; Questa settimana &nbsp; ▶</b></div><div class=\"g2\"><i>📆</i><span>Oggi · Settimana · Mese · Sempre</span></div>",
+   "f": [
+    200,
+    100
+   ]
+  },
+  {
+   "t": "L'elenco è diviso in fasce: Top 10, dall'11 al 100, dal 101 al 500, dal 501 al 1000 e oltre. Tocca una fascia per vedere i giocatori.",
+   "a": "audio/rank-4.mp3",
+   "ms": 11496,
+   "s": "<h4>Fasce</h4><div class=\"g2 hl\"><i>🥇</i><span>Top 10</span></div><div class=\"g2 hl\"><i>🥈</i><span>11–100</span></div><div class=\"g2 hl\"><i>🥉</i><span>101–500</span></div><div class=\"g2 hl\"><i>📉</i><span>501–1000 · Oltre 1000</span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Il tasto Tu, con il tuo numero, ti porta subito alla tua posizione.",
+   "a": "audio/rank-5.mp3",
+   "ms": 5064,
+   "s": "<h4>La tua posizione</h4><div class=\"gb hl\">Tu: #128</div><div class=\"g2\"><i>👤</i><span>…</span></div>",
+   "f": [
+    200,
+    100
+   ]
+  },
+  {
+   "t": "La Classifica del giorno è quella della Sfida giornaliera: tutti giocano la stessa griglia, e compaiono i tuoi amici che hanno condiviso il risultato.",
+   "a": "audio/rank-6.mp3",
+   "ms": 9264,
+   "s": "<h4>Classifica del giorno</h4><div class=\"g2 hl\"><i>🥇</i><span>Tu<small>08:42</small></span></div><div class=\"g2\"><i>🥈</i><span>Marta<small>09:10</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "C'è anche la Classifica inviti: chi ha portato più amici nel gioco. La spieghiamo nel tutorial della Gara del mese.",
+   "a": "audio/rank-7.mp3",
+   "ms": 7488,
+   "s": "<h4>Classifica inviti</h4><div class=\"g2 hl\"><i>🥇</i><span>Giulia<small>9 portati · 5 assidui</small></span></div><div class=\"g2\"><i>🥈</i><span>Paolo<small>7 portati · 3 assidui</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Ora sai leggere le classifiche. Gioca, migliora il tuo tempo e scala le posizioni!",
+   "a": "audio/rank-8.mp3",
+   "ms": 5688,
+   "s": "<h4>Classifica</h4><div class=\"ctr\"><div class='big'>🏆</div><div class=\"gb hl\">Scala la classifica</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  }
+ ]
+}

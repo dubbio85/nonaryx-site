@@ -1,0 +1,126 @@
+{
+ "titolo": "Gara del mese",
+ "icona": "🏅",
+ "passi": [
+  {
+   "t": "La Gara del mese: porti amici nel gioco, scali la classifica e puoi diventare Ambasciatore.",
+   "a": "audio/gara-1.mp3",
+   "ms": 5904,
+   "s": "<h4>Gara del mese</h4><div class=\"ctr\"><div class='big'>🏅</div><div class='gs'>porta amici · scala la classifica</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  },
+  {
+   "t": "La trovi nella Home, nel riquadro Gara del mese. È la stessa schermata di Impostazioni, alla voce Invita amici e Ambasciatori.",
+   "a": "audio/gara-2.mp3",
+   "ms": 7848,
+   "s": "<h4>Home</h4><div class=\"gc hl\"><b>🏅 Gara del mese</b><small>La gara finisce tra 12 g</small></div>",
+   "f": [
+    300,
+    120
+   ]
+  },
+  {
+   "t": "In alto c'è il tuo codice invito. Tocca Condividi il link per mandarlo ai tuoi amici, oppure Copia.",
+   "a": "audio/gara-3.mp3",
+   "ms": 7296,
+   "s": "<h4>Invita amici</h4><div class=\"gc\"><small>Il tuo codice invito</small><b>NX-4821</b></div><div class=\"gb hl\">📤 Condividi il link</div>",
+   "f": [
+    200,
+    190
+   ]
+  },
+  {
+   "t": "Un amico conta quando installa l'app dal tuo link e completa almeno una partita.",
+   "a": "audio/gara-4.mp3",
+   "ms": 5304,
+   "s": "<h4>Come si conta</h4><div class=\"g2\"><i>🔗</i><span>Apre il tuo link</span></div><div class=\"g2\"><i>📲</i><span>Installa l'app</span></div><div class=\"g2 hl\"><i>✅</i><span>Completa una partita<small>ora conta!</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Se invece sei tu quello invitato, inserisci il codice del tuo amico e tocca Usa.",
+   "a": "audio/gara-5.mp3",
+   "ms": 5976,
+   "s": "<h4>Ti ha invitato un amico?</h4><div class=\"gc\"><b>NX-</b></div><div class=\"gb hl\">Usa</div>",
+   "f": [
+    200,
+    190
+   ]
+  },
+  {
+   "t": "La Classifica inviti ha due schede: Questo mese e Sempre. Ogni riga mostra gli amici portati e quanti sono assidui.",
+   "a": "audio/gara-6.mp3",
+   "ms": 8088,
+   "s": "<h4>Classifica inviti</h4><div class=\"g2 hl\"><i>🥇</i><span>Giulia<small>9 portati · 5 assidui</small></span></div><div class=\"g2\"><i>🥈</i><span>Paolo<small>7 portati · 3 assidui</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Il conto alla rovescia ti dice quando finisce la gara del mese. Poi si riparte da zero.",
+   "a": "audio/gara-7.mp3",
+   "ms": 5688,
+   "s": "<h4>Conto alla rovescia</h4><div class=\"ctr\"><div class='gs'>La gara del mese finisce tra</div><div class='big'>12 g 04:30</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  },
+  {
+   "t": "I primi della gara, con un minimo di amici portati, sono Ambasciatori per tutto il mese dopo. Oppure porti abbastanza amici, di cui alcuni assidui, e resti Ambasciatore finché giochi.",
+   "a": "audio/gara-8.mp3",
+   "ms": 11784,
+   "s": "<h4>Ambasciatore</h4><div class=\"gc hl\"><b>⭐ Sei un Ambasciatore</b></div>",
+   "f": [
+    200,
+    120
+   ]
+  },
+  {
+   "t": "Se non giochi per un po', il badge si sospende. Giocando di nuovo, lo riavrai.",
+   "a": "audio/gara-9.mp3",
+   "ms": 5928,
+   "s": "<h4>Badge</h4><div class=\"gc\"><b>Badge sospeso</b><small>Gioca in 3 giorni su 7 per riaverlo.</small></div>",
+   "f": [
+    200,
+    120
+   ]
+  },
+  {
+   "t": "Il vantaggio più bello: Proponi un'idea. Scrivi cosa vorresti nel gioco e invia: lo sviluppatore ti risponde entro quarantotto ore.",
+   "a": "audio/gara-10.mp3",
+   "ms": 9216,
+   "s": "<h4>Proponi un'idea</h4><div class=\"gc hl\"><small>La tua idea…</small></div><div class=\"gb hl\">Invia l'idea</div>",
+   "f": [
+    200,
+    200
+   ]
+  },
+  {
+   "t": "Sotto, Le tue idee mostra lo stato: Inviata, In valutazione, In programma, In lavorazione, Uscita, oppure Non per ora.",
+   "a": "audio/gara-11.mp3",
+   "ms": 10056,
+   "s": "<h4>Le tue idee</h4><div class=\"g2 hl\"><i>💡</i><span>Più temi di colore<small>In programma</small></span></div><div class=\"g2\"><i>💡</i><span>Modalità notturna<small>Uscita!</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "C'è anche il gruppo Ambasciatori su Telegram, per parlare con gli altri. Porta amici e divertiti!",
+   "a": "audio/gara-12.mp3",
+   "ms": 6336,
+   "s": "<h4>Community</h4><div class=\"gb hl\">✈️ Apri il gruppo Ambasciatori</div>",
+   "f": [
+    200,
+    120
+   ]
+  }
+ ]
+}

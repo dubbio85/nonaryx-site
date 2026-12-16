@@ -1,0 +1,157 @@
+{
+  "id": "06-04",
+  "title": "Rettangolo unico tipi 4, 5 e 6",
+  "grid": "250903710817245369000107205742356891531498672000712453025871900109634520400529100",
+  "steps": [
+    {
+      "text": "Tipo 4. Due angoli, riga otto, colonna due e riga otto, colonna nove, hanno solo la coppia sette e otto. Gli altri due, riga nove, colonna due e riga nove, colonna nove, hanno anche altro.",
+      "audio": "course/audio/06-04/m1.mp3",
+      "durationMs": 12456,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 12246
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "note r8c2: 7 8",
+        "note r8c9: 7 8",
+        "note r9c2: 6 7 8",
+        "note r9c9: 6 7 8",
+        "colora r8c2 giallo",
+        "colora r8c9 giallo",
+        "colora r9c2 blu",
+        "colora r9c9 blu"
+      ]
+    },
+    {
+      "text": "Ora guarda il sette: in tutta quella unità comune, il sette può stare solo nei due angoli blu. Quindi uno dei due è sette.",
+      "audio": "course/audio/06-04/m2.mp3",
+      "durationMs": 9096,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 8626
+        }
+      ],
+      "scene": [
+        "evidenzia cella r9c2",
+        "evidenzia cella r9c9"
+      ]
+    },
+    {
+      "text": "Se l'altro angolo blu fosse otto, avremmo il rettangolo mortale con sette e otto. Questo vale perché una griglia ben fatta ha una sola soluzione, quindi l'otto non può stare in nessuno dei due. Togliamo l'otto da riga nove, colonna due e riga nove, colonna nove.",
+      "audio": "course/audio/06-04/m3.mp3",
+      "durationMs": 16944,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 16624
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "togli r9c2: 8",
+        "togli r9c9: 8"
+      ]
+    },
+    {
+      "text": "Tipo 5, a parole: se la stessa cifra in più sta in tre angoli del rettangolo, una di quelle tre celle deve essere quella cifra, per evitare il rettangolo mortale. Chi vede tutte e tre perde la cifra. Qui non lo vediamo su una griglia, ma il ragionamento è identico al tipo 2.",
+      "audio": "course/audio/06-04/m4.mp3",
+      "durationMs": 17184,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 16994
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Tipo 6, in diagonale. Rettangolo riga tre, colonna uno, riga tre, colonna due, riga sei, colonna uno e riga sei, colonna due. Gli angoli riga tre, colonna due e riga sei, colonna uno hanno solo sei e nove. In ogni riga e colonna del rettangolo, il nove può stare solo nel rettangolo.",
+      "audio": "course/audio/06-04/m5.mp3",
+      "durationMs": 21864,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 21664
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r3c1: 3 6 9",
+        "note r3c2: 6 9",
+        "note r6c1: 6 9",
+        "note r6c2: 6 8 9",
+        "colora r3c2 giallo",
+        "colora r6c1 giallo",
+        "colora r3c1 blu",
+        "colora r6c2 blu"
+      ]
+    },
+    {
+      "text": "Se il nove fosse in riga tre, colonna uno, andrebbe anche in riga sei, colonna due, e gli altri due angoli sarebbero l'altra cifra: rettangolo mortale. Quindi il nove va tolto dai due angoli blu: riga tre, colonna uno e riga sei, colonna due.",
+      "audio": "course/audio/06-04/m6.mp3",
+      "durationMs": 16944,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 16704
+        }
+      ],
+      "scene": [
+        "togli r3c1: 9",
+        "togli r6c2: 9"
+      ]
+    },
+    {
+      "text": "Riepilogo: tipo 4, un link forte sulla coppia. Tipo 5, la stessa cifra in tre angoli. Tipo 6, la cifra in diagonale con quattro link forti.",
+      "audio": "course/audio/06-04/m7.mp3",
+      "durationMs": 10824,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 10604
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa serve al tipo 4?",
+      "choices": [
+        "la cifra della coppia può stare solo nei due angoli con cifre in più",
+        "una riga vuota",
+        "tre angoli uguali"
+      ],
+      "correct": 0,
+      "why": "Quel link forte fa sì che togliere l'altra cifra della coppia eviti il rettangolo mortale."
+    },
+    {
+      "q": "Nel tipo 5, chi perde la cifra?",
+      "choices": [
+        "gli angoli stessi",
+        "nessuno",
+        "le celle che vedono tutti gli angoli con la cifra in più"
+      ],
+      "correct": 2,
+      "why": "Una di quelle celle è la cifra, chi le vede tutte non può averla."
+    },
+    {
+      "q": "Nel tipo 6 quali cifre si tolgono?",
+      "choices": [
+        "entrambe le cifre della coppia dagli angoli",
+        "la cifra con i link forti dai due angoli in diagonale",
+        "niente"
+      ],
+      "correct": 1,
+      "why": "Se restasse, ci sarebbe il rettangolo mortale."
+    }
+  ]
+}

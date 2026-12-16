@@ -1,0 +1,129 @@
+{
+  "id": "02-02",
+  "title": "Scansione per riquadri e per fasce",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Ci sono due modi di scansionare. Il primo è per numero, come hai visto. Il secondo è per fasce. Una fascia sono tre righe, oppure tre colonne, prese insieme. Contiene tre riquadri.",
+      "audio": "course/audio/02-02/m1.mp3",
+      "durationMs": 13104,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 12864
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia colonna 1",
+        "evidenzia colonna 2",
+        "evidenzia colonna 3"
+      ]
+    },
+    {
+      "text": "Guardiamo la fascia delle prime tre colonne e il numero sei. Il sei è già nel riquadro uno, in colonna uno. Ed è già nel riquadro sette, in colonna due.",
+      "audio": "course/audio/02-02/m2.mp3",
+      "durationMs": 10944,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10694
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 6"
+      ]
+    },
+    {
+      "text": "Il riquadro quattro, in mezzo, è l'unico senza sei. Le colonne uno e due sono già occupate dai due sei. Il sei, nel riquadro quattro, può stare solo in colonna tre.",
+      "audio": "course/audio/02-02/m3.mp3",
+      "durationMs": 12024,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 11824
+        }
+      ],
+      "scene": [
+        "barra colonna 1 nel riquadro 4",
+        "barra colonna 2 nel riquadro 4"
+      ]
+    },
+    {
+      "text": "In colonna tre ci sono tre caselle. Ma la riga quattro ha già un sei, e anche la riga sei.",
+      "audio": "course/audio/02-02/m4.mp3",
+      "durationMs": 7056,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 6746
+        }
+      ],
+      "scene": [
+        "barra riga 4 nel riquadro 4",
+        "barra riga 6 nel riquadro 4"
+      ]
+    },
+    {
+      "text": "Resta la riga cinque, colonna tre. Il sei va lì.",
+      "audio": "course/audio/02-02/m5.mp3",
+      "durationMs": 4704,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 4064
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c3",
+        "scrivi r5c3=6"
+      ]
+    },
+    {
+      "text": "Il trucco è questo: due riquadri della fascia hanno già il numero, e lasciano indicata la colonna, o la riga, del terzo. Guarda sempre la fascia intera, non un riquadro alla volta.",
+      "audio": "course/audio/02-02/m6.mp3",
+      "durationMs": 12048,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 11828
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cos'è una fascia?",
+      "choices": [
+        "un riquadro",
+        "tre righe o tre colonne messe insieme",
+        "una riga sola"
+      ],
+      "correct": 1,
+      "why": "Una fascia raccoglie tre riquadri allineati."
+    },
+    {
+      "q": "In una fascia, due riquadri hanno già il sei. Cosa ci dice sul terzo?",
+      "choices": [
+        "che il sei non c'è",
+        "niente",
+        "il sei sta nelle righe o colonne libere"
+      ],
+      "correct": 2,
+      "why": "I due sei occupano due righe o due colonne: il terzo sei può stare solo nella terza."
+    },
+    {
+      "q": "Nel riquadro quattro, in quale casella va il sei?",
+      "choices": [
+        "riga quattro, colonna tre",
+        "riga sei, colonna tre",
+        "riga cinque, colonna tre"
+      ],
+      "correct": 2,
+      "why": "Le righe quattro e sei hanno già un sei, quindi resta la riga cinque."
+    }
+  ]
+}

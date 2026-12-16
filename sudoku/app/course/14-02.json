@@ -1,0 +1,139 @@
+{
+  "id": "14-02",
+  "title": "Gestire il tempo in un round",
+  "grid": "001700000068590300200600090000054973010370200009860051305287004007400500000030002",
+  "steps": [
+    {
+      "text": "In un round hai poco tempo e tante griglie. La prima regola è semplice: non risolvere nell'ordine in cui le trovi.",
+      "audio": "course/audio/14-02/m1.mp3",
+      "durationMs": 7416,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 7066
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Guarda tutte le griglie per dieci secondi. Come? Contando i numeri dati. Una griglia con tanti numeri, come questa, che ne ha trentacinque, di solito è facile. Una con pochi, ventitré o ventiquattro, di solito è dura.",
+      "audio": "course/audio/14-02/m2.mp3",
+      "durationMs": 14904,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14694
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Comincia dalle facili. Sono punti sicuri, e ti fanno scaldare. Ho provato tre griglie con il programma. La prima si risolve con soli singoli. La seconda ha bisogno di qualcosa in più dopo una ventina di singoli. La terza non si lascia risolvere dalle tecniche semplici: il programma si ferma.",
+      "audio": "course/audio/14-02/m3.mp3",
+      "durationMs": 20544,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 20314
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Allora la terza va lasciata per ultima. E se non vedi il passo, non restare fermo: se per un minuto circa non scrivi niente di nuovo, passa a un'altra griglia. Tornerai con occhi nuovi.",
+      "audio": "course/audio/14-02/m4.mp3",
+      "durationMs": 10656,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10416
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Un'ultima regola: stabilisci un tempo massimo per griglia prima di cominciare. Se lo superi, decidi in quel momento. Il tempo che passi a guardare non dà punti.",
+      "audio": "course/audio/14-02/m5.mp3",
+      "durationMs": 9408,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 9358
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In che ordine conviene affrontare le griglie di un round?",
+      "choices": [
+        "prima la più difficile",
+        "prima le facili, le più dure per ultime",
+        "nell'ordine in cui compaiono"
+      ],
+      "correct": 1,
+      "why": "Le facili danno punti sicuri e tempo da investire sulle altre."
+    },
+    {
+      "q": "Se per circa un minuto non scrivi niente di nuovo, cosa fai?",
+      "choices": [
+        "scrivo a caso",
+        "cambio griglia o cambio metodo",
+        "continuo a guardare"
+      ],
+      "correct": 1,
+      "why": "Il tempo passato a guardare non dà punti: torni con occhi nuovi."
+    },
+    {
+      "q": "Come si riconosce a colpo d'occhio una griglia facile?",
+      "choices": [
+        "ha le diagonali piene",
+        "ha solo numeri pari",
+        "ha molti numeri dati"
+      ],
+      "correct": 2,
+      "why": "In generale con più numeri dati ci sono più singoli."
+    },
+    {
+      "q": "ESERCIZIO: griglia facile 001700000068590300200600090000054973010370200009860051305287004007400500000030002 — obiettivo 4 minuti",
+      "choices": [
+        "Fatto entro il tempo",
+        "Più lento",
+        "Non provato"
+      ],
+      "correct": 0,
+      "why": "Si risolve con soli singoli. L'obiettivo è provvisorio: l'importante è confrontarti con il tuo tempo precedente."
+    },
+    {
+      "q": "ESERCIZIO: griglia media 607208009000060000000300050000076000001000000240809000000650030034010020000000901 — obiettivo 8 minuti",
+      "choices": [
+        "Fatto entro il tempo",
+        "Più lento",
+        "Non provato"
+      ],
+      "correct": 0,
+      "why": "Dopo i singoli servono candidati bloccati. Obiettivo provvisorio."
+    },
+    {
+      "q": "ESERCIZIO: griglia dura 102000000030006090000000001040007060000200009010009003370000040000095070500803000 — obiettivo: prova solo dopo le altre, fino a 15 minuti",
+      "choices": [
+        "Fatto entro il tempo",
+        "Più lento",
+        "Non provato"
+      ],
+      "correct": 0,
+      "why": "Le tecniche semplici non bastano: è la griglia da lasciare per ultima. Obiettivo provvisorio."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "09-06",
+  "title": "Come si valuta la difficoltà di un Sudoku",
+  "grid": "301040000800060124002007090700209000100000800050008002070820630000503000008071050",
+  "steps": [
+    {
+      "text": "Un Sudoku è facile, medio o difficile, ma che cosa vuol dire? Un modo semplice e onesto: si guarda la tecnica più difficile che serve per finirlo.",
+      "audio": "course/audio/09-06/m1.mp3",
+      "durationMs": 10224,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 9964
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Il metodo è una scala. Scalino uno: solo singoli. Scalino due: servono anche i candidati bloccati. Scalino tre: le coppie e le triple. Scalino quattro: i pesci. Scalino cinque: serve provare, cioè una forzatura.",
+      "audio": "course/audio/09-06/m2.mp3",
+      "durationMs": 17088,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 16868
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ecco quattro griglie provate con un programma. La prima, con quaranta numeri dati, si risolve con quarantuno singoli e basta. È scalino uno.",
+      "audio": "course/audio/09-06/m3.mp3",
+      "durationMs": 9936,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9616
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "La seconda ha trenta numeri e richiede cinque volte i candidati bloccati. Scalino due.",
+      "audio": "course/audio/09-06/m4.mp3",
+      "durationMs": 5784,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 5474
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Quella che stai guardando, la terza, ha anche trenta numeri. Serve un candidato bloccato e una coppia o tripla nuda o nascosta. Scalino tre.",
+      "audio": "course/audio/09-06/m5.mp3",
+      "durationMs": 10344,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10114
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "La quarta ha trentaquattro numeri, ma a un certo punto i singoli e le tecniche semplici non bastano più, e in questa scala serve una forzatura. Scalino cinque.",
+      "audio": "course/audio/09-06/m6.mp3",
+      "durationMs": 10416,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 10156
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Nota una cosa. Il numero di caselle già date non decide la difficoltà: la quarta ha più numeri della seconda e della terza, ed è la più difficile. Conta la mossa più difficile da trovare.",
+      "audio": "course/audio/09-06/m7.mp3",
+      "durationMs": 11616,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 11386
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Attenzione: questa è la nostra scala, fatta con i nostri strumenti. Altri programmi usano altri punteggi, e alcune tecniche, come le ali e le catene, in questa scala non ci sono. Quindi il numero conta meno del confronto: il tuo livello cresce se riesci a finire griglie di scalini più alti.",
+      "audio": "course/audio/09-06/m8.mp3",
+      "durationMs": 18696,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 18476
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa decide la difficoltà di un Sudoku, in questa scala?",
+      "choices": [
+        "la tecnica più difficile necessaria",
+        "il tempo di chi lo risolve",
+        "il numero di caselle vuote"
+      ],
+      "correct": 0,
+      "why": "Si prende la tecnica più alta che serve per finire la griglia."
+    },
+    {
+      "q": "Una griglia con più numeri dati è sempre più facile?",
+      "choices": [
+        "sì, sempre",
+        "solo se è simmetrica",
+        "no: può servire una forzatura anche con molti numeri"
+      ],
+      "correct": 2,
+      "why": "La quarta griglia ha trentaquattro numeri e richiede una forzatura; altre con trenta si risolvono con tecniche più semplici."
+    },
+    {
+      "q": "Perché non confrontare i punteggi di programmi diversi?",
+      "choices": [
+        "usano scale e tecniche diverse",
+        "sono sempre uguali",
+        "non esistono"
+      ],
+      "correct": 0,
+      "why": "Ogni programma ha tecniche e pesi propri, quindi i numeri non sono comparabili."
+    }
+  ]
+}

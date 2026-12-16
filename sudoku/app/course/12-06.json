@@ -1,0 +1,142 @@
+{
+  "id": "12-06",
+  "title": "Consecutivi",
+  "grid": "600200008000300902000000005000006090000000000060590400040100809800000000907000000",
+  "steps": [
+    {
+      "text": "Nel Sudoku con numeri consecutivi, tra due caselle vicine può esserci una barretta. Vuol dire che i loro numeri sono consecutivi: tre e quattro, sette e otto, e così via.",
+      "audio": "course/audio/12-06/m1.mp3",
+      "durationMs": 12264,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 11864
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cella r6c1",
+        "evidenzia cella r6c2"
+      ]
+    },
+    {
+      "text": "E se la barretta non c'è? Allora le due caselle non sono consecutive. Questa seconda parte è la regola dei puzzle fatti bene: l'assenza del segno è un'informazione.",
+      "audio": "course/audio/12-06/m2.mp3",
+      "durationMs": 10968,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10968
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Guarda riga sei, colonna uno. Accanto, in colonna due, c'è un sei. E tra le due caselle c'è la barretta.",
+      "audio": "course/audio/12-06/m3.mp3",
+      "durationMs": 8568,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 8298
+        }
+      ],
+      "scene": [
+        "evidenzia cella r6c1",
+        "evidenzia cella r6c2"
+      ]
+    },
+    {
+      "text": "Allora la casella può essere cinque o sette, i vicini del sei. Nella riga sei però c'è già un cinque, in colonna quattro.",
+      "audio": "course/audio/12-06/m4.mp3",
+      "durationMs": 8616,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 8386
+        }
+      ],
+      "scene": [
+        "note r6c1: 5 7",
+        "evidenzia cella r6c4"
+      ]
+    },
+    {
+      "text": "Resta il sette.",
+      "audio": "course/audio/12-06/m5.mp3",
+      "durationMs": 2064,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 1794
+        }
+      ],
+      "scene": [
+        "togli r6c1: 5",
+        "scrivi r6c1=7"
+      ]
+    },
+    {
+      "text": "Un trucco: una barretta tra due caselle non può unire numeri ai due estremi. Due consecutivi sono sempre coppie come uno e due, due e tre. Mai un uno e un nove.",
+      "audio": "course/audio/12-06/m6.mp3",
+      "durationMs": 13296,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 13006
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Usa le barrette per fare piccole catene: se tre caselle sono unite da due barrette in fila, sono tre numeri di seguito, nell'ordine crescente o decrescente.",
+      "audio": "course/audio/12-06/m7.mp3",
+      "durationMs": 9624,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 9354
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa vuol dire una barretta tra due caselle?",
+      "choices": [
+        "la somma è dieci",
+        "i numeri sono consecutivi",
+        "i numeri sono uguali"
+      ],
+      "correct": 1,
+      "why": "La differenza è uno."
+    },
+    {
+      "q": "Senza barretta tra due caselle vicine...",
+      "choices": [
+        "possono essere qualsiasi",
+        "i numeri non sono consecutivi",
+        "sono uguali"
+      ],
+      "correct": 1,
+      "why": "In questa variante l'assenza del segno è una regola."
+    },
+    {
+      "q": "Una casella ha accanto un sei con barretta, ed è già presente un cinque nella riga. Cosa può essere?",
+      "choices": [
+        "cinque",
+        "sei",
+        "sette"
+      ],
+      "correct": 2,
+      "why": "Sei è consecutivo di cinque e sette; il cinque è già usato."
+    }
+  ]
+}

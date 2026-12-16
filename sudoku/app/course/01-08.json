@@ -1,0 +1,156 @@
+{
+  "id": "01-08",
+  "title": "Il singolo nudo — una casella con un solo candidato",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Dopo il singolo nascosto, il suo gemello: il singolo nudo. Qui non guardiamo un numero. Guardiamo una casella. Se una casella ha un solo candidato, quello è il suo numero.",
+      "audio": "course/audio/01-08/m1.mp3",
+      "durationMs": 12816,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 12606
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Guardiamo la casella al centro, riga cinque, colonna cinque.",
+      "audio": "course/audio/01-08/m2.mp3",
+      "durationMs": 5328,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 5108
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c5"
+      ]
+    },
+    {
+      "text": "Nella sua riga ci sono quattro, otto, tre e uno.",
+      "audio": "course/audio/01-08/m3.mp3",
+      "durationMs": 4368,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 4088
+        }
+      ],
+      "scene": [
+        "evidenzia riga 5"
+      ]
+    },
+    {
+      "text": "Nella sua colonna ci sono sette, nove, sei, due, uno e otto.",
+      "audio": "course/audio/01-08/m4.mp3",
+      "durationMs": 6216,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 5926
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia colonna 5",
+        "evidenzia cella r5c5"
+      ]
+    },
+    {
+      "text": "Nel suo riquadro ci sono sei, otto, tre e due.",
+      "audio": "course/audio/01-08/m5.mp3",
+      "durationMs": 5016,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 4756
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia riquadro 5",
+        "evidenzia cella r5c5"
+      ]
+    },
+    {
+      "text": "Mettiamo tutto insieme. Ci sono uno, due, tre, quattro, sei, sette, otto e nove. Manca solo il cinque.",
+      "audio": "course/audio/01-08/m6.mp3",
+      "durationMs": 10224,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 9994
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r5c5: 5"
+      ]
+    },
+    {
+      "text": "La casella ha un solo candidato. Ci scriviamo il cinque.",
+      "audio": "course/audio/01-08/m7.mp3",
+      "durationMs": 5136,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 4916
+        }
+      ],
+      "scene": [
+        "scrivi r5c5=5"
+      ]
+    },
+    {
+      "text": "Attenzione: la scansione del cinque non lo avrebbe trovato, perché nel riquadro il cinque ha tre posti possibili. Per questo servono le note.",
+      "audio": "course/audio/01-08/m8.mp3",
+      "durationMs": 9504,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 9294
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cos'è un singolo nudo?",
+      "choices": [
+        "un numero con un solo posto",
+        "una casella vuota",
+        "una casella con un solo candidato"
+      ],
+      "correct": 2,
+      "why": "Il singolo nudo guarda la casella: se ha un solo candidato, quello è il suo numero."
+    },
+    {
+      "q": "Che differenza c'è col singolo nascosto?",
+      "choices": [
+        "nessuna",
+        "il nudo è sbagliato",
+        "il nudo guarda la casella, il nascosto guarda il numero"
+      ],
+      "correct": 2,
+      "why": "Nel nascosto un numero ha un solo posto, nel nudo una casella ha un solo numero."
+    },
+    {
+      "q": "La casella riga cinque, colonna cinque vede tutti i numeri tranne il cinque. Cosa scrivi?",
+      "choices": [
+        "sette",
+        "cinque",
+        "niente"
+      ],
+      "correct": 1,
+      "why": "Con un solo candidato rimasto la casella è risolta."
+    }
+  ]
+}

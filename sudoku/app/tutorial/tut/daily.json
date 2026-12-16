@@ -1,0 +1,86 @@
+{
+ "titolo": "Sfida giornaliera",
+ "icona": "📅",
+ "passi": [
+  {
+   "t": "La Sfida giornaliera: ogni giorno una griglia nuova, uguale per tutti i giocatori del mondo. La trovi nella Home, nella sezione Sfida.",
+   "a": "audio/daily-1.mp3",
+   "ms": 9504,
+   "s": "<h4>Home · Sfida</h4><div class=\"gc hl\"><b>📅 Sfida giornaliera</b><small>Serie: 0 giorni</small></div><div class=\"g2\"><i>🌍</i><span>La stanza</span></div><div class=\"g2\"><i>⚔️</i><span>Batti un amico</span></div>",
+   "f": [
+    300,
+    120
+   ]
+  },
+  {
+   "t": "Tocca il riquadro per iniziare. La griglia è la stessa per tutti: nessuno parte avvantaggiato, conta solo come la risolvi.",
+   "a": "audio/daily-2.mp3",
+   "ms": 8304,
+   "s": "<h4>Sfida di oggi</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    200,
+    230
+   ]
+  },
+  {
+   "t": "Gioca con calma: conta solo la prima volta che la completi, quindi affrontala con attenzione.",
+   "a": "audio/daily-3.mp3",
+   "ms": 6288,
+   "s": "<h4>Sfida di oggi</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"h\"></i><i class=\"h\"></i><i class=\"\">7</i><i class=\"h\"></i><i class=\"h\"></i><i class=\"h\"></i><i class=\"h\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    150,
+    120
+   ]
+  },
+  {
+   "t": "Quando finisci vedi il tempo e i punti. Il tuo risultato entra nella classifica mondiale del giorno.",
+   "a": "audio/daily-4.mp3",
+   "ms": 7224,
+   "s": "<h4>Completata!</h4><div class=\"ctr\"><div class='big'>08:42</div><div class='gs'>1.240 punti · 0 errori</div><div class=\"gb hl\">🏆 In classifica oggi</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  },
+  {
+   "t": "Dopo averla fatta, il riquadro mostra il bollino Fatta, con il tuo risultato. Per una nuova griglia, torna domani.",
+   "a": "audio/daily-5.mp3",
+   "ms": 7488,
+   "s": "<h4>Home · Sfida</h4><div class=\"gc hl\"><b>📅 Sfida giornaliera</b><small>Fatta ✓ · 08:42</small></div>",
+   "f": [
+    300,
+    120
+   ]
+  },
+  {
+   "t": "Ogni giorno di fila accende la tua Serie. Con sette giorni ottieni l'obiettivo Una settimana di slancio, con trenta il Mese perfetto.",
+   "a": "audio/daily-6.mp3",
+   "ms": 8448,
+   "s": "<h4>Obiettivi</h4><div class=\"g2 hl\"><i>🔥</i><span>Una settimana di slancio<small>7 giorni di fila</small></span></div><div class=\"g2 hl\"><i>🏅</i><span>Mese perfetto<small>30 giorni di fila</small></span></div><div class=\"g2\"><i>📅</i><span>Sfida accettata<small>la prima sfida</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Vuoi confrontarti con gli amici? Condividi il tuo link: quando un amico apre il suo, il suo risultato compare nella Classifica del giorno.",
+   "a": "audio/daily-7.mp3",
+   "ms": 8808,
+   "s": "<h4>Classifica del giorno</h4><div class=\"g2 hl\"><i>🥇</i><span>Tu<small>08:42</small></span></div><div class=\"g2\"><i>🥈</i><span>Marta<small>09:10</small></span></div><div class=\"g2\"><i>🥉</i><span>Luca<small>11:03</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Ecco la Sfida giornaliera: una griglia al giorno, per tutti. Ci vediamo domani!",
+   "a": "audio/daily-8.mp3",
+   "ms": 5424,
+   "s": "<h4>Sfida giornaliera</h4><div class=\"ctr\"><div class='big'>📅</div><div class=\"gb hl\">Torna domani</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  }
+ ]
+}

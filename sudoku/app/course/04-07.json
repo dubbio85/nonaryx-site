@@ -1,0 +1,162 @@
+{
+  "id": "04-07",
+  "title": "Turbot Fish — e come tutti questi disegni sono parenti",
+  "grid": "958612347047593028302874509709346005003725904504981073231458796475169832896237451",
+  "steps": [
+    {
+      "text": "Un nome nuovo per un'idea che già conosci: Turbot Fish, rombo. È qualsiasi catena di tre link su un solo numero: forte, debole, forte. Guardiamo l'uno.",
+      "audio": "course/audio/04-07/m1.mp3",
+      "durationMs": 11328,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 11288
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 1"
+      ]
+    },
+    {
+      "text": "Primo link, forte: nella riga tre l'uno ha solo due posti, colonna due e colonna otto.",
+      "audio": "course/audio/04-07/m2.mp3",
+      "durationMs": 7128,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 6788
+        }
+      ],
+      "scene": [
+        "evidenzia riga 3",
+        "note r3c2: 1 6",
+        "note r3c8: 1 6",
+        "link forte r3c8:1 - r3c2:1"
+      ]
+    },
+    {
+      "text": "Secondo link, debole: dalla riga tre, colonna due, alla riga due, colonna uno. Si vedono: stanno nello stesso riquadro.",
+      "audio": "course/audio/04-07/m3.mp3",
+      "durationMs": 9096,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 8856
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 1",
+        "note r2c1: 1 6",
+        "link debole r3c2:1 - r2c1:1"
+      ]
+    },
+    {
+      "text": "Terzo link, forte: nella colonna uno l'uno ha solo due posti, riga due e riga cinque.",
+      "audio": "course/audio/04-07/m4.mp3",
+      "durationMs": 7128,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 6788
+        }
+      ],
+      "scene": [
+        "evidenzia colonna 1",
+        "note r5c1: 1 6",
+        "link forte r2c1:1 - r5c1:1"
+      ]
+    },
+    {
+      "text": "Segui la catena. Se la riga tre, colonna otto, non è uno, lo è la riga tre, colonna due. Allora la riga due, colonna uno, non lo è, e lo è la riga cinque, colonna uno. Quindi una delle due estremità è uno.",
+      "audio": "course/audio/04-07/m5.mp3",
+      "durationMs": 17496,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 17266
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c8",
+        "evidenzia cella r5c1"
+      ]
+    },
+    {
+      "text": "Una casella che vede tutte e due le estremità non può essere uno. Riga cinque, colonna otto: la riga cinque la collega all'estremità sinistra, la colonna otto all'estremità in alto. Via l'uno.",
+      "audio": "course/audio/04-07/m6.mp3",
+      "durationMs": 13344,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 13104
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r5c8: 1 6 8",
+        "togli r5c8: 1"
+      ]
+    },
+    {
+      "text": "Ecco la parentela. Se il link debole sta nel riquadro e i forti sono una riga e una colonna, è un kite. Se il debole è in una colonna e i forti sono due righe, è uno skyscraper. Il rettangolo vuoto ha il debole nel riquadro, con la croce. Sono tutti turbot.",
+      "audio": "course/audio/04-07/m7.mp3",
+      "durationMs": 17928,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 17728
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Se ricordi la forma generale, non devi imparare nomi: basta forte, debole, forte.",
+      "audio": "course/audio/04-07/m8.mp3",
+      "durationMs": 6744,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 6484
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Come è fatto un Turbot Fish?",
+      "choices": [
+        "link forte, link debole, link forte, sulla stessa cifra",
+        "due link deboli",
+        "tre link forti"
+      ],
+      "correct": 0,
+      "why": "La parte centrale è debole."
+    },
+    {
+      "q": "Quale tecnica ha il link debole in una colonna e due righe forti?",
+      "choices": [
+        "skyscraper",
+        "coppia nuda",
+        "X-Wing"
+      ],
+      "correct": 0,
+      "why": "Lo skyscraper è un turbot di questo tipo."
+    },
+    {
+      "q": "Dove si toglie la cifra?",
+      "choices": [
+        "nelle caselle che vedono entrambe le estremità",
+        "nelle estremità",
+        "sul link debole"
+      ],
+      "correct": 0,
+      "why": "Una delle estremità è sicuramente quella cifra."
+    }
+  ]
+}

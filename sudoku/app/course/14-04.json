@@ -1,0 +1,147 @@
+{
+  "id": "14-04",
+  "title": "Round di Sudoku classico, strategie",
+  "grid": "000004030800009715392005000230000080006000050007000000000092570003750840751648093",
+  "steps": [
+    {
+      "text": "Un round di Sudoku classico premia chi ha un metodo. Ecco il mio, in cinque mosse. Prima: la passata a fasce. Guarda le tre righe in alto, poi le tre colonne, cercando i numeri già presenti due volte. Dove il terzo manca, il suo posto spesso si vede.",
+      "audio": "course/audio/14-04/m1.mp3",
+      "durationMs": 19704,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 19494
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 9"
+      ]
+    },
+    {
+      "text": "Seconda: scrivi pochi appunti. Non tutti i candidati: solo quando in un riquadro una cifra ha due sole caselle libere. Lì segna «o questo o quello». È più veloce, e fa saltare all'occhio i passi dopo.",
+      "audio": "course/audio/14-04/m2.mp3",
+      "durationMs": 14184,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 13944
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Terza: il progresso porta progresso. Appena scrivi un numero, guarda subito quel numero: la stessa cifra, le sue righe, colonne e riquadro. Spesso apre il passo successivo.",
+      "audio": "course/audio/14-04/m3.mp3",
+      "durationMs": 11976,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 11896
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Quarta: non cancellare, scrivi. Cancellare costa tempo. Se hai una nota e metti il numero, scrivilo sopra.",
+      "audio": "course/audio/14-04/m4.mp3",
+      "durationMs": 8208,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 7978
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Quinta: il limite. Se per un minuto non scrivi niente, cambi modo. Tentativi in testa, colorazione, o un'altra griglia.",
+      "audio": "course/audio/14-04/m5.mp3",
+      "durationMs": 8304,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 8234
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ho preparato tre griglie, una facile, una media e una più dura. Provale in ordine, e segna i tuoi tempi: fra un mese, riprovale rimescolate.",
+      "audio": "course/audio/14-04/m6.mp3",
+      "durationMs": 10656,
+      "markers": [],
+      "scene": []
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa si cerca nella passata a fasce?",
+      "choices": [
+        "numeri già presenti due volte nella fascia, per trovare il posto del terzo",
+        "la griglia più difficile",
+        "i numeri dispari"
+      ],
+      "correct": 0,
+      "why": "Con due copie nella fascia, il terzo posto spesso è unico."
+    },
+    {
+      "q": "Perché scrivere pochi appunti in gara?",
+      "choices": [
+        "è più veloce e basta per i passi successivi",
+        "costa più punti",
+        "non serve scrivere"
+      ],
+      "correct": 0,
+      "why": "Gli appunti «o questo o quello» sono pochi e aiutano molto."
+    },
+    {
+      "q": "Cosa fai appena scrivi un numero?",
+      "choices": [
+        "cancello gli appunti",
+        "cambio griglia",
+        "guardo subito quella cifra in righe, colonne e riquadro"
+      ],
+      "correct": 2,
+      "why": "Il progresso porta progresso: da quel numero spesso nasce il passo seguente."
+    },
+    {
+      "q": "ESERCIZIO: griglia 1, facile 000004030800009715392005000230000080006000050007000000000092570003750840751648093 — obiettivo 4 minuti",
+      "choices": [
+        "Fatto entro il tempo",
+        "Più lento",
+        "Non provato"
+      ],
+      "correct": 0,
+      "why": "Soli singoli. Obiettivo provvisorio."
+    },
+    {
+      "q": "ESERCIZIO: griglia 2, media 050000049000000037020010005086020000007900000040605070001500000000000080805032004 — obiettivo 8 minuti",
+      "choices": [
+        "Fatto entro il tempo",
+        "Più lento",
+        "Non provato"
+      ],
+      "correct": 0,
+      "why": "Servono i candidati bloccati. Obiettivo provvisorio."
+    },
+    {
+      "q": "ESERCIZIO: griglia 3, dura 000050080001000600200081000000004009000300020730520000040970000300000048520000300 — obiettivo 12 minuti",
+      "choices": [
+        "Fatto entro il tempo",
+        "Più lento",
+        "Non provato"
+      ],
+      "correct": 0,
+      "why": "Servono coppie o triple. Obiettivo provvisorio."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "06-08",
+  "title": "Quando le tecniche di unicità sono sicure e quando no",
+  "grid": "400926700209753000307841209728634900900287000634195872842369007196578020573412698",
+  "steps": [
+    {
+      "text": "Le tecniche di unicità funzionano solo se la griglia ha una sola soluzione. Qui la griglia è del nostro gioco, e abbiamo controllato con un programma che la soluzione è una sola.",
+      "audio": "course/audio/06-08/m1.mp3",
+      "durationMs": 12336,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 12116
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Guarda il rettangolo riga uno, colonna due, riga uno, colonna tre, riga cinque, colonna due e riga cinque, colonna tre. Tre angoli hanno solo uno e cinque, e riga uno, colonna due ha altro. È un tipo 1: possiamo togliere l'uno e il cinque da riga uno, colonna due.",
+      "audio": "course/audio/06-08/m2.mp3",
+      "durationMs": 19968,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 19738
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r1c2: 1 5 8",
+        "note r1c3: 1 5",
+        "note r5c2: 1 5",
+        "note r5c3: 1 5",
+        "colora r1c3 verde",
+        "colora r5c2 verde",
+        "colora r5c3 verde",
+        "colora r1c2 rosso",
+        "togli r1c2: 1",
+        "togli r1c2: 5"
+      ]
+    },
+    {
+      "text": "Ora immagina una griglia con due soluzioni, per esempio scritta male. Lì il rettangolo mortale può esistere davvero, e proprio le cifre che stiamo per togliere potrebbero essere quelle giuste. La mossa sarebbe sbagliata, senza che tu te ne accorga.",
+      "audio": "course/audio/06-08/m3.mp3",
+      "durationMs": 15744,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 15504
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Quando sei sicuro: nelle griglie del nostro gioco e nei Sudoku pubblicati con cura, la soluzione è una sola. Quando non sei sicuro: griglie scritte a mano, copiate male, o con un errore tuo che hai fatto senza accorgerti. In quel caso non usare l'unicità, e controlla prima la griglia.",
+      "audio": "course/audio/06-08/m4.mp3",
+      "durationMs": 18408,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 18158
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Regola pratica: usa prima le tecniche che non dipendono dall'unicità. L'unicità è l'ultima carta, da giocare solo se la griglia è sicura.",
+      "audio": "course/audio/06-08/m5.mp3",
+      "durationMs": 9024,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 8764
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quando le tecniche di unicità sono sicure?",
+      "choices": [
+        "quando la griglia ha una sola soluzione",
+        "mai",
+        "sempre"
+      ],
+      "correct": 0,
+      "why": "Il loro ragionamento parte dall'unicità."
+    },
+    {
+      "q": "Cosa può succedere se la griglia ha due soluzioni?",
+      "choices": [
+        "una mossa di unicità può togliere una cifra giusta",
+        "niente di particolare",
+        "la griglia si risolve da sola"
+      ],
+      "correct": 0,
+      "why": "Il ragionamento parte da una cosa falsa: che la soluzione sia una sola."
+    },
+    {
+      "q": "Quale ordine conviene?",
+      "choices": [
+        "non importa",
+        "prima le tecniche senza unicità",
+        "prima l'unicità"
+      ],
+      "correct": 1,
+      "why": "Le tecniche di unicità si usano dopo le altre, solo se si è sicuri."
+    }
+  ]
+}

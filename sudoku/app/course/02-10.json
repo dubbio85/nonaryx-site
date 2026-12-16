@@ -1,0 +1,128 @@
+{
+  "id": "02-10",
+  "title": "Gli errori più comuni dei principianti",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Imparare dagli errori degli altri costa meno. Ecco i tre errori più comuni, con come riconoscerli subito.",
+      "audio": "course/audio/02-10/m1.mp3",
+      "durationMs": 7224,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 6904
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Primo errore: note che non sono aggiornate. Dopo il cinque al centro, la casella riga sei, colonna quattro ha ancora la nota cinque e nove.",
+      "audio": "course/audio/02-10/m2.mp3",
+      "durationMs": 10536,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10276
+        }
+      ],
+      "scene": [
+        "scrivi r5c5=5",
+        "note r6c4: 5 9",
+        "evidenzia cella r6c4"
+      ]
+    },
+    {
+      "text": "Ma il cinque è già nel riquadro. Quella nota è vecchia. Con la nota vecchia perdi un singolo nudo: la casella è un nove. Prima di cercare, aggiorna.",
+      "audio": "course/audio/02-10/m3.mp3",
+      "durationMs": 10296,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9976
+        }
+      ],
+      "scene": [
+        "togli r6c4: 5",
+        "colora r6c4 verde"
+      ]
+    },
+    {
+      "text": "Secondo errore: scambiare riga e colonna. Riga tre, colonna sette non è riga sette, colonna tre. Leggi sempre la riga per prima. Se hai dubbio, guarda dove brilla la casella prima di scrivere.",
+      "audio": "course/audio/02-10/m4.mp3",
+      "durationMs": 14688,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 14498
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r3c7",
+        "evidenzia cella r7c3"
+      ]
+    },
+    {
+      "text": "Terzo errore: scrivere un numero perché sembra giusto. Se ha tre candidati e non c'è una ragione, non scriverlo. Fai una nota, passa oltre, e torna dopo.",
+      "audio": "course/audio/02-10/m5.mp3",
+      "durationMs": 9768,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 9708
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Se ti accorgi di aver sbagliato, niente paura: nella prossima lezione vediamo come tornare indietro.",
+      "audio": "course/audio/02-10/m6.mp3",
+      "durationMs": 7128,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 6778
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Perché una nota non aggiornata è pericolosa?",
+      "choices": [
+        "è più lenta da scrivere",
+        "non lo è",
+        "nasconde mosse certe che sono già lì"
+      ],
+      "correct": 2,
+      "why": "Con un candidato di troppo un singolo nudo non si vede, e la mossa sfugge."
+    },
+    {
+      "q": "Una casella ha tre candidati e nessuna ragione per scegliere. Cosa fai?",
+      "choices": [
+        "li scrivi tutti",
+        "ne scegli uno",
+        "non scrivi e passi oltre"
+      ],
+      "correct": 2,
+      "why": "Se non c'è una ragione, la mossa è una scommessa."
+    },
+    {
+      "q": "Come si legge una casella?",
+      "choices": [
+        "prima la riga, poi la colonna",
+        "prima la colonna",
+        "come capita"
+      ],
+      "correct": 0,
+      "why": "Riga tre, colonna sette è diversa da riga sette, colonna tre."
+    }
+  ]
+}

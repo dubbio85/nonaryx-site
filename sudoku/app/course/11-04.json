@@ -1,0 +1,153 @@
+{
+  "id": "11-04",
+  "title": "Cosa fare quando si è bloccati — occhi nuovi sulla griglia",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Tutti restano bloccati, anche i campioni. Non vedi più nessuna mossa. Cosa fai? Prima cosa: non scrivere a caso. Scrivere tanto non è progredire.",
+      "audio": "course/audio/11-04/m1.mp3",
+      "durationMs": 10368,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 10348
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Primo trucco: cambia il modo di guardare. Se finora hai cercato cifra per cifra, prova a guardare cella per cella.",
+      "audio": "course/audio/11-04/m2.mp3",
+      "durationMs": 8016,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 7456
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Prendiamo la casella al centro, riga cinque, colonna cinque. Chiediti: quali numeri può contenere? Guarda la sua riga.",
+      "audio": "course/audio/11-04/m3.mp3",
+      "durationMs": 8568,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 8348
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c5",
+        "evidenzia riga 5"
+      ]
+    },
+    {
+      "text": "Poi la colonna.",
+      "audio": "course/audio/11-04/m4.mp3",
+      "durationMs": 1704,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 1294
+        }
+      ],
+      "scene": [
+        "evidenzia colonna 5"
+      ]
+    },
+    {
+      "text": "Poi il riquadro. Se togli tutto quello che vedi, resta un solo numero.",
+      "audio": "course/audio/11-04/m5.mp3",
+      "durationMs": 5064,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 4584
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 5",
+        "note r5c5: 5"
+      ]
+    },
+    {
+      "text": "Il cinque. Lo scriviamo.",
+      "audio": "course/audio/11-04/m6.mp3",
+      "durationMs": 2616,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 2426
+        }
+      ],
+      "scene": [
+        "scrivi r5c5=5"
+      ]
+    },
+    {
+      "text": "Secondo trucco: cambia unità. Se hai guardato le righe, guarda i riquadri. Terzo trucco: ripassa l'ultimo numero scritto, perché ha cambiato le cose attorno a sé.",
+      "audio": "course/audio/11-04/m7.mp3",
+      "durationMs": 10128,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 9988
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 5"
+      ]
+    },
+    {
+      "text": "Quarto trucco: alzati un minuto. Gli occhi nuovi sono spesso occhi riposati.",
+      "audio": "course/audio/11-04/m8.mp3",
+      "durationMs": 5784,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 5514
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Se cercavi per cifre e sei bloccato, cosa provi?",
+      "choices": [
+        "a ricominciare la griglia",
+        "a scrivere a caso",
+        "a guardare cella per cella"
+      ],
+      "correct": 2,
+      "why": "Cambiare punto di vista mostra mosse che l'altro modo non vedeva."
+    },
+    {
+      "q": "Perché ripassare l'ultimo numero scritto?",
+      "choices": [
+        "porta fortuna",
+        "ha cambiato i candidati attorno a sé",
+        "non serve"
+      ],
+      "correct": 1,
+      "why": "Ogni numero nuovo toglie candidati nella sua riga, colonna e riquadro."
+    },
+    {
+      "q": "Nel Sudoku d'esempio, quanti candidati ha la casella riga cinque colonna cinque?",
+      "choices": [
+        "due",
+        "nessuno",
+        "uno solo, il cinque"
+      ],
+      "correct": 2,
+      "why": "Riga, colonna e riquadro tolgono tutte le cifre tranne il cinque."
+    }
+  ]
+}

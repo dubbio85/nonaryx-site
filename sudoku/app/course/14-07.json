@@ -1,0 +1,112 @@
+{
+  "id": "14-07",
+  "title": "Dopo la gara, analisi e obiettivi",
+  "grid": "607208009000060000000300050000076000001000000240809000000650030034010020000000901",
+  "steps": [
+    {
+      "text": "Dopo la gara, non basta guardare il punteggio. Il punteggio dice cosa è successo, non perché.",
+      "audio": "course/audio/14-07/m1.mp3",
+      "durationMs": 6504,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 6274
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Tieni un diario. Per ogni griglia scrivi quattro cose. Il tempo. Dove ti sei fermato più a lungo. Quale errore hai fatto, se c'è stato. E quale tecnica ti è mancata. Bastano due righe.",
+      "audio": "course/audio/14-07/m2.mp3",
+      "durationMs": 13656,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 13556
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Dopo dieci gare, guarda il diario. Troverai due o tre abitudini che si ripetono: un tipo di casella che salti, una cifra che guardi sempre per ultima. Quelle sono i tuoi obiettivi. Uno solo per volta.",
+      "audio": "course/audio/14-07/m3.mp3",
+      "durationMs": 15288,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 15088
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Poi c'è la griglia di confronto. Prendi una griglia che hai risolto, per esempio questa. Dopo qualche settimana, riprovala rimescolata: scambia le cifre, sposta righe e colonne. Per te sembra nuova, ma è la stessa. Ho controllato con un programma che quella che trovi qui sotto ha lo stesso numero di passi.",
+      "audio": "course/audio/14-07/m4.mp3",
+      "durationMs": 20544,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 20314
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Se la risolvi più in fretta, è cresciuta la tua tecnica, non la tua memoria. È la misura più onesta che esista. E scrivila nel diario: il progresso, quando lo vedi scritto, ti tiene in allenamento.",
+      "audio": "course/audio/14-07/m5.mp3",
+      "durationMs": 11784,
+      "markers": [],
+      "scene": []
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa scrivere nel diario dopo una gara?",
+      "choices": [
+        "niente",
+        "solo il punteggio",
+        "tempo, punto di blocco, errori e tecnica mancata"
+      ],
+      "correct": 2,
+      "why": "Il diario serve a capire perché, non solo quanto."
+    },
+    {
+      "q": "Quanti obiettivi darsi alla volta?",
+      "choices": [
+        "dieci",
+        "nessuno",
+        "uno solo"
+      ],
+      "correct": 2,
+      "why": "Un obiettivo per volta rende il progresso misurabile."
+    },
+    {
+      "q": "Perché usare una griglia rimescolata per confrontare i tempi?",
+      "choices": [
+        "se la risolvi più in fretta migliora la tecnica, non la memoria",
+        "perché cambia il livello",
+        "perché è più facile"
+      ],
+      "correct": 0,
+      "why": "La griglia è la stessa nella struttura, ma tu non la riconosci."
+    },
+    {
+      "q": "ESERCIZIO: griglia di confronto 071800900090000608800504003080000700000001200030002040060040000005107000000060000 — obiettivo 8 minuti, meglio del tuo tempo sulla griglia originale",
+      "choices": [
+        "Fatto entro il tempo",
+        "Più lento",
+        "Non provato"
+      ],
+      "correct": 0,
+      "why": "È la stessa griglia della lezione, rimescolata. Obiettivo provvisorio."
+    }
+  ]
+}

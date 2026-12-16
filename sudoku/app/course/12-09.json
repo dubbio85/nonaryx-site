@@ -1,0 +1,127 @@
+{
+  "id": "12-09",
+  "title": "Killer: combinazioni di celle",
+  "grid": "000000000070000000000000000000000000000000000000000000000002800000000000000000000",
+  "steps": [
+    {
+      "text": "Nelle gabbie una cosa si impara a memoria: le combinazioni obbligate. Sono le somme per cui c'è un solo modo di scegliere le cifre.",
+      "audio": "course/audio/12-09/m1.mp3",
+      "durationMs": 7584,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 7524
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Con due caselle: somma tre è uno e due. Somma quattro è uno e tre. All'altro estremo, somma diciassette è otto e nove. Somma sedici è sette e nove.",
+      "audio": "course/audio/12-09/m2.mp3",
+      "durationMs": 12096,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 11876
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r6c8 giallo",
+        "colora r6c7 giallo",
+        "note r6c8: 7 9",
+        "note r6c7: 7 9"
+      ]
+    },
+    {
+      "text": "Con tre caselle: somma sei è uno, due e tre. Somma sette è uno, due e quattro. All'altro estremo, somma ventitré è sei, otto e nove. Somma ventiquattro è sette, otto e nove.",
+      "audio": "course/audio/12-09/m3.mp3",
+      "durationMs": 14088,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 13848
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Con quattro caselle: somma dieci è uno, due, tre e quattro. Somma trenta è sei, sette, otto e nove. In tutti questi casi, i numeri della gabbia sono noti: manca solo l'ordine.",
+      "audio": "course/audio/12-09/m4.mp3",
+      "durationMs": 14256,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 14086
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Perché è comodo? Se una gabbia deve contenere sette e nove, e uno dei due vede già un nove nella sua riga o nella sua colonna, allora in quella casella va il sette. Si ragiona per posizioni, non per tentativi.",
+      "audio": "course/audio/12-09/m5.mp3",
+      "durationMs": 13608,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 13368
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Non serve imparare tutte le tabelle. Impara le somme piccole e grandi, che sono poche. Per le altre, scrivi le combinazioni accanto alla gabbia e togli quelle che non vanno.",
+      "audio": "course/audio/12-09/m6.mp3",
+      "durationMs": 11136,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 10846
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quale coppia fa diciassette?",
+      "choices": [
+        "otto e nove",
+        "sette e dieci",
+        "nove e nove"
+      ],
+      "correct": 0,
+      "why": "Con due cifre diverse da uno a nove, diciassette è solo otto e nove."
+    },
+    {
+      "q": "Una gabbia di tre caselle con somma sei. Quali cifre?",
+      "choices": [
+        "uno, due e tre",
+        "uno, uno e quattro",
+        "due, due e due"
+      ],
+      "correct": 0,
+      "why": "È l'unica combinazione di tre cifre diverse che fa sei."
+    },
+    {
+      "q": "Una gabbia di quattro caselle con somma dieci. Quali cifre?",
+      "choices": [
+        "due, tre, quattro e uno ripetuto",
+        "cinque e cinque",
+        "uno, due, tre e quattro"
+      ],
+      "correct": 2,
+      "why": "Con quattro cifre diverse il minimo è dieci: unica combinazione."
+    }
+  ]
+}

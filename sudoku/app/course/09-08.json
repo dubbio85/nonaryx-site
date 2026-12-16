@@ -1,0 +1,159 @@
+{
+  "id": "09-08",
+  "title": "Griglie estreme famose — lettura guidata di «Escargot»",
+  "grid": "100007090030020008009600500005300900010080002600004000300000010040000007007000300",
+  "steps": [
+    {
+      "text": "Ogni tanto circola una griglia famosa per essere difficilissima. Questa si chiama «Escargot», lumaca, e di solito si attribuisce al matematico finlandese Arto Inkala. Non serve credere alla fama: vediamo cosa chiede davvero.",
+      "audio": "course/audio/09-08/m1.mp3",
+      "durationMs": 15336,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 15116
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Ha ventitré numeri dati. All'inizio c'è un solo singolo: un uno in riga otto, colonna tre. Lo scriviamo.",
+      "audio": "course/audio/09-08/m2.mp3",
+      "durationMs": 8088,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 7938
+        }
+      ],
+      "scene": [
+        "scrivi r8c3=1"
+      ]
+    },
+    {
+      "text": "Poi il risolutore guarda tutto: candidati bloccati, coppie, triple, pesci. Niente. Nemmeno la forzatura semplice, quella su celle con due o tre candidati, trova qualcosa. Questa griglia obbliga a provare in un modo più largo.",
+      "audio": "course/audio/09-08/m3.mp3",
+      "durationMs": 14568,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 14348
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Allora si guarda il riquadro otto, in basso al centro. Il nove può stare in nove caselle: tutto il riquadro è libero. È troppo. Ma proviamo i posti uno per uno.",
+      "audio": "course/audio/09-08/m4.mp3",
+      "durationMs": 11664,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11394
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 8"
+      ]
+    },
+    {
+      "text": "Se il nove sta in riga sette, colonna quattro, ecco cosa succede. Il nove va in riga due, colonna sei, e un altro nove va in riga cinque, colonna uno. Allora la riga otto non ha più posto per il nove. Assurdo.",
+      "audio": "course/audio/09-08/m5.mp3",
+      "durationMs": 14904,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 14624
+        }
+      ],
+      "scene": [
+        "colora r7c4 rosso",
+        "evidenzia cella r2c6",
+        "evidenzia cella r5c1",
+        "evidenzia riga 8"
+      ]
+    },
+    {
+      "text": "Lo stesso accade in riga sette, colonna sei, in riga nove, colonna quattro, e in riga nove, colonna sei. Quattro posti su nove cadono con lo stesso argomento.",
+      "audio": "course/audio/09-08/m6.mp3",
+      "durationMs": 12144,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 11874
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r7c4 rosso",
+        "colora r7c6 rosso",
+        "colora r9c4 rosso",
+        "colora r9c6 rosso"
+      ]
+    },
+    {
+      "text": "Quindi qui l'esperto non ha una tecnica con un nome: ha una strategia. Scegli una cifra, in un riquadro vuoto, e prova i posti uno alla volta. Con pazienza i posti sbagliati cadono. Il nove vero, per la cronaca, è in riga otto, colonna quattro.",
+      "audio": "course/audio/09-08/m7.mp3",
+      "durationMs": 15936,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 15696
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r8c4"
+      ]
+    },
+    {
+      "text": "La lezione non è «lavora duro». È che anche la griglia più temuta si apre con un metodo semplice e ripetuto, se non ti scoraggi al primo vuoto. Una fama non è una tecnica.",
+      "audio": "course/audio/09-08/m8.mp3",
+      "durationMs": 11208,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 11078
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa richiede Escargot dopo il primo singolo?",
+      "choices": [
+        "niente: si risolve con i singoli",
+        "una tecnica con un nome nuovo",
+        "una prova su più posti della stessa cifra"
+      ],
+      "correct": 2,
+      "why": "Dopo il primo singolo nessuna tecnica semplice si applica: si prova il nove nei posti del riquadro otto."
+    },
+    {
+      "q": "Perché provare il nove in riga sette, colonna quattro, fallisce?",
+      "choices": [
+        "perché la riga otto resta senza posto per il nove",
+        "perché il nove è già in quella riga",
+        "perché è un candidato unico"
+      ],
+      "correct": 0,
+      "why": "Due singoli nascosti scrivono altri nove e la riga otto non ne ha più."
+    },
+    {
+      "q": "Cosa dice la fama di una griglia sulla sua difficoltà?",
+      "choices": [
+        "non dice nulla da sola: conta la mossa difficile da trovare",
+        "dice tutto",
+        "è sempre più difficile di ogni altra"
+      ],
+      "correct": 0,
+      "why": "Una fama non è una misura: la difficoltà si valuta dalle tecniche richieste."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": "07-08",
+  "title": "Come cercare una catena in una griglia vera",
+  "grid": "700045900004009070396718524047006000960830457803074000625000740139407205478050019",
+  "steps": [
+    {
+      "text": "Come si cerca una catena? Non a caso. Si sceglie una cifra, si segnano le unità dove ha solo due posti, e si cerca di collegarle. In questa griglia il due ha 15 coppie di questo tipo. Da lì cominciamo.",
+      "audio": "course/audio/07-08/m1.mp3",
+      "durationMs": 15864,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 15594
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 2"
+      ]
+    },
+    {
+      "text": "Partiamo dal due in riga uno, colonna quattro. Nella riga uno il due ha solo due posti: riga uno, colonna quattro e riga uno, colonna tre. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-08/m2.mp3",
+      "durationMs": 15576,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 15356
+        }
+      ],
+      "scene": [
+        "note r1c4: 2 3 6",
+        "colora candidato r1c4 2 blu",
+        "note r1c3: 1 2",
+        "colora candidato r1c3 2 arancio",
+        "link forte r1c4:2 - r1c3:2"
+      ]
+    },
+    {
+      "text": "Il due in riga due, colonna uno guarda il due in riga uno, colonna tre nel riquadro uno: non possono essere veri insieme. Link debole.",
+      "audio": "course/audio/07-08/m3.mp3",
+      "durationMs": 9576,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9276
+        }
+      ],
+      "scene": [
+        "note r2c1: 2 5",
+        "colora candidato r2c1 2 blu",
+        "link debole r1c3:2 - r2c1:2"
+      ]
+    },
+    {
+      "text": "Nella colonna uno il due ha solo due posti: riga due, colonna uno e riga quattro, colonna uno. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-08/m4.mp3",
+      "durationMs": 11736,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11506
+        }
+      ],
+      "scene": [
+        "note r4c1: 2 5",
+        "colora candidato r4c1 2 arancio",
+        "link forte r2c1:2 - r4c1:2"
+      ]
+    },
+    {
+      "text": "Il due in riga quattro, colonna nove guarda il due in riga quattro, colonna uno nella riga quattro: non possono essere veri insieme. Link debole.",
+      "audio": "course/audio/07-08/m5.mp3",
+      "durationMs": 10848,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10568
+        }
+      ],
+      "scene": [
+        "note r4c9: 1 2 3 8",
+        "colora candidato r4c9 2 blu",
+        "link debole r4c1:2 - r4c9:2"
+      ]
+    },
+    {
+      "text": "Nella colonna nove il due ha solo due posti: riga quattro, colonna nove e riga sei, colonna nove. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-08/m6.mp3",
+      "durationMs": 12744,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 12494
+        }
+      ],
+      "scene": [
+        "note r6c9: 1 2 6",
+        "colora candidato r6c9 2 arancio",
+        "link forte r4c9:2 - r6c9:2"
+      ]
+    },
+    {
+      "text": "Riassumiamo. Il primo estremo, il due in riga uno, colonna quattro, e l'ultimo, il due in riga sei, colonna nove, sono uniti da una catena che parte e finisce con un link forte: almeno uno dei due è vero. Un candidato che non può convivere con nessuno dei due è falso. Togliamo il due in riga sei, colonna quattro.",
+      "audio": "course/audio/07-08/m7.mp3",
+      "durationMs": 23304,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 23044
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r1c4 2 blu",
+        "colora candidato r6c9 2 blu",
+        "note r6c4: 1 2 5 9",
+        "togli r6c4: 2"
+      ]
+    },
+    {
+      "text": "Il metodo: scegli una cifra con molti link forti. Parti da un estremo, attraversa un link debole per passare a un'altra coppia, e continua. Se ti perdi, torna indietro: una catena senza eliminazione non serve.",
+      "audio": "course/audio/07-08/m8.mp3",
+      "durationMs": 14448,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 14218
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Da dove si comincia a cercare una catena?",
+      "choices": [
+        "da una casella piena",
+        "da una cifra con molte unità a due posti",
+        "da una cifra scritta più volte"
+      ],
+      "correct": 1,
+      "why": "I link forti vengono dalle unità dove la cifra ha solo due posti."
+    },
+    {
+      "q": "Cosa fai se una catena non porta a nessuna eliminazione?",
+      "choices": [
+        "la abbandoni e ne provi un'altra",
+        "la allunghi all'infinito",
+        "scrivi comunque un numero"
+      ],
+      "correct": 0,
+      "why": "Una catena serve solo se elimina qualcosa."
+    },
+    {
+      "q": "Un link debole collega...",
+      "choices": [
+        "due caselle che si vedono con la stessa cifra",
+        "due cifre scritte",
+        "due caselle lontane"
+      ],
+      "correct": 0,
+      "why": "Due candidati uguali che si vedono non possono essere veri insieme."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "14-03",
+  "title": "Il margine di errore, meglio veloce o sicuro",
+  "grid": "001723600468591327203648190000154973010379200709862051305287004007400500000030002",
+  "steps": [
+    {
+      "text": "In gara l'errore più pericoloso è quello che non si vede subito. Guarda questa griglia. Qualcuno ha scritto un sei in riga uno, colonna sette. È sbagliato: doveva essere un otto. Ma non c'è nessun numero doppio. Per un po' tutto sembra a posto.",
+      "audio": "course/audio/14-03/m1.mp3",
+      "durationMs": 18144,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 17914
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "colora r1c7 rosso"
+      ]
+    },
+    {
+      "text": "Dopo altri sei singoli, scritti con fiducia, succede una cosa strana. La casella riga sette, colonna sette non ha più nessun candidato. Nessun numero ci può andare.",
+      "audio": "course/audio/14-03/m2.mp3",
+      "durationMs": 10848,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10788
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r7c7"
+      ]
+    },
+    {
+      "text": "Questo è il segnale: se una casella resta senza candidati, in qualche punto prima c'è un errore. Il programma lo conferma: da questo stato non esiste nessuna soluzione.",
+      "audio": "course/audio/14-03/m3.mp3",
+      "durationMs": 10824,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 10764
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Come lo trovi? Torni indietro dall'ultimo numero scritto, uno alla volta, e a ogni passo ti chiedi: questo numero era davvero obbligato? Sei passi, e arrivi al sei sbagliato.",
+      "audio": "course/audio/14-03/m4.mp3",
+      "durationMs": 11976,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11776
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c7"
+      ]
+    },
+    {
+      "text": "Allora, meglio veloce o sicuro? Dipende dal punteggio, ma un errore costa molto. Non solo i punti di quella griglia: costa il tempo per trovarlo. La regola è questa: se un passo non è sicuro al cento per cento, non scriverlo. Segnalo con un colore, come tentativo.",
+      "audio": "course/audio/14-03/m5.mp3",
+      "durationMs": 19008,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 18798
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "E ogni tanto, cinque secondi per controllare: scorri con il dito righe e colonne. Il numero doppio si vede meglio in fretta che dopo.",
+      "audio": "course/audio/14-03/m6.mp3",
+      "durationMs": 7968,
+      "markers": [],
+      "scene": []
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che segnale ti dice che da qualche parte c'è un errore?",
+      "choices": [
+        "un singolo nudo",
+        "una casella senza nessun candidato",
+        "una riga completa"
+      ],
+      "correct": 1,
+      "why": "Se nessun numero può andare in una casella, si è sbagliato prima."
+    },
+    {
+      "q": "Come si cerca un errore silenzioso?",
+      "choices": [
+        "si torna indietro dall'ultimo numero e si controlla se ogni passo era obbligato",
+        "si cancella tutto",
+        "si ricomincia sempre da capo"
+      ],
+      "correct": 0,
+      "why": "Il numero sbagliato è un passo indietro nella catena delle deduzioni."
+    },
+    {
+      "q": "Quando conviene non scrivere un numero?",
+      "choices": [
+        "quando il passo non è sicuro al cento per cento",
+        "mai",
+        "sempre"
+      ],
+      "correct": 0,
+      "why": "Un errore costa più punti e più tempo di quanto un passo prudente ne faccia perdere."
+    },
+    {
+      "q": "ESERCIZIO: nello stato 001723600468591327203648190000154973010379200709862051305287004007400500000030002 si nasconde un errore. Trovalo e correggilo — obiettivo 60 secondi",
+      "choices": [
+        "Fatto entro il tempo",
+        "Più lento",
+        "Non provato"
+      ],
+      "correct": 0,
+      "why": "L'errore è il sei in riga uno, colonna sette: doveva essere un otto. Obiettivo provvisorio."
+    }
+  ]
+}

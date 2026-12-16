@@ -1,0 +1,168 @@
+{
+  "id": "07-05",
+  "title": "AIC: la catena alternata",
+  "grid": "317000090968010045452908000600000900120500067000003402836741529200000104041000603",
+  "steps": [
+    {
+      "text": "L'AIC, catena alternata, mette insieme le due idee. I nodi possono essere cifre diverse, in caselle diverse. Si alternano link forti e link deboli, e basta che inizi e finisca con un link forte. È il linguaggio comune di tutte le catene.",
+      "audio": "course/audio/07-05/m1.mp3",
+      "durationMs": 17376,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 17176
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Partiamo dal quattro in riga cinque, colonna tre. Nella colonna tre il quattro ha solo due posti: riga cinque, colonna tre e riga quattro, colonna tre. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-05/m2.mp3",
+      "durationMs": 14736,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14546
+        }
+      ],
+      "scene": [
+        "note r5c3: 3 4 9",
+        "colora candidato r5c3 4 blu",
+        "note r4c3: 3 4 5",
+        "colora candidato r4c3 4 arancio",
+        "link forte r5c3:4 - r4c3:4"
+      ]
+    },
+    {
+      "text": "Nella stessa casella, riga quattro, colonna tre, non possono stare insieme il quattro e il cinque. Se è vero il quattro, il cinque è falso. Link debole.",
+      "audio": "course/audio/07-05/m3.mp3",
+      "durationMs": 9024,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 8804
+        }
+      ],
+      "scene": [
+        "note r4c3: 3 4 5",
+        "colora candidato r4c3 5 blu",
+        "evidenzia cella r4c3"
+      ]
+    },
+    {
+      "text": "Nella riga quattro il cinque ha solo due posti: riga quattro, colonna tre e riga quattro, colonna otto. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-05/m4.mp3",
+      "durationMs": 11736,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11486
+        }
+      ],
+      "scene": [
+        "note r4c8: 1 3 5 8",
+        "colora candidato r4c8 5 arancio",
+        "link forte r4c3:5 - r4c8:5"
+      ]
+    },
+    {
+      "text": "Nella stessa casella, riga quattro, colonna otto, non possono stare insieme il cinque e il tre. Se è vero il cinque, il tre è falso. Link debole.",
+      "audio": "course/audio/07-05/m5.mp3",
+      "durationMs": 10656,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10456
+        }
+      ],
+      "scene": [
+        "note r4c8: 1 3 5 8",
+        "colora candidato r4c8 3 blu",
+        "evidenzia cella r4c8"
+      ]
+    },
+    {
+      "text": "Nella riga quattro il tre ha solo due posti: riga quattro, colonna otto e riga quattro, colonna tre. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-05/m6.mp3",
+      "durationMs": 12168,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 11938
+        }
+      ],
+      "scene": [
+        "note r4c3: 3 4 5",
+        "colora candidato r4c3 3 arancio",
+        "link forte r4c8:3 - r4c3:3"
+      ]
+    },
+    {
+      "text": "Riassumiamo. Il primo estremo, il quattro in riga cinque, colonna tre, e l'ultimo, il tre in riga quattro, colonna tre, sono uniti da una catena che parte e finisce con un link forte: almeno uno dei due è vero. Un candidato che non può convivere con nessuno dei due è falso. Togliamo il tre in riga cinque, colonna tre.",
+      "audio": "course/audio/07-05/m7.mp3",
+      "durationMs": 24408,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 24208
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r5c3 4 blu",
+        "colora candidato r4c3 3 blu",
+        "note r5c3: 3 4 9",
+        "togli r5c3: 3"
+      ]
+    },
+    {
+      "text": "X-Chain e XY-Chain sono casi particolari di AIC. Quando impari a leggere l'AIC leggi tutte le altre.",
+      "audio": "course/audio/07-05/m8.mp3",
+      "durationMs": 8544,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 8204
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cosa deve avere una AIC ai due estremi?",
+      "choices": [
+        "la stessa cifra",
+        "un link debole",
+        "un link forte"
+      ],
+      "correct": 2,
+      "why": "Se i due estremi sono forti, uno dei due è vero."
+    },
+    {
+      "q": "Una AIC può cambiare cifra lungo la strada?",
+      "choices": [
+        "sì, dentro una casella con due candidati",
+        "solo all'inizio",
+        "no, mai"
+      ],
+      "correct": 0,
+      "why": "Il cambio di cifra avviene sul link interno a una casella."
+    },
+    {
+      "q": "X-Chain e XY-Chain sono...",
+      "choices": [
+        "casi particolari di AIC",
+        "tecniche diverse e non collegate",
+        "più potenti dell'AIC"
+      ],
+      "correct": 0,
+      "why": "Sono AIC con restrizioni: una sola cifra o solo caselle bivalenti."
+    }
+  ]
+}

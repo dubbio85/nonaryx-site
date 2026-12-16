@@ -1,0 +1,160 @@
+{
+  "id": "10-02",
+  "title": "La prima passata a fasce — tre righe, tre colonne",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Una prima passata veloce non guarda una riga alla volta. Guarda tre righe insieme: una fascia. Le prime tre righe contengono ogni cifra tre volte, una per riquadro.",
+      "audio": "course/audio/10-02/m1.mp3",
+      "durationMs": 10776,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 10706
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia riga 1",
+        "evidenzia riga 2",
+        "evidenzia riga 3"
+      ]
+    },
+    {
+      "text": "Che cifre ci interessano? Non quelle che mancano del tutto, non quelle che compaiono una sola volta e nemmeno quelle già complete. Quelle presenti due volte. Per loro manca un solo riquadro, e cerchiamo il posto del terzo.",
+      "audio": "course/audio/10-02/m2.mp3",
+      "durationMs": 15168,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14948
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia riga 1",
+        "evidenzia riga 2",
+        "evidenzia riga 3"
+      ]
+    },
+    {
+      "text": "Nelle righe da uno a tre compaiono due volte il cinque, il sei e il nove. Cominciamo dal cinque.",
+      "audio": "course/audio/10-02/m3.mp3",
+      "durationMs": 7704,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 7344
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 5"
+      ]
+    },
+    {
+      "text": "Il riquadro in alto a destra non ha il cinque. Le altre righe e colonne lo scartano, e resta una casella sola: riga tre, colonna sette. Lo scriviamo.",
+      "audio": "course/audio/10-02/m4.mp3",
+      "durationMs": 9408,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 9198
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 3",
+        "scrivi r3c7=5"
+      ]
+    },
+    {
+      "text": "Il sei manca nel riquadro in alto al centro. Ci sono due posti: riga uno, colonna quattro, e riga uno, colonna sei. Non scriviamo il sei: guardiamo le due caselle, dove il sei è un candidato.",
+      "audio": "course/audio/10-02/m5.mp3",
+      "durationMs": 14928,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 14698
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cifra 6",
+        "note r1c4: 2 6",
+        "note r1c6: 2 4 6 8"
+      ]
+    },
+    {
+      "text": "Il nove manca nel riquadro in alto a destra. Anche qui due posti: riga uno, colonna sette, e riga uno, colonna otto.",
+      "audio": "course/audio/10-02/m6.mp3",
+      "durationMs": 8208,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 7938
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cifra 9",
+        "note r1c7: 1 4 8 9",
+        "note r1c8: 1 2 4 9"
+      ]
+    },
+    {
+      "text": "Fatto questo, si passa alle tre colonne di sinistra, poi al centro e alla destra, con lo stesso metodo: cifre presenti due volte. Il giro dura pochi secondi, ma ti lascia un piccolo numero di note già utili.",
+      "audio": "course/audio/10-02/m7.mp3",
+      "durationMs": 14136,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 13886
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quali cifre cerchi in una fascia?",
+      "choices": [
+        "quelle assenti",
+        "quelle presenti tre volte",
+        "quelle presenti due volte"
+      ],
+      "correct": 2,
+      "why": "Con due copie manca un solo riquadro, e si cerca il terzo posto."
+    },
+    {
+      "q": "Nelle righe uno-tre di questa griglia, dove va il cinque?",
+      "choices": [
+        "in r3c7",
+        "in r2c8",
+        "in r1c4"
+      ],
+      "correct": 0,
+      "why": "Nel riquadro 3 le altre righe e colonne scartano tutto tranne r3c7."
+    },
+    {
+      "q": "Se la cifra presente due volte ha due posti, cosa fai?",
+      "choices": [
+        "scrivi una nota in ciascuno dei due posti",
+        "non fai niente",
+        "scrivi la cifra nel primo"
+      ],
+      "correct": 0,
+      "why": "Con due posti non c'è certezza: si segnano e si continua."
+    },
+    {
+      "q": "ESERCIZIO: nella stessa griglia fai la passata sulle tre colonne di sinistra (colonne 1-3), trova tutte le cifre presenti due volte e segna i posti. Obiettivo: meno di quindici secondi.",
+      "choices": [
+        "Fatto entro il tempo",
+        "Fatto ma più lento",
+        "Non l'ho ancora provato"
+      ],
+      "correct": 0,
+      "why": "Ripeti l'esercizio finché il tempo scende: è l'allenamento della lezione."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "10-06",
+  "title": "Velocità prima dell'eleganza",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Un'idea che sembra sbagliata: la velocità viene prima dell'eleganza. Una griglia pulita e ordinata è bella, ma non dà punti. Cancellare costa tempo.",
+      "audio": "course/audio/10-06/m1.mp3",
+      "durationMs": 10536,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 10496
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Quando scrivi un numero in una casella con delle note, non cancellare le note una per una. Scrivi il numero sopra, grande, e vai avanti. Il numero grande comanda, le note sotto non contano più.",
+      "audio": "course/audio/10-06/m2.mp3",
+      "durationMs": 14544,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14274
+        }
+      ],
+      "scene": [
+        "note r3c7: 5",
+        "scrivi r3c7=5"
+      ]
+    },
+    {
+      "text": "Lo stesso vale per le note che restano nelle caselle vicine. Se un cinque è stato scritto e in una casella vicina c'è ancora un cinque piccolo, tu lo sai già: lo ignori. Ripulire a mano è tempo perso.",
+      "audio": "course/audio/10-06/m3.mp3",
+      "durationMs": 13704,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 13464
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 5"
+      ]
+    },
+    {
+      "text": "Nel gioco c'è un'impostazione che toglie le note da sola. Va bene, e fa risparmiare tempo. Ma una avvertenza. Quando una nota sparisce subito, può sparire anche l'indizio che ti portava alla mossa dopo. A volte vedere il segno ancora lì, anche se ormai inutile, ti fa pensare alla cifra giusta.",
+      "audio": "course/audio/10-06/m4.mp3",
+      "durationMs": 18408,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 18188
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Allora scegli con consapevolezza. Se vuoi velocità pura, lascia fare al gioco. Se la ricerca della mossa dipende dai tuoi segni, prova anche con la pulizia spenta e vedi cosa cambia.",
+      "audio": "course/audio/10-06/m5.mp3",
+      "durationMs": 12144,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 11864
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Il principio per tutti è questo: non pulire per bellezza. Fai solo ciò che ti serve a trovare il numero dopo.",
+      "audio": "course/audio/10-06/m6.mp3",
+      "durationMs": 7656,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 7176
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa si fa quando si scrive un numero in una casella con delle note?",
+      "choices": [
+        "si cancellano tutte le note una per una",
+        "si scrive il numero sopra e si va avanti",
+        "si cancella la griglia"
+      ],
+      "correct": 1,
+      "why": "Cancellare costa tempo: il numero grande comanda."
+    },
+    {
+      "q": "Perché a volte è meglio non pulire subito le note?",
+      "choices": [
+        "sono più belli",
+        "non si possono cancellare",
+        "i segni vecchi possono ancora suggerire la mossa dopo"
+      ],
+      "correct": 2,
+      "why": "Un segno che sparisce può togliere l'indizio per il numero successivo."
+    },
+    {
+      "q": "Cosa conta davvero in una gara a tempo?",
+      "choices": [
+        "la calligrafia",
+        "i numeri giusti scritti",
+        "l'ordine della griglia"
+      ],
+      "correct": 1,
+      "why": "La pulizia non dà punti."
+    }
+  ]
+}

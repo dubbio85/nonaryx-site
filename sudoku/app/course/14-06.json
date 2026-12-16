@@ -1,0 +1,133 @@
+{
+  "id": "14-06",
+  "title": "Round a squadre e a staffetta",
+  "grid": "657248319000765000000391050000076000001024000240839000000650030034017020000000901",
+  "steps": [
+    {
+      "text": "In una gara a squadre il punteggio è di tutti. Cambia il modo di pensare: non conta quanto sei veloce tu, ma quanto vale la squadra.",
+      "audio": "course/audio/14-06/m1.mp3",
+      "durationMs": 8208,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8148
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Nella staffetta una griglia passa da un giocatore all'altro. Il primo scrive quello che sa, poi passa il foglio. Questa è una griglia dopo dodici passi del primo giocatore. Il secondo non parte da zero: deve fidarsi, ma controllare.",
+      "audio": "course/audio/14-06/m2.mp3",
+      "durationMs": 15096,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14876
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Controllare non vuol dire rifare tutto. Vuol dire tre cose: nessun numero doppio, nessuna casella senza candidati, e un'occhiata ai numeri appena scritti. Qui lo stato è corretto: l'ho controllato con un programma.",
+      "audio": "course/audio/14-06/m3.mp3",
+      "durationMs": 14616,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 14426
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Poi si divide il lavoro. Il giocatore con gli occhi più veloci sui numeri alti prende le cifre da cinque a nove. Qui ci sono tre singoli subito: il cinque in riga cinque, colonna quattro.",
+      "audio": "course/audio/14-06/m4.mp3",
+      "durationMs": 11904,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11674
+        }
+      ],
+      "scene": [
+        "scrivi r5c4=5"
+      ]
+    },
+    {
+      "text": "L'altro prende le cifre da uno a quattro. Per esempio un uno in riga quattro, colonna quattro.",
+      "audio": "course/audio/14-06/m5.mp3",
+      "durationMs": 6936,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 5846
+        }
+      ],
+      "scene": [
+        "scrivi r4c4=1"
+      ]
+    },
+    {
+      "text": "Ma attenzione: se lavorate sulla stessa griglia, i numeri di uno aprono passi all'altro. Parlate poco ma chiaro, e dite ogni numero scritto. Poi passate il foglio quando restate fermi.",
+      "audio": "course/audio/14-06/m6.mp3",
+      "durationMs": 14328,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 14098
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa deve fare il secondo giocatore quando riceve la griglia?",
+      "choices": [
+        "cancella tutto",
+        "ricomincia da zero",
+        "controlla che non ci siano numeri doppi o caselle senza candidati, poi continua"
+      ],
+      "correct": 2,
+      "why": "Fidarsi ma controllare, senza rifare il lavoro."
+    },
+    {
+      "q": "Come si divide il lavoro in due sulla stessa griglia?",
+      "choices": [
+        "per colori",
+        "non si divide",
+        "per cifre, per esempio da uno a quattro e da cinque a nove"
+      ],
+      "correct": 2,
+      "why": "Ognuno cerca singoli sulle sue cifre, e si comunicano i numeri scritti."
+    },
+    {
+      "q": "Cosa fate quando restate fermi entrambi?",
+      "choices": [
+        "passate il foglio o cambiate griglia",
+        "aspettate",
+        "ricominciate"
+      ],
+      "correct": 0,
+      "why": "Il tempo non aspetta: cambiare punto di vista spesso sblocca."
+    },
+    {
+      "q": "ESERCIZIO: a staffetta, continua da 657248319000765000000391050000076000001024000240839000000650030034017020000000901 — obiettivo 4 minuti",
+      "choices": [
+        "Fatto entro il tempo",
+        "Più lento",
+        "Non provato"
+      ],
+      "correct": 0,
+      "why": "Dopo i dodici passi del compagno la griglia è corretta e ha ancora singoli disponibili. Obiettivo provvisorio."
+    }
+  ]
+}

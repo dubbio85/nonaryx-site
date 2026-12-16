@@ -1,0 +1,145 @@
+{
+  "id": "08-06",
+  "title": "Sue de Coq",
+  "grid": "000716080706049000040052070074285003005631007600974528000467859000123700467598000",
+  "steps": [
+    {
+      "text": "Il Sue de Coq usa l'incrocio tra un riquadro e una riga o una colonna. Le due o tre caselle dell'incrocio contengono più cifre del normale. Il trucco è abbinarle a una casella della riga e a una del riquadro.",
+      "audio": "course/audio/08-06/m1.mp3",
+      "durationMs": 13464,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 13254
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "L'incrocio: riga otto, colonna otto e riga nove, colonna otto. Insieme contengono quattro cifre: uno, tre, quattro e sei.",
+      "audio": "course/audio/08-06/m2.mp3",
+      "durationMs": 11544,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 11274
+        }
+      ],
+      "scene": [
+        "note r8c8: 4 6",
+        "note r9c8: 1 3",
+        "colora r8c8 blu",
+        "colora r9c8 blu"
+      ]
+    },
+    {
+      "text": "Fuori dall'incrocio, nella colonna otto, c'è la casella riga due, colonna otto, con le cifre uno e tre.",
+      "audio": "course/audio/08-06/m3.mp3",
+      "durationMs": 7488,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 7158
+        }
+      ],
+      "scene": [
+        "note r2c8: 1 3",
+        "colora r2c8 verde"
+      ]
+    },
+    {
+      "text": "E nel riquadro nove: la casella riga otto, colonna nove, con le cifre quattro e sei. Le cifre delle due caselle esterne non hanno niente in comune.",
+      "audio": "course/audio/08-06/m4.mp3",
+      "durationMs": 9384,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 9204
+        }
+      ],
+      "scene": [
+        "note r8c9: 4 6",
+        "colora r8c9 giallo"
+      ]
+    },
+    {
+      "text": "Contiamo. Le caselle sono quattro in tutto, e le cifre in gioco sono quattro: tante quante le caselle. Quindi quelle cifre occupano proprio queste caselle, una per casella.",
+      "audio": "course/audio/08-06/m5.mp3",
+      "durationMs": 10584,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10514
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ne segue che quelle cifre non possono stare altrove: le altre caselle della colonna e del riquadro perdono le cifre che devono stare in queste caselle. Togliamo l'uno in riga quattro, colonna otto.",
+      "audio": "course/audio/08-06/m6.mp3",
+      "durationMs": 13416,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 13166
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r4c8: 1 6 9",
+        "togli r4c8: 1"
+      ]
+    },
+    {
+      "text": "Per trovarlo, parti da un incrocio con due o tre caselle e quattro o cinque cifre.",
+      "audio": "course/audio/08-06/m7.mp3",
+      "durationMs": 5376,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 5126
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dove sta l'incrocio di un Sue de Coq?",
+      "choices": [
+        "tra un riquadro e una riga o colonna",
+        "in tutta la griglia",
+        "in una casella sola"
+      ],
+      "correct": 0,
+      "why": "Sono le due o tre caselle comuni a un riquadro e a una riga o colonna."
+    },
+    {
+      "q": "Cosa si deve avere fuori dall'incrocio?",
+      "choices": [
+        "una sola casella",
+        "nessuna casella",
+        "una casella della riga e una del riquadro, con cifre diverse"
+      ],
+      "correct": 2,
+      "why": "Le due cifre esterne non devono sovrapporsi."
+    },
+    {
+      "q": "Quante sono le cifre rispetto alle caselle usate?",
+      "choices": [
+        "tante quante le caselle",
+        "il doppio",
+        "una in meno"
+      ],
+      "correct": 0,
+      "why": "È il conto che fa funzionare il disegno."
+    }
+  ]
+}

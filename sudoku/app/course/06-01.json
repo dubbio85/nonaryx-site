@@ -1,0 +1,118 @@
+{
+  "id": "06-01",
+  "title": "Perché il Sudoku ha una sola soluzione e come usarlo",
+  "grid": "391547268652009704478602050016025473045003126723461895564208007237054680189006542",
+  "steps": [
+    {
+      "text": "Un Sudoku ben fatto ha una sola soluzione. Chi lo costruisce lo controlla. Questa semplice regola ci regala una tecnica nuova, la tecnica dell'unicità. Ma va usata con prudenza, e adesso vediamo perché.",
+      "audio": "course/audio/06-01/m1.mp3",
+      "durationMs": 14184,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 13964
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Guarda queste quattro celle: riga quattro, colonna uno, riga quattro, colonna quattro, riga cinque, colonna uno e riga cinque, colonna quattro. Formano un rettangolo, in due soli riquadri. Tre di loro, riga quattro, colonna uno, riga quattro, colonna quattro e riga cinque, colonna uno, hanno solo otto e nove. La quarta, riga cinque, colonna quattro, ha anche altro.",
+      "audio": "course/audio/06-01/m2.mp3",
+      "durationMs": 28536,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 28296
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r4c1: 8 9",
+        "note r4c4: 8 9",
+        "note r5c1: 8 9",
+        "note r5c4: 7 8 9",
+        "colora r4c1 verde",
+        "colora r4c4 verde",
+        "colora r5c1 verde",
+        "colora r5c4 rosso"
+      ]
+    },
+    {
+      "text": "Immagina che anche la quarta fosse otto o nove. Allora i quattro angoli avrebbero solo queste due cifre, e potremmo scambiarle: ogni riga, colonna e riquadro resterebbe giusto. Ci sarebbero due soluzioni. Questo disegno si chiama rettangolo mortale.",
+      "audio": "course/audio/06-01/m3.mp3",
+      "durationMs": 16728,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 16518
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c4"
+      ]
+    },
+    {
+      "text": "Una griglia ben fatta non ha mai un rettangolo mortale. Quindi la quarta cella non può essere né otto né nove, e li togliamo.",
+      "audio": "course/audio/06-01/m4.mp3",
+      "durationMs": 8616,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 8346
+        }
+      ],
+      "scene": [
+        "togli r5c4: 8",
+        "togli r5c4: 9"
+      ]
+    },
+    {
+      "text": "Questo vale perché una griglia ben fatta ha una sola soluzione. Se la griglia fosse sbagliata, o con più soluzioni, queste mosse potrebbero essere sbagliate. Nel dubbio, si prova prima con le altre tecniche, e si usa l'unicità quando si è sicuri che il Sudoku è fatto bene, come quelli del nostro gioco.",
+      "audio": "course/audio/06-01/m5.mp3",
+      "durationMs": 19656,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 19416
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quante soluzioni ha un Sudoku ben fatto?",
+      "choices": [
+        "due",
+        "una sola",
+        "dipende dal giorno"
+      ],
+      "correct": 1,
+      "why": "Chi costruisce il Sudoku controlla che la soluzione sia unica."
+    },
+    {
+      "q": "Cos'è un rettangolo mortale?",
+      "choices": [
+        "un riquadro vuoto",
+        "una riga piena",
+        "quattro celle in due riquadri che si possono riempire con due cifre in due modi"
+      ],
+      "correct": 2,
+      "why": "Scambiando le due cifre si ottiene un'altra soluzione, cosa impossibile in una griglia ben fatta."
+    },
+    {
+      "q": "Quando si usano le tecniche di unicità?",
+      "choices": [
+        "mai",
+        "quando si è sicuri che la griglia ha una sola soluzione",
+        "sempre, anche con griglie sbagliate"
+      ],
+      "correct": 1,
+      "why": "Su una griglia con più soluzioni queste mosse possono togliere cifre giuste."
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "05-06",
+  "title": "Colorazione semplice: il color trap",
+  "grid": "917435826256798134004261975500079482070024359492583617049852760005347290720916540",
+  "steps": [
+    {
+      "text": "La colorazione semplice lavora su una cifra sola. Prendiamo l'uno. Cerchiamo i posti dove, in una riga, colonna o riquadro, l'uno può stare solo in due celle. Sono i link forti: uno dei due è per forza uno.",
+      "audio": "course/audio/05-06/m1.mp3",
+      "durationMs": 14208,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 13998
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 1",
+        "link forte r4c3:1 - r4c4:1",
+        "link forte r4c3:1 - r5c3:1",
+        "link forte r4c4:1 - r5c4:1"
+      ]
+    },
+    {
+      "text": "Mettiamo un colore alle celle collegate. Alterniamo: verde, rosso, verde, rosso. Dove c'è un link forte, uno è vero e l'altro è falso. Quindi tutte le celle verdi sono vere insieme, oppure tutte le rosse.",
+      "audio": "course/audio/05-06/m2.mp3",
+      "durationMs": 13968,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 13728
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r4c3 1 verde",
+        "colora candidato r5c4 1 verde",
+        "colora candidato r5c3 1 rosso",
+        "colora candidato r4c4 1 rosso",
+        "link forte r4c3:1 - r4c4:1",
+        "link forte r4c3:1 - r5c3:1",
+        "link forte r4c4:1 - r5c4:1"
+      ]
+    },
+    {
+      "text": "Ora cerca una cella fuori dalla catena, con l'uno tra i candidati, che veda sia una cella verde sia una cella rossa. Eccola: riga cinque, colonna uno.",
+      "audio": "course/audio/05-06/m3.mp3",
+      "durationMs": 10368,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 10148
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c1",
+        "note r5c1: 1 6 8"
+      ]
+    },
+    {
+      "text": "Vede riga quattro, colonna tre e riga cinque, colonna tre, che hanno colori opposti. Uno dei due colori è vero, quindi in una di queste due celle c'è l'uno. La cella riga cinque, colonna uno le vede entrambe: non può essere uno.",
+      "audio": "course/audio/05-06/m4.mp3",
+      "durationMs": 14304,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 14084
+        }
+      ],
+      "scene": [
+        "evidenzia cella r4c3",
+        "evidenzia cella r5c3"
+      ]
+    },
+    {
+      "text": "Togliamo l'uno da riga cinque, colonna uno. Questo si chiama color trap, la trappola dei colori.",
+      "audio": "course/audio/05-06/m5.mp3",
+      "durationMs": 7368,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 7088
+        }
+      ],
+      "scene": [
+        "togli r5c1: 1"
+      ]
+    },
+    {
+      "text": "Ricorda: una cifra, link forti, due colori. Chi vede tutti e due i colori perde la cifra.",
+      "audio": "course/audio/05-06/m6.mp3",
+      "durationMs": 7848,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 7538
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa vuol dire un link forte?",
+      "choices": [
+        "la cifra è già scritta",
+        "la cifra può stare solo in due celle di quella unità",
+        "la cella è vuota"
+      ],
+      "correct": 1,
+      "why": "Una unità dove la cifra ha solo due posti: uno dei due è sicuramente la cifra."
+    },
+    {
+      "q": "Che cosa si deduce dai colori opposti?",
+      "choices": [
+        "sono falsi entrambi",
+        "uno solo dei due colori è vero",
+        "sono veri entrambi"
+      ],
+      "correct": 1,
+      "why": "Lungo i link forti i colori si alternano: o tutti i verdi o tutti i rossi."
+    },
+    {
+      "q": "Quale cella perde la cifra nel color trap?",
+      "choices": [
+        "una cella verde",
+        "una cella fuori dalla griglia",
+        "una cella che vede un verde e un rosso"
+      ],
+      "correct": 2,
+      "why": "Uno dei due colori è vero, quindi chi li vede entrambi non può avere quella cifra."
+    }
+  ]
+}

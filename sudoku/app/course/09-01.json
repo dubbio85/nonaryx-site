@@ -1,0 +1,174 @@
+{
+  "id": "09-01",
+  "title": "Le catene di forzatura — provare con metodo",
+  "grid": "007039042000400010040108500805002000026987150000000280254893001900764325003251498",
+  "steps": [
+    {
+      "text": "Finora ogni mossa era una certezza che si leggeva nella griglia. Ora impariamo l'ultima risorsa: la forzatura. Si fa un'ipotesi, si seguono le conseguenze con i soli singoli, e se si arriva a un assurdo l'ipotesi era falsa.",
+      "audio": "course/audio/09-01/m1.mp3",
+      "durationMs": 13656,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 13466
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cella r3c1"
+      ]
+    },
+    {
+      "text": "Guarda riga tre, colonna uno. Ha solo due candidati: il tre e il sei.",
+      "audio": "course/audio/09-01/m2.mp3",
+      "durationMs": 6024,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 5774
+        }
+      ],
+      "scene": [
+        "note r3c1: 3 6",
+        "note r5c1: 3 4",
+        "note r5c9: 3 4"
+      ]
+    },
+    {
+      "text": "Proviamo con il tre. Non lo scriviamo: lo coloriamo di blu, perché è solo un'ipotesi.",
+      "audio": "course/audio/09-01/m3.mp3",
+      "durationMs": 6528,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 6268
+        }
+      ],
+      "scene": [
+        "colora candidato r3c1 3 blu"
+      ]
+    },
+    {
+      "text": "Se in riga tre, colonna uno, c'è un tre, nella colonna uno nessun altro può averlo. Riga cinque, colonna uno, perde il tre e resta con il quattro.",
+      "audio": "course/audio/09-01/m4.mp3",
+      "durationMs": 10416,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10266
+        }
+      ],
+      "scene": [
+        "togli r5c1: 3",
+        "colora candidato r5c1 4 blu"
+      ]
+    },
+    {
+      "text": "Ora il quattro è in riga cinque. Riga cinque, colonna nove, perde il quattro e resta con il tre.",
+      "audio": "course/audio/09-01/m5.mp3",
+      "durationMs": 6168,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 6168
+        }
+      ],
+      "scene": [
+        "togli r5c9: 4",
+        "colora candidato r5c9 3 blu"
+      ]
+    },
+    {
+      "text": "Adesso guarda la riga due. Il tre poteva stare in tre caselle. Le prime due vedono il tre di riga tre, colonna uno. L'ultima vede il tre di riga cinque, colonna nove.",
+      "audio": "course/audio/09-01/m6.mp3",
+      "durationMs": 13656,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 13456
+        }
+      ],
+      "scene": [
+        "evidenzia riga 2",
+        "colora r2c1 rosso",
+        "colora r2c2 rosso",
+        "colora r2c9 rosso"
+      ]
+    },
+    {
+      "text": "La riga due resta senza posto per il tre. È impossibile: una riga deve avere ogni cifra. Quindi l'ipotesi era falsa.",
+      "audio": "course/audio/09-01/m7.mp3",
+      "durationMs": 8208,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 7818
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "togli r3c1: 3"
+      ]
+    },
+    {
+      "text": "In riga tre, colonna uno, il tre non può stare. Resta il sei, e lo scriviamo.",
+      "audio": "course/audio/09-01/m8.mp3",
+      "durationMs": 6504,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 6224
+        }
+      ],
+      "scene": [
+        "scrivi r3c1=6"
+      ]
+    },
+    {
+      "text": "Regole del metodo. Si fa una sola ipotesi alla volta, si segue solo ciò che i singoli impongono, e si ferma quando i singoli finiscono. Se arrivi a un assurdo, togli l'ipotesi. Se non arrivi a niente, hai perso solo tempo: non è un errore, ma non hai imparato nulla. Questa idea vale in tre forme: per cella, come qui; per cifra, e la vediamo nella prossima lezione; e per unità, quando ogni scelta porta alla stessa conseguenza.",
+      "audio": "course/audio/09-01/m9.mp3",
+      "durationMs": 27024,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 26794
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa fai quando una forzatura porta a un assurdo?",
+      "choices": [
+        "togli l'ipotesi e scrivi l'altro candidato",
+        "ricominci la griglia",
+        "scrivi l'ipotesi nella cella"
+      ],
+      "correct": 0,
+      "why": "L'assurdo dimostra che l'ipotesi è falsa: con due candidati, resta l'altro."
+    },
+    {
+      "q": "Perché in riga tre, colonna uno non può esserci il tre?",
+      "choices": [
+        "perché il tre è un numero troppo comune",
+        "perché il tre porta una riga senza posto per il tre",
+        "perché è un candidato di troppo"
+      ],
+      "correct": 1,
+      "why": "Con il tre lì, i singoli impongono r5c1=4 e r5c9=3 e la riga due non ha più posto per il tre."
+    },
+    {
+      "q": "Se dopo l'ipotesi i singoli finiscono senza nessun assurdo, cosa concludi?",
+      "choices": [
+        "niente: non hai dimostrato nulla",
+        "che l'ipotesi è falsa",
+        "che l'ipotesi è giusta"
+      ],
+      "correct": 0,
+      "why": "L'assurdo è l'unica prova: senza di esso entrambi i candidati restano possibili."
+    }
+  ]
+}

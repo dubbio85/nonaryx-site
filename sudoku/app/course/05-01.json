@@ -1,0 +1,145 @@
+{
+  "id": "05-01",
+  "title": "Y-Wing: tre celle con due candidati",
+  "grid": "432076105517200640869415327274159836358764912691382574746501200125040760983627451",
+  "steps": [
+    {
+      "text": "Il Y-Wing usa tre celle che hanno ciascuna solo due candidati. Una sta al centro e si chiama perno. Le altre due si chiamano ali. Ti mostro il disegno in questa griglia.",
+      "audio": "course/audio/05-01/m1.mp3",
+      "durationMs": 12168,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 12008
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "note r7c5: 3 9",
+        "note r8c6: 3 8",
+        "note r7c8: 8 9"
+      ]
+    },
+    {
+      "text": "Il perno è la cella riga sette, colonna cinque. Ha solo tre e nove.",
+      "audio": "course/audio/05-01/m2.mp3",
+      "durationMs": 6528,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 6028
+        }
+      ],
+      "scene": [
+        "evidenzia cella r7c5",
+        "colora r7c5 giallo"
+      ]
+    },
+    {
+      "text": "La prima ala è riga otto, colonna sei: ha tre e otto. La seconda ala è riga sette, colonna otto: ha nove e otto. Il perno vede tutte e due le ali, perché sta nella stessa riga, colonna o riquadro.",
+      "audio": "course/audio/05-01/m3.mp3",
+      "durationMs": 14016,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 13766
+        }
+      ],
+      "scene": [
+        "colora r8c6 blu",
+        "colora r7c8 verde"
+      ]
+    },
+    {
+      "text": "Ora ragiona. Se il perno è tre, la prima ala non può esserlo, e le resta solo l'otto. Se invece il perno è nove, è la seconda ala a restare con l'otto. Il perno non ha altra scelta: in tutti e due i casi, una delle due ali è un otto.",
+      "audio": "course/audio/05-01/m4.mp3",
+      "durationMs": 16584,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 16374
+        }
+      ],
+      "scene": [
+        "evidenzia cella r8c6",
+        "evidenzia cella r7c8"
+      ]
+    },
+    {
+      "text": "Allora cerca una cella che veda tutte e due le ali e che abbia l'otto tra i candidati. Eccola: riga otto, colonna nove.",
+      "audio": "course/audio/05-01/m5.mp3",
+      "durationMs": 8688,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 8368
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r8c9",
+        "note r8c9: 3 8 9"
+      ]
+    },
+    {
+      "text": "Quella cella vede entrambe le ali, e una delle due è sicuramente un otto. Quindi lì l'otto non può stare. Lo togliamo.",
+      "audio": "course/audio/05-01/m6.mp3",
+      "durationMs": 8568,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 8388
+        }
+      ],
+      "scene": [
+        "togli r8c9: 8"
+      ]
+    },
+    {
+      "text": "Ricorda: un perno, due ali, e una cifra che le ali hanno in comune. Quello che vede tutte e due le ali perde quella cifra.",
+      "audio": "course/audio/05-01/m7.mp3",
+      "durationMs": 7824,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 7504
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Nel Y-Wing, quanti candidati ha ciascuna delle tre celle?",
+      "choices": [
+        "due",
+        "tre",
+        "uno"
+      ],
+      "correct": 0,
+      "why": "Perno e ali hanno solo due candidati ciascuna."
+    },
+    {
+      "q": "Quale cella perde il candidato?",
+      "choices": [
+        "il perno",
+        "una cella che vede solo il perno",
+        "una cella che vede entrambe le ali"
+      ],
+      "correct": 2,
+      "why": "Una delle due ali è sempre la cifra comune: chi vede entrambe non può averla."
+    },
+    {
+      "q": "Il perno deve vedere le due ali?",
+      "choices": [
+        "sì, tutte e due",
+        "no, basta una",
+        "non importa"
+      ],
+      "correct": 0,
+      "why": "Serve che il perno le veda entrambe, altrimenti non le costringe a diventare la cifra comune."
+    }
+  ]
+}

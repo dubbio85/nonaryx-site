@@ -1,0 +1,161 @@
+{
+  "id": "02-01",
+  "title": "Scansione sistematica — cifra per cifra, dal numero più frequente",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Finora hai cercato le mosse guardando a occhio. Adesso ti do un metodo. Si chiama scansione sistematica: prendi i numeri uno alla volta, senza saltarne nessuno. Ma non partire a caso. Parti dai più frequenti.",
+      "audio": "course/audio/02-01/m1.mp3",
+      "durationMs": 14256,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 14056
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Perché? Un numero già scritto tante volte cancella tante righe e tante colonne. Lascia pochi posti liberi. Qui il sei e l'otto compaiono cinque volte. Cominciamo dall'otto.",
+      "audio": "course/audio/02-01/m2.mp3",
+      "durationMs": 12216,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 12066
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 8"
+      ]
+    },
+    {
+      "text": "Nel riquadro due, l'otto può andare solo in riga uno, colonna sei.",
+      "audio": "course/audio/02-01/m3.mp3",
+      "durationMs": 5016,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 4676
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 2",
+        "scrivi r1c6=8"
+      ]
+    },
+    {
+      "text": "Nel riquadro sei, solo in riga sei, colonna sette.",
+      "audio": "course/audio/02-01/m4.mp3",
+      "durationMs": 4296,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 3966
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia riquadro 6",
+        "scrivi r6c7=8"
+      ]
+    },
+    {
+      "text": "E nel riquadro sette, in riga otto, colonna due.",
+      "audio": "course/audio/02-01/m5.mp3",
+      "durationMs": 4128,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 3688
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia riquadro 7",
+        "scrivi r8c2=8"
+      ]
+    },
+    {
+      "text": "Con un solo numero, tre mosse. Ora passa al sei. Nel riquadro quattro il sei va in riga cinque, colonna tre.",
+      "audio": "course/audio/02-01/m6.mp3",
+      "durationMs": 8448,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 8148
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cifra 6",
+        "evidenzia riquadro 4",
+        "scrivi r5c3=6"
+      ]
+    },
+    {
+      "text": "E nella riga otto va in colonna sette.",
+      "audio": "course/audio/02-01/m7.mp3",
+      "durationMs": 2784,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 2604
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia riga 8",
+        "scrivi r8c7=6"
+      ]
+    },
+    {
+      "text": "Quando i numeri più frequenti sono finiti, passa ai successivi, fino al due o al quattro. Poi ricomincia da capo, perché la griglia è cambiata.",
+      "audio": "course/audio/02-01/m8.mp3",
+      "durationMs": 8664,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 8284
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Da quale numero conviene cominciare la scansione?",
+      "choices": [
+        "dal più frequente nella griglia",
+        "dall'uno, sempre",
+        "da uno a caso"
+      ],
+      "correct": 0,
+      "why": "Un numero già scritto molte volte lascia pochi posti liberi, quindi è più facile trovare il singolo nascosto."
+    },
+    {
+      "q": "Nella griglia dell'esempio, quante volte compare l'otto?",
+      "choices": [
+        "due",
+        "cinque",
+        "nove"
+      ],
+      "correct": 1,
+      "why": "L'otto è scritto cinque volte, come il sei: sono i più frequenti."
+    },
+    {
+      "q": "Finita la prima passata su tutti i numeri, cosa fai?",
+      "choices": [
+        "ti fermi",
+        "cancelli tutto",
+        "ricomincia, perché le nuove cifre aprono nuove mosse"
+      ],
+      "correct": 2,
+      "why": "Ogni cifra scritta cancella altri posti: conviene rifare il giro."
+    }
+  ]
+}

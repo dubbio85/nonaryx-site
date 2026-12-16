@@ -1,0 +1,116 @@
+{
+ "titolo": "Le Impostazioni",
+ "icona": "⚙️",
+ "passi": [
+  {
+   "t": "Queste sono le Impostazioni, ora ordinate per categorie. Le trovi toccando l'ingranaggio in alto a destra nella Home. Te le spiego una per una.",
+   "a": "audio/set-1.mp3",
+   "ms": 9336,
+   "s": "<h4>Impostazioni</h4><div class=\"gc hl\"><b>STATO ACCOUNT</b><small>Come sei entrato</small></div><div class=\"g2\"><i>👤</i><span>Account e profilo<small>Nickname, Google, inviti</small></span></div><div class=\"g2\"><i>🎓</i><span>Aiuto e tutorial<small>Guide con voce</small></span></div>",
+   "f": [
+    200,
+    120
+   ]
+  },
+  {
+   "t": "In cima c'è lo Stato account. Ti dice come hai fatto l'accesso: ospite senza account, con un nickname, oppure collegato a Google.",
+   "a": "audio/set-2.mp3",
+   "ms": 7968,
+   "s": "<h4>Stato account</h4><div class=\"gc hl\"><b>Con nickname</b><small>Giochi come Giocatore</small></div><div class=\"gb hl\" style=\"background:#fff2\">Collega Google</div>",
+   "f": [
+    200,
+    120
+   ]
+  },
+  {
+   "t": "Se giochi solo con il nickname, il profilo non è protetto. Con Collega Google lo ritrovi anche su un altro telefono. Se sei già collegato, il pulsante diventa Gestisci.",
+   "a": "audio/set-3.mp3",
+   "ms": 11088,
+   "s": "<h4>Collega Google</h4><div class=\"gb hl\" style=\"background:#7c3aed\">Collega Google</div><div class=\"g2\"><i>📱</i><span>Ritrovi il profilo<small>anche su un altro telefono</small></span></div>",
+   "f": [
+    200,
+    160
+   ]
+  },
+  {
+   "t": "Account e profilo: qui cambi il nickname, il nome che vedono gli altri, e trovi il tuo link d'invito con la gara del mese. In fondo, Esci e Elimina account: l'eliminazione è per sempre, fai attenzione.",
+   "a": "audio/set-4.mp3",
+   "ms": 14016,
+   "s": "<h4>Account e profilo</h4><div class=\"g2 hl\"><i>✏️</i><span>Nickname</span></div><div class=\"g2 hl\"><i>👥</i><span>Invita amici</span></div><div class=\"g2\"><i>🚪</i><span>Esci</span></div><div class=\"g2\"><i>🗑️</i><span>Elimina account<small>non si torna indietro</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Aiuto e tutorial: qui riascolti tutti i tutorial con voce, il Tour della partita, e puoi rivedere la guida di Nonaryx.",
+   "a": "audio/set-5.mp3",
+   "ms": 8448,
+   "s": "<h4>Aiuto e tutorial</h4><div class=\"g2 hl\"><i>🎮</i><span>Tour della partita</span></div><div class=\"g2 hl\"><i>📊</i><span>Statistiche e obiettivi</span></div><div class=\"g2 hl\"><i>📖</i><span>Rivedi la guida</span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Aspetto: scegli il tema, Sistema, Chiaro o Scuro, e i colori del gioco. Quelli con il lucchetto si sbloccano salendo di livello. Poi la lingua e le animazioni.",
+   "a": "audio/set-6.mp3",
+   "ms": 12768,
+   "s": "<h4>Aspetto</h4><div class=\"g2 hl\"><i>🌗</i><span>Tema: Sistema · Chiaro · Scuro</span></div><div class=\"g2 hl\"><i>🎨</i><span>Colori del gioco<small>alcuni si sbloccano salendo di livello</small></span></div><div class=\"g2 hl\"><i>🌐</i><span>Lingua</span></div><div class=\"g2 hl\"><i>✨</i><span>Animazioni</span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Gameplay: la modalità di gioco, gli aiuti e i controlli. Puoi mostrare il timer, i numeri rimanenti, evidenziare riga, colonna e riquadro, togliere le note da sole e tenere lo schermo acceso. Qui c'è anche la modalità mancino.",
+   "a": "audio/set-7.mp3",
+   "ms": 15264,
+   "s": "<h4>Gameplay</h4><div class=\"g2 hl\"><i>⏱️</i><span>Mostra timer</span></div><div class=\"g2 hl\"><i>🔢</i><span>Numeri rimanenti</span></div><div class=\"g2 hl\"><i>🟨</i><span>Evidenzia celle correlate</span></div><div class=\"g2 hl\"><i>🖐️</i><span>Modalità mancino</span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Audio e feedback: gli effetti sonori con il volume, e la vibrazione quando tocchi.",
+   "a": "audio/set-8.mp3",
+   "ms": 5544,
+   "s": "<h4>Audio e feedback</h4><div class=\"g2 hl\"><i>🔊</i><span>Effetti sonori</span></div><div class=\"g2 hl\"><i>🎚️</i><span>Volume</span></div><div class=\"g2 hl\"><i>📳</i><span>Vibrazione</span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Accessibilità: la modalità daltonici cambia i colori per distinguerli meglio, e Giocare senza mani ti fa giocare con la fotocamera, muovendo la testa o con le espressioni del viso.",
+   "a": "audio/set-9.mp3",
+   "ms": 11208,
+   "s": "<h4>Accessibilità</h4><div class=\"g2 hl\"><i>👁️</i><span>Modalità daltonici</span></div><div class=\"g2 hl\"><i>🙂</i><span>Giocare senza mani</span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Privacy e dati: l'Informativa, le opzioni sugli annunci, e la classifica mondiale online. Quando è accesa, i tuoi risultati compaiono in classifica con il tuo nickname, e puoi essere visto nella stanza e ricevere le notifiche di amici e messaggi. In fondo, gli azzeramenti: prima ti chiedono sempre una conferma.",
+   "a": "audio/set-10.mp3",
+   "ms": 21576,
+   "s": "<h4>Privacy e dati</h4><div class=\"g2 hl\"><i>🏆</i><span>Classifica mondiale online</span></div><div class=\"g2 hl\"><i>🌍</i><span>Visibile nella stanza</span></div><div class=\"g2 hl\"><i>🔔</i><span>Notifiche</span></div><div class=\"g2\"><i>♻️</i><span>Azzeramenti<small>con conferma</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Informazioni: la versione dell'app e l'assistenza. Se hai bisogno di aiuto, scrivici. Ricorda: puoi cambiare ogni cosa quando vuoi.",
+   "a": "audio/set-11.mp3",
+   "ms": 9288,
+   "s": "<h4>Informazioni</h4><div class=\"g2 hl\"><i>ℹ️</i><span>Versione</span></div><div class=\"g2 hl\"><i>🆘</i><span>Assistenza<small>scrivici su Telegram</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  }
+ ]
+}

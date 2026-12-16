@@ -1,0 +1,166 @@
+{
+  "id": "01-04",
+  "title": "Il singolo nascosto in un riquadro",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Oggi impariamo la mossa più usata di tutto il Sudoku. Si chiama singolo nascosto. È un numero che, in un riquadro, ha un solo posto dove può andare.",
+      "audio": "course/audio/01-04/m1.mp3",
+      "durationMs": 9648,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 9428
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia riquadro 7"
+      ]
+    },
+    {
+      "text": "Guardiamo il riquadro sette, in basso a sinistra. Ci manca l'otto. Dove può stare? Accendiamo tutti gli otto della griglia.",
+      "audio": "course/audio/01-04/m2.mp3",
+      "durationMs": 8376,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 8126
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 8"
+      ]
+    },
+    {
+      "text": "L'otto della riga sette cancella la riga sette, dentro il nostro riquadro.",
+      "audio": "course/audio/01-04/m3.mp3",
+      "durationMs": 6144,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 4934
+        }
+      ],
+      "scene": [
+        "barra riga 7 nel riquadro 7"
+      ]
+    },
+    {
+      "text": "L'otto della riga nove cancella la riga nove.",
+      "audio": "course/audio/01-04/m4.mp3",
+      "durationMs": 3408,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 3138
+        }
+      ],
+      "scene": [
+        "barra riga 9 nel riquadro 7"
+      ]
+    },
+    {
+      "text": "L'otto della colonna uno cancella la colonna uno.",
+      "audio": "course/audio/01-04/m5.mp3",
+      "durationMs": 4368,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 4008
+        }
+      ],
+      "scene": [
+        "barra colonna 1 nel riquadro 7"
+      ]
+    },
+    {
+      "text": "E l'otto della colonna tre cancella la colonna tre.",
+      "audio": "course/audio/01-04/m6.mp3",
+      "durationMs": 4488,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 3878
+        }
+      ],
+      "scene": [
+        "barra colonna 3 nel riquadro 7"
+      ]
+    },
+    {
+      "text": "Nel riquadro sette resta libera una sola casella: riga otto, colonna due.",
+      "audio": "course/audio/01-04/m7.mp3",
+      "durationMs": 5736,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 5496
+        }
+      ],
+      "scene": [
+        "evidenzia cella r8c2"
+      ]
+    },
+    {
+      "text": "L'otto non ha altro posto. Quindi ci va per forza.",
+      "audio": "course/audio/01-04/m8.mp3",
+      "durationMs": 4128,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 3898
+        }
+      ],
+      "scene": [
+        "scrivi r8c2=8"
+      ]
+    },
+    {
+      "text": "Hai visto la differenza? Non guardiamo la casella, guardiamo il numero. Chiediamoci: in questo riquadro, dove può andare l'otto? Se la risposta è una sola casella, l'abbiamo trovata.",
+      "audio": "course/audio/01-04/m9.mp3",
+      "durationMs": 11976,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 11716
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa significa singolo nascosto in un riquadro?",
+      "choices": [
+        "un riquadro già pieno",
+        "un numero che nel riquadro ha una sola casella possibile",
+        "una casella con un solo numero scritto"
+      ],
+      "correct": 1,
+      "why": "Il numero è nascosto fra tante caselle, ma una volta scartate righe e colonne ne resta una sola."
+    },
+    {
+      "q": "Nel riquadro sette, perché la casella riga sette, colonna uno non può avere l'otto?",
+      "choices": [
+        "perché in quella riga c'è già un otto",
+        "perché è vuota",
+        "perché è troppo in basso"
+      ],
+      "correct": 0,
+      "why": "L'otto della riga sette cancella tutta la riga, riquadro compreso."
+    },
+    {
+      "q": "Cosa si guarda nel singolo nascosto?",
+      "choices": [
+        "solo la casella",
+        "il colore della casella",
+        "il numero e i suoi posti possibili"
+      ],
+      "correct": 2,
+      "why": "Si parte da un numero e si contano le caselle dove può andare."
+    }
+  ]
+}

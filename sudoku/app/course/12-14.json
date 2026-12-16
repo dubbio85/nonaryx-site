@@ -1,0 +1,150 @@
+{
+  "id": "12-14",
+  "title": "Frecce",
+  "grid": "600200708000307902000000005000006090090000000060590400040100809820000000907000000",
+  "steps": [
+    {
+      "text": "Una freccia ha un cerchio a un'estremità e una linea con la punta dall'altra parte. Il numero nel cerchio è la somma dei numeri lungo la linea. Il cerchio è sempre una sola casella, con una sola cifra.",
+      "audio": "course/audio/12-14/m1.mp3",
+      "durationMs": 13896,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 13666
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "colora r4c8 giallo",
+        "colora r3c9 verde",
+        "colora r2c8 verde",
+        "colora r3c7 verde"
+      ]
+    },
+    {
+      "text": "Quindi il cerchio è sempre la somma più grande della freccia, e al massimo nove. Una freccia con il cerchio piccolo ha pochi numeri possibili lungo la linea.",
+      "audio": "course/audio/12-14/m2.mp3",
+      "durationMs": 9408,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 9228
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Guarda questa freccia. Il cerchio, in riga quattro colonna otto, è un nove. Il gambo passa per riga tre colonna nove, riga due colonna otto e riga tre colonna sette.",
+      "audio": "course/audio/12-14/m3.mp3",
+      "durationMs": 12864,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 12624
+        }
+      ],
+      "scene": [
+        "evidenzia cella r4c8",
+        "evidenzia cella r3c9",
+        "evidenzia cella r2c8",
+        "evidenzia cella r3c7"
+      ]
+    },
+    {
+      "text": "Nel gambo, riga tre colonna nove c'è già un cinque. Nove meno cinque: le altre due caselle sommano quattro.",
+      "audio": "course/audio/12-14/m4.mp3",
+      "durationMs": 8016,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 7796
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c9"
+      ]
+    },
+    {
+      "text": "Quattro si fa con uno e tre, oppure due e due. Ma le due caselle stanno nello stesso riquadro, quindi non possono avere lo stesso numero: due e due è escluso. Restano uno e tre.",
+      "audio": "course/audio/12-14/m5.mp3",
+      "durationMs": 13584,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 13334
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 3",
+        "evidenzia cella r2c8",
+        "evidenzia cella r3c7"
+      ]
+    },
+    {
+      "text": "Tra i candidati, la casella in riga due colonna otto può essere uno, quattro o sei. Il tre non c'è. Allora è l'uno, e l'altra è il tre.",
+      "audio": "course/audio/12-14/m6.mp3",
+      "durationMs": 10608,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 10378
+        }
+      ],
+      "scene": [
+        "note r2c8: 1 4 6",
+        "togli r2c8: 4",
+        "togli r2c8: 6",
+        "scrivi r2c8=1",
+        "scrivi r3c7=3"
+      ]
+    },
+    {
+      "text": "Con le frecce, ricorda: cerchio uguale a somma. Se il cerchio è piccolo, il gambo ha cifre piccole. Se il gambo ha due caselle, il cerchio è almeno tre.",
+      "audio": "course/audio/12-14/m7.mp3",
+      "durationMs": 9768,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 9558
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa è uguale al numero nel cerchio?",
+      "choices": [
+        "la somma dei numeri lungo la freccia",
+        "il numero più grande della freccia",
+        "il primo numero della freccia"
+      ],
+      "correct": 0,
+      "why": "Il cerchio vale la somma di tutto il gambo."
+    },
+    {
+      "q": "Un cerchio con un tre. Il gambo ha due caselle. Quali numeri?",
+      "choices": [
+        "tre e tre",
+        "uno e uno",
+        "uno e due, in qualsiasi ordine"
+      ],
+      "correct": 2,
+      "why": "Uno e due fanno tre; uno e uno farebbe due."
+    },
+    {
+      "q": "Può un cerchio valere più di nove?",
+      "choices": [
+        "no, ha una sola cifra",
+        "sì, fino a diciotto",
+        "solo il dieci"
+      ],
+      "correct": 0,
+      "why": "Il cerchio è una casella: una cifra da uno a nove."
+    }
+  ]
+}

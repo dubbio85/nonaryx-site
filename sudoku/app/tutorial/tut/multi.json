@@ -1,0 +1,96 @@
+{
+ "titolo": "Multiplayer",
+ "icona": "📶",
+ "passi": [
+  {
+   "t": "Il Multiplayer: giochi con un'altra persona collegata alla tua stessa rete Wi-Fi, per esempio in casa.",
+   "a": "audio/multi-1.mp3",
+   "ms": 7296,
+   "s": "<h4>Multiplayer</h4><div class=\"ctr\"><div class='big'>📶</div><div class='gs'>stessa rete Wi-Fi</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  },
+  {
+   "t": "Funziona solo nell'app Android: i browser non permettono la rete locale, e sul sito vedrai un avviso.",
+   "a": "audio/multi-2.mp3",
+   "ms": 6864,
+   "s": "<h4>Sul sito</h4><div class=\"gc\"><b>Il multiplayer Wi-Fi non passa dal browser</b><small>Lo trovi nell'app Android.</small></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Ci sono due modi di giocare. Cooperativa: risolvete insieme la stessa griglia. Competitiva: vince chi è più bravo.",
+   "a": "audio/multi-3.mp3",
+   "ms": 8184,
+   "s": "<h4>Scegli come giocare</h4><div class=\"g2 hl\"><i>🤝</i><span>Cooperativa<small>insieme, stessa griglia</small></span></div><div class=\"g2 hl\"><i>🏁</i><span>Competitiva<small>uno contro uno</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Il primo giocatore tocca Crea partita e sceglie la modalità.",
+   "a": "audio/multi-4.mp3",
+   "ms": 4656,
+   "s": "<h4>Multiplayer</h4><div class=\"gb hl\">➕ Crea partita</div><div class=\"gb\" style=\"background:#334155\">🔗 Unisciti a partita</div>",
+   "f": [
+    200,
+    120
+   ]
+  },
+  {
+   "t": "Compare la scritta In attesa del secondo giocatore: la tua partita è visibile sulla rete.",
+   "a": "audio/multi-5.mp3",
+   "ms": 6096,
+   "s": "<h4>Crea partita</h4><div class=\"ctr\"><div class='big'>⏳</div><div class='gs'>In attesa del secondo giocatore</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  },
+  {
+   "t": "L'altro giocatore, collegato allo stesso Wi-Fi, tocca Unisciti a partita e sceglie la tua.",
+   "a": "audio/multi-6.mp3",
+   "ms": 6528,
+   "s": "<h4>Unisciti a partita</h4><div class=\"g2 hl\"><i>📱</i><span>Partita di Marta<small>Competitiva</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Quando anche l'altro è pronto, si parte. Ognuno ha la sua griglia sul proprio telefono.",
+   "a": "audio/multi-7.mp3",
+   "ms": 5568,
+   "s": "<h4>Si parte!</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"h\"></i><i class=\"h\"></i><i class=\"\">7</i><i class=\"h\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    200,
+    230
+   ]
+  },
+  {
+   "t": "Quando finite, ottieni gli obiettivi Insieme, per una partita cooperativa, e Testa a testa, per una vittoria competitiva. Le statistiche contano a parte le due modalità.",
+   "a": "audio/multi-8.mp3",
+   "ms": 10704,
+   "s": "<h4>Obiettivi</h4><div class=\"g2 hl\"><i>🤝</i><span>Insieme<small>partita cooperativa in LAN</small></span></div><div class=\"g2 hl\"><i>🏁</i><span>Testa a testa<small>vittoria competitiva in LAN</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "I dati della partita restano nella tua rete locale e non passano da internet. Buon divertimento!",
+   "a": "audio/multi-9.mp3",
+   "ms": 6504,
+   "s": "<h4>Rete locale</h4><div class=\"ctr\"><div class='big'>🏠</div><div class='gs'>mosse e nickname restano a casa tua</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  }
+ ]
+}

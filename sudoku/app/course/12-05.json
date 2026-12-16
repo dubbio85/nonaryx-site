@@ -1,0 +1,141 @@
+{
+  "id": "12-05",
+  "title": "Anti-cavallo e anti-re",
+  "grid": "090020060027000000005403100804001670000200000063004000046000080078000054130000700",
+  "steps": [
+    {
+      "text": "In queste due varianti non si disegna niente. Cambia solo cosa significa vedersi. Nel Sudoku anti-cavallo, due caselle a una mossa di cavallo degli scacchi non possono avere lo stesso numero.",
+      "audio": "course/audio/12-05/m1.mp3",
+      "durationMs": 13656,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 13406
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cella r5c2"
+      ]
+    },
+    {
+      "text": "Il cavallo si muove a elle: due caselle in una direzione e una di lato. Dalla casella riga cinque, colonna due, arriva al massimo in otto posti. Tra questi c'è riga tre, colonna tre.",
+      "audio": "course/audio/12-05/m2.mp3",
+      "durationMs": 13128,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 12868
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c2",
+        "evidenzia cella r3c3"
+      ]
+    },
+    {
+      "text": "In questa casella, riga cinque colonna due, i candidati sono uno e cinque. Ma in riga tre, colonna tre, c'è già un cinque, a una mossa di cavallo.",
+      "audio": "course/audio/12-05/m3.mp3",
+      "durationMs": 9888,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9688
+        }
+      ],
+      "scene": [
+        "note r5c2: 1 5",
+        "evidenzia cella r3c3"
+      ]
+    },
+    {
+      "text": "Il cinque non può stare nella casella. Resta l'uno.",
+      "audio": "course/audio/12-05/m4.mp3",
+      "durationMs": 3384,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 3154
+        }
+      ],
+      "scene": [
+        "togli r5c2: 5",
+        "scrivi r5c2=1"
+      ]
+    },
+    {
+      "text": "Il Sudoku anti-re è simile, ma più stretto: due caselle che si toccano, anche in diagonale, non possono avere lo stesso numero. Quelle in riga o colonna già non potevano, quindi la regola nuova riguarda le diagonali.",
+      "audio": "course/audio/12-05/m5.mp3",
+      "durationMs": 14904,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 14684
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Un esempio: se in una casella c'è un due, le quattro caselle diagonali attorno non possono avere un due. Per questo, in un anti-re, ogni cifra data toglie candidati in otto caselle attorno, come un piccolo alone.",
+      "audio": "course/audio/12-05/m6.mp3",
+      "durationMs": 13968,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 13718
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Per cercare: scegli una casella, elenca le cifre già vicine, a mossa di cavallo o a contatto, e toglile dai candidati. È lento, quindi si fa solo quando serve.",
+      "audio": "course/audio/12-05/m7.mp3",
+      "durationMs": 10656,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 10486
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa non può avere lo stesso numero nell'anti-cavallo?",
+      "choices": [
+        "due caselle vuote",
+        "due caselle a una mossa di cavallo",
+        "due caselle sulla stessa riga"
+      ],
+      "correct": 1,
+      "why": "La regola riguarda la mossa del cavallo degli scacchi."
+    },
+    {
+      "q": "Nell'anti-re, quali caselle non possono ripetere lo stesso numero?",
+      "choices": [
+        "solo il centro",
+        "quelle che si toccano, anche in diagonale",
+        "solo quelle in riga"
+      ],
+      "correct": 1,
+      "why": "Il re negli scacchi si muove di una casella in tutte le direzioni."
+    },
+    {
+      "q": "In un anti-cavallo, una casella ha candidati uno e cinque e a mossa di cavallo c'è un cinque. Cosa scrivi?",
+      "choices": [
+        "uno",
+        "niente",
+        "cinque"
+      ],
+      "correct": 0,
+      "why": "Il cinque è escluso dalla regola, resta l'uno."
+    }
+  ]
+}

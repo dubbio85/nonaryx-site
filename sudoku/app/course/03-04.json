@@ -1,0 +1,149 @@
+{
+  "id": "03-04",
+  "title": "Coppia nascosta",
+  "grid": "973621854465738912182050763598007031324100087716080049601070498209810376807006125",
+  "steps": [
+    {
+      "text": "La coppia nascosta è la sorella della coppia nuda, ma al contrario. Nella nuda due caselle hanno solo due numeri. Nella nascosta sono due numeri ad avere solo due posti, ma quei posti sono pieni di altri candidati, e per questo non si vede. Guardiamo la colonna sei.",
+      "audio": "course/audio/03-04/m1.mp3",
+      "durationMs": 17376,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 17156
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia colonna 6",
+        "note r3c6: 4 9",
+        "note r5c6: 5 9",
+        "note r6c6: 2 3 5",
+        "note r7c6: 2 3 5",
+        "note r8c6: 4 5"
+      ]
+    },
+    {
+      "text": "Per cercarla non guardare le caselle, guarda i numeri. Prendi un numero alla volta e conta in quante caselle della colonna può andare. Il due, per esempio: solo in due caselle, riga sei e riga sette.",
+      "audio": "course/audio/03-04/m2.mp3",
+      "durationMs": 15144,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14924
+        }
+      ],
+      "scene": [
+        "evidenzia cella r6c6",
+        "evidenzia cella r7c6"
+      ]
+    },
+    {
+      "text": "E il tre? Le stesse due caselle.",
+      "audio": "course/audio/03-04/m3.mp3",
+      "durationMs": 2304,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 2294
+        }
+      ],
+      "scene": [
+        "colora candidato r6c6 2 verde",
+        "colora candidato r7c6 2 verde",
+        "colora candidato r6c6 3 blu",
+        "colora candidato r7c6 3 blu"
+      ]
+    },
+    {
+      "text": "Ragiona così. Il due e il tre hanno soltanto questi due posti. Se uno finisse fuori, resterebbe senza casa, e il Sudoku non funzionerebbe. Quindi uno va in una casella e l'altro nell'altra. Le due caselle sono già occupate da loro: nessun altro numero può entrarci.",
+      "audio": "course/audio/03-04/m4.mp3",
+      "durationMs": 17856,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 17616
+        }
+      ],
+      "scene": [
+        "colora r6c6 giallo",
+        "colora r7c6 giallo"
+      ]
+    },
+    {
+      "text": "Allora il cinque, in tutte e due, è di troppo. Lo togliamo. Restano il due e il tre, e adesso la coppia si vede.",
+      "audio": "course/audio/03-04/m5.mp3",
+      "durationMs": 9288,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 9078
+        }
+      ],
+      "scene": [
+        "togli r6c6: 5",
+        "togli r7c6: 5"
+      ]
+    },
+    {
+      "text": "Attenzione a un errore comune. Non basta che due numeri stiano in due caselle: devono avere proprio le stesse due caselle. Se il due avesse un terzo posto, non ci sarebbe nessuna coppia.",
+      "audio": "course/audio/03-04/m6.mp3",
+      "durationMs": 11616,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 11396
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ricorda: due numeri, le stesse due caselle, e nessun altro posto. Allora quelle caselle sono loro, e si pulisce il resto.",
+      "audio": "course/audio/03-04/m7.mp3",
+      "durationMs": 8736,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 8196
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa rende nascosta la coppia?",
+      "choices": [
+        "i due numeri hanno posto solo in quelle due caselle, che però hanno altri candidati",
+        "le caselle sono vuote",
+        "i numeri sono già scritti"
+      ],
+      "correct": 0,
+      "why": "Nascosta perché le caselle hanno anche altri candidati, che vanno tolti."
+    },
+    {
+      "q": "Cosa si toglie?",
+      "choices": [
+        "gli altri candidati dalle due caselle",
+        "il due e il tre dal resto della colonna",
+        "niente"
+      ],
+      "correct": 0,
+      "why": "Le due caselle sono di due e tre: ogni altro candidato è impossibile."
+    },
+    {
+      "q": "Due e tre possono stare ancora altrove nella colonna?",
+      "choices": [
+        "no, hanno solo quelle due caselle",
+        "sì, ovunque",
+        "solo il tre"
+      ],
+      "correct": 0,
+      "why": "Per ipotesi i loro posti sono solo quei due."
+    }
+  ]
+}

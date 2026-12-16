@@ -1,0 +1,138 @@
+{
+  "id": "03-07",
+  "title": "Quadrupla nuda e nascosta",
+  "grid": "142583697963247185008196243010069000006851009009072016021630978690718000387920061",
+  "steps": [
+    {
+      "text": "Con quattro caselle la logica è la stessa. Guardiamo la riga quattro.",
+      "audio": "course/audio/03-07/m1.mp3",
+      "durationMs": 5328,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 5188
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia riga 4",
+        "note r4c3: 4 5",
+        "note r4c4: 3 4",
+        "note r4c8: 2 3 5",
+        "note r4c9: 2 4",
+        "note r4c1: 2 4 5 7 8",
+        "note r4c7: 3 4 5 7 8"
+      ]
+    },
+    {
+      "text": "Quattro caselle in fila: quattro e cinque, tre e quattro, due tre e cinque, due e quattro. In tutto usano solo due, tre, quattro e cinque.",
+      "audio": "course/audio/03-07/m2.mp3",
+      "durationMs": 12696,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 12446
+        }
+      ],
+      "scene": [
+        "colora r4c3 giallo",
+        "colora r4c4 giallo",
+        "colora r4c8 giallo",
+        "colora r4c9 giallo"
+      ]
+    },
+    {
+      "text": "Quattro caselle, quattro numeri: sono tutti loro. Allora nelle altre due caselle della riga quei numeri non possono stare.",
+      "audio": "course/audio/03-07/m3.mp3",
+      "durationMs": 7536,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 7456
+        }
+      ],
+      "scene": [
+        "evidenzia cella r4c1",
+        "evidenzia cella r4c7"
+      ]
+    },
+    {
+      "text": "Riga quattro, colonna uno: via due, quattro e cinque. Restano sette e otto.",
+      "audio": "course/audio/03-07/m4.mp3",
+      "durationMs": 7416,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 6946
+        }
+      ],
+      "scene": [
+        "togli r4c1: 2",
+        "togli r4c1: 4",
+        "togli r4c1: 5"
+      ]
+    },
+    {
+      "text": "Riga quattro, colonna sette: via tre, quattro e cinque.",
+      "audio": "course/audio/03-07/m5.mp3",
+      "durationMs": 4368,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 4208
+        }
+      ],
+      "scene": [
+        "togli r4c7: 3",
+        "togli r4c7: 4",
+        "togli r4c7: 5"
+      ]
+    },
+    {
+      "text": "La quadrupla nascosta è la stessa cosa al contrario: quattro numeri che stanno solo in quattro caselle. Quelle caselle sono loro, e si puliscono dagli altri candidati. Si trova di rado. In pratica conviene sempre cercare prima coppie e triple.",
+      "audio": "course/audio/03-07/m6.mp3",
+      "durationMs": 16704,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 16484
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quando quattro caselle formano una quadrupla nuda?",
+      "choices": [
+        "sono vicine",
+        "sono tutte uguali",
+        "insieme usano solo quattro numeri diversi"
+      ],
+      "correct": 2,
+      "why": "Le caselle ricevono tutti e quattro i numeri."
+    },
+    {
+      "q": "Cosa si fa alle altre caselle della riga?",
+      "choices": [
+        "si tolgono i quattro numeri",
+        "si scrivono",
+        "niente"
+      ],
+      "correct": 0,
+      "why": "Quei numeri sono già assegnati alla quadrupla."
+    },
+    {
+      "q": "Perché in pratica si cercano prima coppie e triple?",
+      "choices": [
+        "sono più forti",
+        "sono obbligatorie",
+        "sono più facili da vedere e più frequenti"
+      ],
+      "correct": 2,
+      "why": "Una quadrupla è di solito più difficile da vedere."
+    }
+  ]
+}

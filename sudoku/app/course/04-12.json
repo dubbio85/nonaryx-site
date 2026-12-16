@@ -1,0 +1,138 @@
+{
+  "id": "04-12",
+  "title": "Come scegliere tra tanti disegni sulla stessa cifra",
+  "grid": "037294806289156743004387092372548009945612378816973425703821904021439087498765231",
+  "steps": [
+    {
+      "text": "In una griglia a volte ci sono tanti disegni sulla stessa cifra. Come scegli? Guardiamo il cinque.",
+      "audio": "course/audio/04-12/m1.mp3",
+      "durationMs": 6864,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 6654
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 5",
+        "note r1c1: 1 5",
+        "note r1c8: 1 5",
+        "note r7c2: 5 6",
+        "note r7c8: 5 6",
+        "note r3c2: 5 6",
+        "note r8c1: 5 6"
+      ]
+    },
+    {
+      "text": "Qui ne esistono tre insieme. Primo: uno skyscraper. Righe uno e sette, con la colonna otto come base. Toglie il cinque da due caselle.",
+      "audio": "course/audio/04-12/m2.mp3",
+      "durationMs": 10584,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10364
+        }
+      ],
+      "scene": [
+        "schema skyscraper",
+        "togli r3c2: 5",
+        "togli r8c1: 5"
+      ]
+    },
+    {
+      "text": "Secondo: un kite. Un filo nella riga uno, un filo nella colonna due, uniti nel riquadro uno. Toglie un solo cinque.",
+      "audio": "course/audio/04-12/m3.mp3",
+      "durationMs": 10056,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9796
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "schema two-string-kite",
+        "note r7c8: 5 6",
+        "togli r7c8: 5"
+      ]
+    },
+    {
+      "text": "Terzo: un empty rectangle. Una croce nel riquadro sette e un link forte in colonna uno. Toglie il cinque di riga tre, colonna sette.",
+      "audio": "course/audio/04-12/m4.mp3",
+      "durationMs": 8808,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 8608
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "schema empty-rectangle",
+        "note r3c7: 1 5",
+        "togli r3c7: 5"
+      ]
+    },
+    {
+      "text": "Come scegliere? Tre regole pratiche. Prima: il disegno più facile da vedere, quello con meno link da seguire. Seconda: il disegno che toglie più candidati, o quello che li toglie dove ti serve. Terza: nessuna paura di sbagliare, perché ogni disegno vero è valido, e dopo ognuno si ricomincia.",
+      "audio": "course/audio/04-12/m5.mp3",
+      "durationMs": 19128,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 18878
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Il consiglio dell'ordine: X-Wing, skyscraper, kite, empty rectangle, poi swordfish. Dal più semplice al più complicato.",
+      "audio": "course/audio/04-12/m6.mp3",
+      "durationMs": 9984,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 9694
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Se trovi due disegni validi sulla stessa cifra, quale usi?",
+      "choices": [
+        "nessuno",
+        "quello più facile da vedere o che toglie di più",
+        "il più difficile"
+      ],
+      "correct": 1,
+      "why": "Tutti i disegni veri sono validi: si sceglie il più comodo."
+    },
+    {
+      "q": "Dopo un disegno, cosa fai?",
+      "choices": [
+        "passi allo Swordfish",
+        "ricominci a cercare dalle tecniche semplici",
+        "ti fermi"
+      ],
+      "correct": 1,
+      "why": "Un disegno può aprire un singolo semplice."
+    },
+    {
+      "q": "Un disegno validamente verificato può togliere un numero giusto?",
+      "choices": [
+        "solo i kite",
+        "sì, a volte",
+        "no, tutti i candidati tolti sono impossibili"
+      ],
+      "correct": 2,
+      "why": "I disegni veri non sbagliano."
+    }
+  ]
+}

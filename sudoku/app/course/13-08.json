@@ -1,0 +1,130 @@
+{
+  "id": "13-08",
+  "title": "Riepilogo del corso, la mappa di tutte le tecniche",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Fermiamoci a guardare la strada fatta. Il corso ha quattordici moduli e centoquarantotto lezioni. Questa è la mappa.",
+      "audio": "course/audio/13-08/m1.mp3",
+      "durationMs": 7776,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 7546
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Nel primo modulo hai imparato a leggere la griglia e a trovare i singoli, nudi e nascosti. Con questi soli due strumenti questa griglia si risolve, in cinquantuno passi. Nel secondo hai costruito il metodo: scansione, note, ciclo di ricerca.",
+      "audio": "course/audio/13-08/m2.mp3",
+      "durationMs": 15624,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 15394
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 5"
+      ]
+    },
+    {
+      "text": "Nel terzo sono arrivate le intersezioni e i sottoinsiemi: coppie, triple, quadruple. Nel quarto i disegni su una sola cifra, dall'X-Wing in avanti.",
+      "audio": "course/audio/13-08/m3.mp3",
+      "durationMs": 9456,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9406
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Il quinto ha le ali e i colori. Il sesto l'unicità: i rettangoli, che usano il fatto che la soluzione è una sola. Il settimo le catene. L'ottavo gli insiemi quasi bloccati, e le tecniche rare. Il nono è l'ultima risorsa: forzature e tentativi ordinati, con un metodo.",
+      "audio": "course/audio/13-08/m4.mp3",
+      "durationMs": 22056,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 21836
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Il decimo è la velocità, il metodo da campione. L'undicesimo la testa: costanza, calma, errori. Il dodicesimo le varianti. E questo, il tredicesimo, la teoria: come è fatta una griglia, e come si costruisce.",
+      "audio": "course/audio/13-08/m5.mp3",
+      "durationMs": 17448,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 17218
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Quando non sai cosa fare, ricorda l'ordine. Prima i singoli. Poi le intersezioni e i sottoinsiemi. Poi i disegni su una cifra, ali e colori, unicità, catene. Per ultimi, gli insiemi quasi bloccati e i tentativi. Dal facile al difficile, senza saltare.",
+      "audio": "course/audio/13-08/m6.mp3",
+      "durationMs": 22176,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 21946
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Resta il quattordicesimo modulo, quello della gara. Lì metti tutto insieme, con il tempo che corre.",
+      "audio": "course/audio/13-08/m7.mp3",
+      "durationMs": 7536,
+      "markers": [],
+      "scene": []
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Qual è l'ordine giusto in cui cercare le mosse?",
+      "choices": [
+        "prima le catene",
+        "a caso",
+        "prima i singoli, poi intersezioni e sottoinsiemi, poi tecniche più avanzate"
+      ],
+      "correct": 2,
+      "why": "Si parte dal più semplice e si sale: costa meno tempo e riduce gli errori."
+    },
+    {
+      "q": "Quale modulo tratta le tecniche che usano il fatto che la soluzione è unica?",
+      "choices": [
+        "il sesto, sull'unicità",
+        "il quattordicesimo",
+        "il primo"
+      ],
+      "correct": 0,
+      "why": "I rettangoli e le altre tecniche di unicità sono nel modulo sei."
+    },
+    {
+      "q": "Quante lezioni ha il corso?",
+      "choices": [
+        "cinquecento",
+        "cinquanta",
+        "centoquarantotto"
+      ],
+      "correct": 2,
+      "why": "Sono quattordici moduli per un totale di centoquarantotto lezioni."
+    }
+  ]
+}

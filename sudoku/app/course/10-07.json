@@ -1,0 +1,144 @@
+{
+  "id": "10-07",
+  "title": "Usare l'unicità in gara — il rettangolo unico visto dalle note",
+  "grid": "004090325009002178000000694003976581000000439091080762976508203002739856358000907",
+  "steps": [
+    {
+      "text": "Un Sudoku ben fatto ha una sola soluzione. In gara si può usare questo fatto: se uno schema porterebbe a due soluzioni, quello schema non può esistere. Lo si chiama rettangolo unico. Qui lo vediamo con gli occhi di chi guarda le note.",
+      "audio": "course/audio/10-07/m1.mp3",
+      "durationMs": 15336,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 15126
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Guarda quattro caselle ai vertici di un rettangolo: riga sette e nove, colonne cinque e otto. Si trovano in due riquadri.",
+      "audio": "course/audio/10-07/m2.mp3",
+      "durationMs": 9096,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 8816
+        }
+      ],
+      "scene": [
+        "evidenzia cella r7c5",
+        "evidenzia cella r7c8",
+        "evidenzia cella r9c5",
+        "evidenzia cella r9c8"
+      ]
+    },
+    {
+      "text": "Tre di queste hanno solo l'uno e il quattro. La quarta, riga nove colonna cinque, ha uno, due, quattro e sei.",
+      "audio": "course/audio/10-07/m3.mp3",
+      "durationMs": 10056,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9776
+        }
+      ],
+      "scene": [
+        "note r7c5: 1 4",
+        "note r7c8: 1 4",
+        "note r9c8: 1 4",
+        "note r9c5: 1 2 4 6"
+      ]
+    },
+    {
+      "text": "Se la quarta casella fosse un uno o un quattro, le quattro caselle potrebbero scambiarsi uno e quattro e darebbero due soluzioni. Una griglia ben fatta non lo permette. Quindi la quarta non è né uno né quattro.",
+      "audio": "course/audio/10-07/m4.mp3",
+      "durationMs": 12576,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 12356
+        }
+      ],
+      "scene": [
+        "togli r9c5: 1",
+        "togli r9c5: 4"
+      ]
+    },
+    {
+      "text": "Restano due e sei. Non è ancora una casella risolta, ma è una mossa che costa quasi niente e si vede subito se le note sono chiare.",
+      "audio": "course/audio/10-07/m5.mp3",
+      "durationMs": 8376,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 8146
+        }
+      ],
+      "scene": [
+        "colora r9c5 verde"
+      ]
+    },
+    {
+      "text": "Attenzione. Questo ragionamento è sicuro solo se la griglia ha davvero una sola soluzione. Se sei in una gara o in una griglia del gioco, lo è. Se la griglia viene da un amico sbadato, può non esserlo. Meglio dirlo prima.",
+      "audio": "course/audio/10-07/m6.mp3",
+      "durationMs": 14064,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 13854
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Un campione la usa senza scrupoli, un giocatore curioso la usa sapendo cosa sta facendo. Tu decidi quale vuoi essere.",
+      "audio": "course/audio/10-07/m7.mp3",
+      "durationMs": 8136,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 7796
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Perché un rettangolo con tre angoli 1-4 e un quarto più ricco non può restare così?",
+      "choices": [
+        "perché è più bello",
+        "altrimenti ci sarebbero due soluzioni",
+        "perché lo dice la voce"
+      ],
+      "correct": 1,
+      "why": "Scambiando uno e quattro nei quattro angoli si avrebbero due soluzioni."
+    },
+    {
+      "q": "Quali candidati si tolgono dalla quarta casella?",
+      "choices": [
+        "l'uno e il quattro",
+        "il due e il sei",
+        "nessuno"
+      ],
+      "correct": 0,
+      "why": "Restano due e sei; il sei è la soluzione."
+    },
+    {
+      "q": "Quando è sicuro usare l'unicità?",
+      "choices": [
+        "mai",
+        "quando la griglia ha davvero una sola soluzione",
+        "sempre"
+      ],
+      "correct": 1,
+      "why": "Il ragionamento regge solo con soluzione unica."
+    }
+  ]
+}

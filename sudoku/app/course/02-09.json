@@ -1,0 +1,127 @@
+{
+  "id": "02-09",
+  "title": "Il ciclo di ricerca — scansione, note, tecnica, di nuovo scansione",
+  "grid": "060090201084001905009000706600013800000000100500400603030946510000372460006185390",
+  "steps": [
+    {
+      "text": "Risolvere un Sudoku è un ciclo. Prima la scansione. Quando si ferma, le note. Con le note, una tecnica. Poi di nuovo la scansione. Vediamo un giro intero.",
+      "audio": "course/audio/02-09/m1.mp3",
+      "durationMs": 12456,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 12266
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Siamo bloccati: nessun singolo nascosto. Passo uno, le note. Troviamo un singolo nudo: riga due, colonna otto, è un tre.",
+      "audio": "course/audio/02-09/m2.mp3",
+      "durationMs": 10176,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 9916
+        }
+      ],
+      "scene": [
+        "evidenzia cella r2c8",
+        "note r2c8: 3"
+      ]
+    },
+    {
+      "text": "Passo due, la tecnica: lo scriviamo.",
+      "audio": "course/audio/02-09/m3.mp3",
+      "durationMs": 3576,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 3306
+        }
+      ],
+      "scene": [
+        "scrivi r2c8=3"
+      ]
+    },
+    {
+      "text": "Passo tre, di nuovo la scansione. Il tre appena scritto ha cambiato la griglia. Guardiamo il tre nel riquadro due.",
+      "audio": "course/audio/02-09/m4.mp3",
+      "durationMs": 7848,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 7188
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cifra 3",
+        "evidenzia riquadro 2"
+      ]
+    },
+    {
+      "text": "Adesso il tre può andare solo in riga tre, colonna cinque. Un singolo nascosto che prima non c'era.",
+      "audio": "course/audio/02-09/m5.mp3",
+      "durationMs": 6744,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 6514
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c5",
+        "scrivi r3c5=3"
+      ]
+    },
+    {
+      "text": "Ecco il ciclo. Scansione, note, tecnica, scansione. Ogni giro apre il successivo. E quando una tecnica semplice non basta, nei prossimi moduli ne troverai di più forti, da mettere nello stesso posto del ciclo.",
+      "audio": "course/audio/02-09/m6.mp3",
+      "durationMs": 17304,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 17074
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Qual è l'ordine del ciclo di ricerca?",
+      "choices": [
+        "scansione, note, tecnica, di nuovo scansione",
+        "tecnica, poi basta",
+        "note, note, note"
+      ],
+      "correct": 0,
+      "why": "Dopo ogni mossa conviene tornare alla scansione."
+    },
+    {
+      "q": "Perché tornare alla scansione dopo una mossa?",
+      "choices": [
+        "per cancellare le note",
+        "per perdere tempo",
+        "la griglia è cambiata e possono nascere nuovi singoli"
+      ],
+      "correct": 2,
+      "why": "Un numero nuovo cancella posti ad altri numeri."
+    },
+    {
+      "q": "Nella griglia, quale singolo nascosto nasce dopo il tre in riga due, colonna otto?",
+      "choices": [
+        "il tre in riga tre, colonna cinque",
+        "il due in riga sette",
+        "il sei in riga uno"
+      ],
+      "correct": 0,
+      "why": "Nel riquadro due il tre resta con una sola casella."
+    }
+  ]
+}

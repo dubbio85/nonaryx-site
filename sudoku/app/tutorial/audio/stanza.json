@@ -1,0 +1,72 @@
+[
+ {
+  "t": "La stanza è il posto dove incontri altri giocatori e li sfidi. Ti faccio vedere come funziona, passo dopo passo.",
+  "a": "audio/stanza-1.mp3",
+  "ms": 7848
+ },
+ {
+  "t": "Dalla Home tocca La stanza. In alto scegli: Mondo, per vedere tutti, oppure Il mio paese, per vedere solo i giocatori vicini a te.",
+  "a": "audio/stanza-2.mp3",
+  "ms": 9648
+ },
+ {
+  "t": "Accanto a ogni giocatore c'è uno stato. Online vuol dire che ha l'app aperta. In partita vuol dire che sta giocando proprio adesso.",
+  "a": "audio/stanza-3.mp3",
+  "ms": 7536
+ },
+ {
+  "t": "Per sfidare qualcuno, tocca il pulsante Sfida accanto al suo nome. Scegli la difficoltà, e l'invito parte.",
+  "a": "audio/stanza-4.mp3",
+  "ms": 8496
+ },
+ {
+  "t": "Puoi mandare un invito alla volta. Ne mandi un altro solo quando il primo riceve risposta, lo annulli, oppure scade.",
+  "a": "audio/stanza-5.mp3",
+  "ms": 7704
+ },
+ {
+  "t": "L'altra persona vede il tuo invito nella sezione Inviti per te. Può accettare, o rifiutare.",
+  "a": "audio/stanza-6.mp3",
+  "ms": 8088
+ },
+ {
+  "t": "Se accetta, giocate lo stesso identico schema. Non serve giocare nello stesso momento: ognuno gioca quando vuole.",
+  "a": "audio/stanza-7.mp3",
+  "ms": 7224
+ },
+ {
+  "t": "Quando avete finito entrambi, il confronto arriva da solo. Vince chi ha il tempo migliore.",
+  "a": "audio/stanza-8.mp3",
+  "ms": 6024
+ },
+ {
+  "t": "Per scrivere a qualcuno devi prima averlo tra gli amici. Tocca Messaggio accanto al suo nome: se non siete amici, l'app ti propone di inviare una richiesta di amicizia. Finché non accetta, nessun messaggio può essere scambiato.",
+  "a": "audio/stanza-9.mp3",
+  "ms": 14208
+ },
+ {
+  "t": "Quando accetta, trovi la conversazione nella scheda Messaggi. Potete scrivervi messaggi di testo, lunghi al massimo cinquecento caratteri, e sfidarvi anche quando l'altro non è online.",
+  "a": "audio/stanza-10.mp3",
+  "ms": 12384
+ },
+ {
+  "t": "In alto, nel menu della chat, trovi tre opzioni. Silenzia, per non ricevere gli avvisi di quella persona. Segnala, se ti scrive spam o insulti. E Blocca.",
+  "a": "audio/stanza-11.mp3",
+  "ms": 11736
+ },
+ {
+  "t": "Se blocchi qualcuno, non potrà più contattarti né vederti online, e nemmeno tu potrai contattarlo. L'app ti chiede una conferma, e puoi cambiare idea quando vuoi.",
+  "a": "audio/stanza-12.mp3",
+  "ms": 10128
+ },
+ {
+  "t": "Per sbloccare una persona, vai nella scheda Amici, apri la sezione Bloccati e tocca Sblocca.",
+  "a": "audio/stanza-13.mp3",
+  "ms": 6888
+ },
+ {
+  "t": "E se un giorno preferisci non comparire nella stanza, nelle Impostazioni, alla voce Privacy, trovi l'interruttore per nasconderti.",
+  "a": "audio/stanza-14.mp3",
+  "ms": 7944
+ }
+]

@@ -1,0 +1,112 @@
+{
+  "id": "08-08",
+  "title": "Exocet",
+  "grid": "007615423165432879342090001450280016020061004671543298700154082200070145514020907",
+  "steps": [
+    {
+      "text": "L'Exocet è la tecnica più rara del corso. Si trova in pochissime griglie, ma quando c'è fa cadere molte cifre in una volta. Vediamo l'idea senza guardare una griglia in particolare.",
+      "audio": "course/audio/08-08/m1.mp3",
+      "durationMs": 11208,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 11018
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Si lavora in una fascia, cioè tre riquadri in fila. In un riquadro ci sono due caselle base, che insieme hanno poche cifre, tre o quattro. In altri due riquadri della fascia ci sono due caselle bersaglio.",
+      "audio": "course/audio/08-08/m2.mp3",
+      "durationMs": 13584,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 13354
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 1",
+        "evidenzia riquadro 2",
+        "evidenzia riquadro 3"
+      ]
+    },
+    {
+      "text": "L'idea è che le cifre delle caselle base debbano finire nei bersagli, perché non hanno altro posto dove andare. Questo vuol dire che nei bersagli si possono togliere tutti i candidati che non sono cifre della base.",
+      "audio": "course/audio/08-08/m3.mp3",
+      "durationMs": 12024,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 11864
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Il Junior Exocet è la versione più semplice. Servono anche delle linee di copertura che spiegano perché le cifre della base non possono stare altrove nella fascia. Non si trova guardando: si trova con un programma, o con tanta esperienza.",
+      "audio": "course/audio/08-08/m4.mp3",
+      "durationMs": 15624,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 15374
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Per ora ricorda tre cose: due caselle base nello stesso riquadro, due bersagli negli altri due riquadri, e la regola finale: nei bersagli restano solo le cifre della base.",
+      "audio": "course/audio/08-08/m5.mp3",
+      "durationMs": 11496,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 11256
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quante caselle base ha un Junior Exocet?",
+      "choices": [
+        "una",
+        "quattro",
+        "due"
+      ],
+      "correct": 2,
+      "why": "Due base, in uno stesso riquadro."
+    },
+    {
+      "q": "Che cosa succede nelle caselle bersaglio?",
+      "choices": [
+        "si scrive subito una cifra",
+        "si tolgono i candidati che non sono cifre della base",
+        "non cambia nulla"
+      ],
+      "correct": 1,
+      "why": "I bersagli possono contenere solo le cifre della base."
+    },
+    {
+      "q": "Quanto è frequente un Exocet in una griglia da gara?",
+      "choices": [
+        "in tutte le facili",
+        "in ogni griglia",
+        "molto raro"
+      ],
+      "correct": 2,
+      "why": "È una tecnica rara, da specialisti."
+    }
+  ]
+}

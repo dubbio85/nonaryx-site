@@ -1,0 +1,137 @@
+{
+  "id": "10-04",
+  "title": "Singoli nudi e nascosti — due modi di guardare la stessa griglia",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Si può guardare una griglia in due modi. Primo modo: per casella. Prendi una casella vuota e chiedi quali cifre ci possono stare. Se ne resta una sola, è un singolo nudo.",
+      "audio": "course/audio/10-04/m1.mp3",
+      "durationMs": 12648,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 12478
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cella r5c5"
+      ]
+    },
+    {
+      "text": "Riga cinque, colonna cinque: restano solo il cinque. Singolo nudo.",
+      "audio": "course/audio/10-04/m2.mp3",
+      "durationMs": 5616,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 5376
+        }
+      ],
+      "scene": [
+        "note r5c5: 5",
+        "scrivi r5c5=5"
+      ]
+    },
+    {
+      "text": "Secondo modo: per cifra. Prendi una cifra e chiedi dove può andare in una riga, colonna o riquadro. Se c'è un solo posto, è un singolo nascosto.",
+      "audio": "course/audio/10-04/m3.mp3",
+      "durationMs": 11304,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 11024
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cifra 1"
+      ]
+    },
+    {
+      "text": "Prendiamo l'uno. Nella colonna otto il posto è uno solo: riga uno, colonna otto. È un singolo nascosto: la casella ha altri candidati, ma per l'uno è l'unico posto.",
+      "audio": "course/audio/10-04/m4.mp3",
+      "durationMs": 12624,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 12394
+        }
+      ],
+      "scene": [
+        "evidenzia colonna 8",
+        "evidenzia cella r1c8"
+      ]
+    },
+    {
+      "text": "Sono la stessa griglia vista da due lati. Chi guarda per casella vede le caselle con pochi candidati. Chi guarda per cifra vede le cifre che puntano a una casella.",
+      "audio": "course/audio/10-04/m5.mp3",
+      "durationMs": 10944,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10654
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Quale è il tuo modo? Nessuno dei due è giusto in assoluto. Si scopre allenandosi: provi una settimana per cifra, una per casella, e guardi dove sei più veloce. Poi continua con il tuo, e ogni tanto allena anche l'altro.",
+      "audio": "course/audio/10-04/m6.mp3",
+      "durationMs": 15264,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 15014
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cos'è un singolo nascosto?",
+      "choices": [
+        "una casella con un solo candidato",
+        "una cifra che in un'unità ha un solo posto",
+        "un numero già scritto"
+      ],
+      "correct": 1,
+      "why": "Si guarda per cifra: un solo posto in riga, colonna o riquadro."
+    },
+    {
+      "q": "Chi guarda per casella cerca soprattutto...",
+      "choices": [
+        "righe complete",
+        "caselle con pochi candidati",
+        "cifre con molti posti"
+      ],
+      "correct": 1,
+      "why": "Il singolo nudo si trova guardando la casella."
+    },
+    {
+      "q": "Come si capisce quale modo è il proprio?",
+      "choices": [
+        "provandoli e guardando dove si è più veloci",
+        "leggendo una regola",
+        "chiedendo alla voce"
+      ],
+      "correct": 0,
+      "why": "Si prova e si misura."
+    },
+    {
+      "q": "ESERCIZIO: nella stessa griglia trova in meno di trenta secondi tutti i singoli nudi (sono quattro: r5c5, r7c6, r7c9, r8c8). Poi, in altri trenta, prova a trovare i nascosti di una sola cifra, per esempio l'uno.",
+      "choices": [
+        "Fatto entro il tempo",
+        "Fatto ma più lento",
+        "Non l'ho ancora provato"
+      ],
+      "correct": 0,
+      "why": "Ripeti l'esercizio finché il tempo scende: è l'allenamento della lezione."
+    }
+  ]
+}

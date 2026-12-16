@@ -1,0 +1,200 @@
+{
+  "id": "06-09",
+  "title": "Esercizio guidato misto: ali, colori e unicità",
+  "grid": "073401900081072430006800170307000200805000064600080000108000007039728000760510803",
+  "steps": [
+    {
+      "text": "Una griglia difficile, risolta con quello che hai imparato. Prima un Y-Wing: perno riga due, colonna quattro, ali riga uno, colonna cinque e riga due, colonna uno. Toglie il cinque da riga uno, colonna uno.",
+      "audio": "course/audio/06-09/m1.mp3",
+      "durationMs": 15936,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 15696
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "note r2c4: 6 9",
+        "note r1c5: 5 6",
+        "note r2c1: 5 9",
+        "colora r2c4 giallo",
+        "colora r1c5 blu",
+        "colora r2c1 verde",
+        "togli r1c1: 5",
+        "scrivi r1c1=2",
+        "scrivi r3c9=2"
+      ]
+    },
+    {
+      "text": "Poi un XYZ-Wing: perno riga cinque, colonna sei, ali riga cinque, colonna sette e riga cinque, colonna cinque. Toglie il tre da riga cinque, colonna quattro.",
+      "audio": "course/audio/06-09/m2.mp3",
+      "durationMs": 10584,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10474
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r5c6: 3 7 9",
+        "note r5c7: 3 7",
+        "note r5c5: 3 9",
+        "colora r5c6 giallo",
+        "colora r5c7 blu",
+        "colora r5c5 verde",
+        "togli r5c4: 3"
+      ]
+    },
+    {
+      "text": "Poi un W-Wing sulle celle riga due, colonna nove e riga sette, colonna sette, con il ponte riga otto, colonna nove e riga otto, colonna sette. Toglie il cinque da riga otto, colonna nove.",
+      "audio": "course/audio/06-09/m3.mp3",
+      "durationMs": 14088,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 13838
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r2c9: 5 6",
+        "note r7c7: 5 6",
+        "colora r2c9 giallo",
+        "colora r7c7 giallo",
+        "togli r8c9: 5"
+      ]
+    },
+    {
+      "text": "Poi la colorazione sul sei: riga otto, colonna nove vede due colori opposti, riga due, colonna nove e riga uno, colonna nove, e perde il sei.",
+      "audio": "course/audio/06-09/m4.mp3",
+      "durationMs": 11976,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11706
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r1c5 6 verde",
+        "colora candidato r2c9 6 verde",
+        "colora candidato r1c9 6 rosso",
+        "colora candidato r2c4 6 rosso",
+        "link forte r1c5:6 - r1c9:6",
+        "link forte r2c4:6 - r2c9:6",
+        "link forte r1c5:6 - r2c4:6",
+        "link forte r1c9:6 - r2c9:6",
+        "togli r8c9: 6",
+        "scrivi r8c9=1",
+        "scrivi r8c7=6",
+        "scrivi r7c7=5",
+        "scrivi r8c8=4",
+        "scrivi r8c1=5",
+        "scrivi r2c1=9",
+        "scrivi r2c4=6",
+        "scrivi r1c5=5",
+        "scrivi r1c8=8",
+        "scrivi r1c9=6",
+        "scrivi r2c9=5",
+        "scrivi r3c1=4",
+        "scrivi r3c2=5",
+        "scrivi r6c9=9",
+        "scrivi r4c9=8"
+      ]
+    },
+    {
+      "text": "Ora un rettangolo unico di tipo 1: gli angoli sono riga tre, colonna cinque, riga tre, colonna sei, riga cinque, colonna cinque e riga cinque, colonna sei. Tre hanno solo tre e nove, e riga cinque, colonna sei ha altro. Questo vale perché una griglia ben fatta ha una sola soluzione, quindi da riga cinque, colonna sei si tolgono il tre e il nove.",
+      "audio": "course/audio/06-09/m5.mp3",
+      "durationMs": 27456,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 27236
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r3c5: 3 9",
+        "note r3c6: 3 9",
+        "note r5c5: 3 9",
+        "note r5c6: 3 7 9",
+        "togli r5c6: 3",
+        "togli r5c6: 9",
+        "scrivi r5c6=7",
+        "scrivi r5c7=3",
+        "scrivi r5c5=9",
+        "scrivi r3c5=3",
+        "scrivi r3c6=9",
+        "scrivi r4c4=1",
+        "scrivi r4c8=5",
+        "scrivi r5c4=2",
+        "scrivi r5c2=1",
+        "scrivi r6c4=3",
+        "scrivi r6c7=7",
+        "scrivi r6c8=1",
+        "scrivi r7c4=9",
+        "scrivi r7c8=2",
+        "scrivi r7c2=4",
+        "scrivi r4c2=9",
+        "scrivi r6c2=2",
+        "scrivi r6c3=4",
+        "scrivi r6c6=5",
+        "scrivi r7c5=6",
+        "scrivi r4c5=4",
+        "scrivi r4c6=6",
+        "scrivi r7c6=3",
+        "scrivi r9c3=2",
+        "scrivi r9c6=4",
+        "scrivi r9c8=9"
+      ]
+    },
+    {
+      "text": "Da qui in poi bastano i singoli e la griglia è risolta. La regola è sempre quella: prima le tecniche semplici, poi i colori, e le tecniche di unicità solo quando si è sicuri che la griglia ha una sola soluzione.",
+      "audio": "course/audio/06-09/m6.mp3",
+      "durationMs": 14424,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 14164
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In quale ordine conviene provare le tecniche?",
+      "choices": [
+        "dalla più semplice alla più complessa",
+        "dalla più complessa",
+        "a caso"
+      ],
+      "correct": 0,
+      "why": "Meno fatica e meno errori."
+    },
+    {
+      "q": "Quando si usa il rettangolo unico?",
+      "choices": [
+        "se la griglia ha una sola soluzione",
+        "sempre",
+        "mai"
+      ],
+      "correct": 0,
+      "why": "Il ragionamento si fonda sull'unicità."
+    },
+    {
+      "q": "Dopo ogni eliminazione, cosa si fa?",
+      "choices": [
+        "si cambia griglia",
+        "si guarda la soluzione",
+        "si cercano di nuovo i singoli"
+      ],
+      "correct": 2,
+      "why": "Una eliminazione può creare nuovi singoli."
+    }
+  ]
+}

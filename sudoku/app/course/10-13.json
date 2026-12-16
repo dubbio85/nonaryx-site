@@ -1,0 +1,123 @@
+{
+  "id": "10-13",
+  "title": "Leggere la griglia come l'ha costruita una persona",
+  "grid": "630200010000090002801000065000000800010460000502300000000005026000903040000040100",
+  "steps": [
+    {
+      "text": "Chi costruisce Sudoku impara a vedere le griglie in modo diverso. Non chiede: dove posso scrivere? Chiede: cosa ha voluto fare chi l'ha costruita? Leggere così aiuta a trovare la partenza.",
+      "audio": "course/audio/10-13/m1.mp3",
+      "durationMs": 13776,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 13526
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Un esempio semplice. Guarda tutte le cifre date. Manca una cifra: il sette non compare mai.",
+      "audio": "course/audio/10-13/m2.mp3",
+      "durationMs": 8376,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 7946
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 7"
+      ]
+    },
+    {
+      "text": "Non è un caso, e c'è una regola. In un Sudoku con una sola soluzione, al massimo una cifra può mancare tra i dati. Se ne mancassero due, scambiarle in tutta la soluzione darebbe un'altra soluzione valida. Qui ne manca una sola, cioè siamo al limite del permesso.",
+      "audio": "course/audio/10-13/m3.mp3",
+      "durationMs": 16488,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 16258
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Cosa vuol dire per chi risolve? Che il sette è una cifra di cui nessun indizio dice nulla. Quindi nessuna scansione per sette parte subito: si arriva ai sette solo dopo, quando il resto è stato scritto. Meglio non perdere tempo a cercarlo.",
+      "audio": "course/audio/10-13/m4.mp3",
+      "durationMs": 14256,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 14026
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "È lo stesso sguardo del costruttore: dove sta il seme? Una griglia fatta da una persona ha quasi sempre una parte più piena, e proprio lì parte la soluzione. Chi riconosce il seme parte subito, invece di fare il giro.",
+      "audio": "course/audio/10-13/m5.mp3",
+      "durationMs": 14256,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 14006
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Allenati così: costruisci piccole griglie tue, anche brutte. Vedrai gli stessi schemi quando risolverai le griglie degli altri.",
+      "audio": "course/audio/10-13/m6.mp3",
+      "durationMs": 8808,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 8498
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quante cifre possono mancare dai dati in un Sudoku con soluzione unica?",
+      "choices": [
+        "al massimo una",
+        "due, purché non vicine",
+        "tutte"
+      ],
+      "correct": 0,
+      "why": "Con due cifre mancanti, scambiarle darebbe un'altra soluzione."
+    },
+    {
+      "q": "Quale cifra manca dai dati di questa griglia?",
+      "choices": [
+        "il nove",
+        "il tre",
+        "il sette"
+      ],
+      "correct": 2,
+      "why": "I dati contengono 1, 2, 3, 4, 5, 6, 8 e 9."
+    },
+    {
+      "q": "Perché un costruttore aiuta a risolvere meglio?",
+      "choices": [
+        "perché fa vedere il seme della griglia e gli schemi voluti",
+        "perché cambia le regole",
+        "perché dà più tempo"
+      ],
+      "correct": 0,
+      "why": "Si cerca la partenza, non una casella a caso."
+    }
+  ]
+}

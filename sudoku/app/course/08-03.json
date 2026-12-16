@@ -1,0 +1,168 @@
+{
+  "id": "08-03",
+  "title": "ALS-XY-Wing",
+  "grid": "000134080085267403004895700008652100560371804000948000200409650000506300856723941",
+  "steps": [
+    {
+      "text": "L'ALS-XY-Wing è come l'XY-Wing, ma al posto delle caselle ci sono insiemi quasi bloccati. Tre insiemi: A, B e C. Tra A e B c'è una cifra collegante X, tra B e C un'altra, Y. E A e C hanno in comune una terza cifra, Z.",
+      "audio": "course/audio/08-03/m1.mp3",
+      "durationMs": 20856,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 20656
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Insieme A: la casella riga quattro, colonna nove, con soli due candidati: sette e nove.",
+      "audio": "course/audio/08-03/m2.mp3",
+      "durationMs": 6888,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 6628
+        }
+      ],
+      "scene": [
+        "note r4c9: 7 9",
+        "colora r4c9 blu"
+      ]
+    },
+    {
+      "text": "Insieme B, quello centrale: la casella riga cinque, colonna otto, con soli due candidati: due e nove.",
+      "audio": "course/audio/08-03/m3.mp3",
+      "durationMs": 8088,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 7868
+        }
+      ],
+      "scene": [
+        "note r5c8: 2 9",
+        "colora r5c8 verde"
+      ]
+    },
+    {
+      "text": "Insieme C: due caselle nel riquadro nove: riga sette, colonna nove e riga otto, colonna otto. Insieme hanno tre cifre: due, sette e otto.",
+      "audio": "course/audio/08-03/m4.mp3",
+      "durationMs": 11928,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11698
+        }
+      ],
+      "scene": [
+        "note r7c9: 7 8",
+        "colora r7c9 giallo",
+        "note r8c8: 2 7",
+        "colora r8c8 giallo"
+      ]
+    },
+    {
+      "text": "Tra A e B la cifra collegante è il nove: le sue caselle nei due insiemi si vedono tutte. Tra B e C la cifra collegante è il due.",
+      "audio": "course/audio/08-03/m5.mp3",
+      "durationMs": 10536,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10276
+        }
+      ],
+      "scene": [
+        "colora candidato r4c9 9 viola",
+        "colora candidato r5c8 9 viola",
+        "colora candidato r5c8 2 arancio",
+        "colora candidato r8c8 2 arancio"
+      ]
+    },
+    {
+      "text": "Ragioniamo. Se A non contiene il sette, allora ha una cifra in meno e contiene il nove. Allora B non può avere il nove, quindi contiene il due. Allora C non può avere il due, quindi contiene il sette. In ogni caso il sette è in A o in C.",
+      "audio": "course/audio/08-03/m6.mp3",
+      "durationMs": 17016,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 16796
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r4c9 7 rosso",
+        "colora candidato r7c9 7 rosso",
+        "colora candidato r8c8 7 rosso"
+      ]
+    },
+    {
+      "text": "Chi vede tutte le caselle con il sette di A e di C non può averlo. Togliamo il sette in riga otto, colonna nove.",
+      "audio": "course/audio/08-03/m7.mp3",
+      "durationMs": 7368,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 7128
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r4c9 7 rosso",
+        "colora candidato r7c9 7 rosso",
+        "colora candidato r8c8 7 rosso",
+        "note r8c9: 2 7 8",
+        "togli r8c9: 7"
+      ]
+    },
+    {
+      "text": "Hai visto la regola: A e C danno la cifra Z, B fa da ponte con due cifre diverse. Non è un disegno da cercare a occhio: lo trovi quando hai già individuato gli insiemi e ti chiedi chi li collega.",
+      "audio": "course/audio/08-03/m8.mp3",
+      "durationMs": 12648,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 12468
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quante cifre collegano A a B e B a C?",
+      "choices": [
+        "nessuna",
+        "la stessa cifra",
+        "due cifre diverse, X e Y"
+      ],
+      "correct": 2,
+      "why": "Le due cifre collegamento sono diverse: X tra A e B, Y tra B e C."
+    },
+    {
+      "q": "Che cosa hanno in comune A e C?",
+      "choices": [
+        "nessuna cifra",
+        "una cifra Z, diversa da X e da Y",
+        "tutte le cifre"
+      ],
+      "correct": 1,
+      "why": "Z è il bersaglio dell'eliminazione."
+    },
+    {
+      "q": "Se A non contiene Z, cosa succede?",
+      "choices": [
+        "contiene Y",
+        "contiene X, e a catena C contiene Z",
+        "A si svuota"
+      ],
+      "correct": 1,
+      "why": "Senza Z, A è bloccato e contiene X; B perde X, contiene Y; C perde Y e contiene Z."
+    }
+  ]
+}

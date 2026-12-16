@@ -1,0 +1,111 @@
+{
+  "id": "12-01",
+  "title": "Perché ai campionati si gioca anche con le varianti",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Finora abbiamo risolto Sudoku classici. Ma nei campionati, accanto al classico, si gioca anche con le varianti. Una variante è un Sudoku con una regola in più.",
+      "audio": "course/audio/12-01/m1.mp3",
+      "durationMs": 11088,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 10868
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Perché le gare le usano? Perché premiano chi capisce una regola nuova in fretta, e non solo chi ha imparato a memoria le tecniche.",
+      "audio": "course/audio/12-01/m2.mp3",
+      "durationMs": 8088,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 8068
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Buona notizia: una variante non butta via quello che sai. Righe, colonne e riquadri valgono ancora. Le tecniche classiche restano. La regola nuova aggiunge informazioni: toglie candidati o ne mette di sicuri.",
+      "audio": "course/audio/12-01/m3.mp3",
+      "durationMs": 13728,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 13488
+        }
+      ],
+      "scene": [
+        "evidenzia riga 1",
+        "evidenzia colonna 1",
+        "evidenzia riquadro 1"
+      ]
+    },
+    {
+      "text": "In questo modulo vediamo quattordici varianti. Prima quelle che cambiano le unità: diagonali, riquadri irregolari, finestre. Poi quelle con vincoli tra caselle vicine: cavallo, re, consecutivi, punti. Poi le somme: gabbie, Little Killer, sandwich. Infine termometri, frecce e caselle di colore.",
+      "audio": "course/audio/12-01/m4.mp3",
+      "durationMs": 23136,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 22926
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Un avviso onesto. Il gioco di questo corso non ha ancora tutte queste varianti: le lezioni mostrano gli elementi disegnati, ma gli esercizi arriveranno dopo. Intanto impari le regole, che sono quello che ti serve in gara.",
+      "audio": "course/audio/12-01/m5.mp3",
+      "durationMs": 14568,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 14368
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa vuol dire variante?",
+      "choices": [
+        "un Sudoku con due soluzioni",
+        "un Sudoku con una regola in più",
+        "un Sudoku senza riquadri"
+      ],
+      "correct": 1,
+      "why": "Si tengono le regole classiche e se ne aggiunge una."
+    },
+    {
+      "q": "Le tecniche classiche valgono ancora nelle varianti?",
+      "choices": [
+        "solo i singoli",
+        "sì, e la regola nuova si aggiunge",
+        "no, vanno dimenticate"
+      ],
+      "correct": 1,
+      "why": "Righe, colonne e riquadri restano: la variante dà indizi in più."
+    },
+    {
+      "q": "Perché le gare usano le varianti?",
+      "choices": [
+        "per allungare la gara",
+        "premiano chi capisce una regola nuova in fretta",
+        "perché sono più facili"
+      ],
+      "correct": 1,
+      "why": "Capire una regola nuova è una abilità diversa dal memorizzare le tecniche."
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": "04-10",
+  "title": "X-Wing con pinna (finned) e Sashimi",
+  "grid": "078269001610570000009310060080732106060841073731695842090026080006087000827953614",
+  "steps": [
+    {
+      "text": "Un X-Wing quasi perfetto, ma con una casella in più. Questa casella extra si chiama pinna, in inglese fin. Guardiamo il cinque.",
+      "audio": "course/audio/04-10/m1.mp3",
+      "durationMs": 9888,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 9568
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 5"
+      ]
+    },
+    {
+      "text": "Nella colonna due il cinque ha due posti: riga tre e riga otto.",
+      "audio": "course/audio/04-10/m2.mp3",
+      "durationMs": 4968,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 4718
+        }
+      ],
+      "scene": [
+        "evidenzia colonna 2",
+        "colora candidato r3c2 5 verde",
+        "colora candidato r8c2 5 verde",
+        "link forte r3c2:5 - r8c2:5"
+      ]
+    },
+    {
+      "text": "Nella colonna nove i posti sono tre: riga tre, riga otto e riga sette. Le prime due fanno rettangolo con la colonna due. La riga sette è la pinna.",
+      "audio": "course/audio/04-10/m3.mp3",
+      "durationMs": 12576,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 12346
+        }
+      ],
+      "scene": [
+        "evidenzia colonna 9",
+        "colora candidato r3c9 5 verde",
+        "colora candidato r8c9 5 verde",
+        "colora candidato r7c9 5 arancio"
+      ]
+    },
+    {
+      "text": "Se la pinna non fosse cinque, avremmo un X-Wing vero e proprio. Se la pinna fosse cinque, no. Ma guarda dove sta.",
+      "audio": "course/audio/04-10/m4.mp3",
+      "durationMs": 6816,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 6746
+        }
+      ],
+      "scene": [
+        "evidenzia cella r7c9"
+      ]
+    },
+    {
+      "text": "La pinna sta nel riquadro nove, lo stesso riquadro di riga otto, colonna nove. Ragiona. Se la pinna è cinque, quel cinque è nel riquadro nove, e le caselle della riga otto in quel riquadro non possono esserlo. Se la pinna non è cinque, l'X-Wing vale, e il cinque della riga otto sta in colonna due o nove, quindi non nelle colonne sette e otto.",
+      "audio": "course/audio/04-10/m5.mp3",
+      "durationMs": 22944,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 22704
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 9"
+      ]
+    },
+    {
+      "text": "In tutti e due i casi, riga otto, colonna sette, non è cinque. Via.",
+      "audio": "course/audio/04-10/m6.mp3",
+      "durationMs": 5496,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 5226
+        }
+      ],
+      "scene": [
+        "note r8c7: 2 3 5 9",
+        "togli r8c7: 5"
+      ]
+    },
+    {
+      "text": "Riga otto, colonna otto: via.",
+      "audio": "course/audio/04-10/m7.mp3",
+      "durationMs": 2976,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 2806
+        }
+      ],
+      "scene": [
+        "note r8c8: 2 3 5 9",
+        "togli r8c8: 5"
+      ]
+    },
+    {
+      "text": "Regola pratica: un X-Wing con pinna funziona solo se le caselle da togliere sono nel riquadro della pinna. Il Sashimi è lo stesso, ma una delle caselle d'angolo manca: la pinna fa da rimpiazzo. La logica è identica.",
+      "audio": "course/audio/04-10/m8.mp3",
+      "durationMs": 14928,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 14718
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa è la pinna?",
+      "choices": [
+        "un angolo mancante",
+        "una casella in più del rettangolo, nello stesso riquadro di un angolo",
+        "una casella con un numero scritto"
+      ],
+      "correct": 1,
+      "why": "È il candidato che rompe il rettangolo perfetto."
+    },
+    {
+      "q": "Dove si toglie il numero?",
+      "choices": [
+        "sulla pinna",
+        "ovunque nella riga",
+        "nelle caselle di copertura che vedono la pinna, nel riquadro"
+      ],
+      "correct": 2,
+      "why": "Solo le caselle che vedono la pinna e il rettangolo."
+    },
+    {
+      "q": "Cos'è un Sashimi?",
+      "choices": [
+        "un X-Wing con pinna in cui manca un angolo",
+        "un Swordfish",
+        "un X-Wing senza pinna"
+      ],
+      "correct": 0,
+      "why": "Manca un candidato d'angolo: la pinna lo sostituisce."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "10-14",
+  "title": "Simulazione di gara — tre griglie di fila",
+  "grid": "639250010457000382800034000004072800000409200000381670000810706070903540280007030",
+  "steps": [
+    {
+      "text": "Ultima lezione del modulo: si prova tutto insieme. Tre griglie di fila, un orologio, un quaderno. Non è un esame di verità: serve a vedere dove sei oggi.",
+      "audio": "course/audio/10-14/m1.mp3",
+      "durationMs": 9336,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 9236
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Le regole sono semplici. Prima: le tre griglie hanno difficoltà crescente. La prima, questa, si risolve con i soli singoli. La seconda richiede anche i candidati bloccati. La terza anche una coppia o una tripla.",
+      "audio": "course/audio/10-14/m2.mp3",
+      "durationMs": 14736,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14506
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Seconda: si parte con la passata a fasce, poi si torna sugli ultimi numeri scritti, come hai imparato. Se in un minuto non scrivi niente, cambia modo di guardare. Tentare solo se serve, e una volta sola.",
+      "audio": "course/audio/10-14/m3.mp3",
+      "durationMs": 13944,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 13734
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Terza: controlla ogni griglia con il dito sulle righe, in cinque secondi, prima di dichiarare finito.",
+      "audio": "course/audio/10-14/m4.mp3",
+      "durationMs": 6984,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 6684
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Quarta: il diario degli errori. Appena finita ogni griglia, annota il tempo e in poche parole dove hai perso più tempo: la passata iniziale, un singolo nascosto che non vedevi, un errore da correggere. Dopo tre giri vedrai sempre la stessa riga. Quella è la riga da allenare.",
+      "audio": "course/audio/10-14/m5.mp3",
+      "durationMs": 21336,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 21086
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Scegli il tuo tempo obiettivo prima di partire. Non esistono tempi giusti per tutti: contano i tuoi, di oggi, e quelli di tra un mese.",
+      "audio": "course/audio/10-14/m6.mp3",
+      "durationMs": 8544,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 8494
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Perché si tiene un diario degli errori?",
+      "choices": [
+        "per copiare le mosse",
+        "per avere un voto",
+        "per scoprire dove si perde sempre tempo"
+      ],
+      "correct": 2,
+      "why": "Lo stesso punto che ritorna è quello da allenare."
+    },
+    {
+      "q": "Cosa si fa prima di dichiarare finita una griglia?",
+      "choices": [
+        "niente",
+        "si controlla in cinque secondi con il dito sulle righe",
+        "si ricomincia"
+      ],
+      "correct": 1,
+      "why": "Il controllo evita errori che costano di più."
+    },
+    {
+      "q": "Quando si tenta durante la simulazione?",
+      "choices": [
+        "sempre",
+        "mai",
+        "solo se serve, una volta sola"
+      ],
+      "correct": 2,
+      "why": "Il tentativo è una risorsa, non una regola."
+    },
+    {
+      "q": "ESERCIZIO: griglia A (questa): obiettivo personale di tempo, scelto da te; poi griglia B 037001096000090000290000304002080030003200040800704600700000400006940001050002860 e griglia C 301040000800060124002007090700209000100000800050008002070820630000503000008071050 di fila; annota tempo ed errori di ciascuna.",
+      "choices": [
+        "Fatto entro il tempo",
+        "Fatto ma più lento",
+        "Non l'ho ancora provato"
+      ],
+      "correct": 0,
+      "why": "Ripeti l'esercizio finché il tempo scende: è l'allenamento della lezione."
+    }
+  ]
+}

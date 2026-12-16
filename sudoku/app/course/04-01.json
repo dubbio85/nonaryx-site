@@ -1,0 +1,151 @@
+{
+  "id": "04-01",
+  "title": "Cosa vuol dire «link forte» e «link debole»",
+  "grid": "974658321832941765651327498709203506508076239326095007260009054190504602485062903",
+  "steps": [
+    {
+      "text": "Prima dei disegni, due parole che useremo per tutto il modulo. Guardiamo l'otto, nella riga quattro.",
+      "audio": "course/audio/04-01/m1.mp3",
+      "durationMs": 7488,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 7278
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia riga 4",
+        "note r4c5: 1 8",
+        "note r4c8: 1 4 8",
+        "colora candidato r4c5 8 verde",
+        "colora candidato r4c8 8 verde"
+      ]
+    },
+    {
+      "text": "In tutta la riga quattro l'otto può stare in due sole caselle: colonna cinque e colonna otto. Una delle due è sicuramente otto. Non tutte e due, non nessuna: una sola. Questo è un link forte.",
+      "audio": "course/audio/04-01/m2.mp3",
+      "durationMs": 14784,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14524
+        }
+      ],
+      "scene": [
+        "link forte r4c5:8 - r4c8:8"
+      ]
+    },
+    {
+      "text": "Il link forte si disegna con una linea piena. Dice: se una delle due non è otto, l'altra lo è per forza.",
+      "audio": "course/audio/04-01/m3.mp3",
+      "durationMs": 7296,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 7216
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia riga 4",
+        "link forte r4c5:8 - r4c8:8"
+      ]
+    },
+    {
+      "text": "Ora guardiamo la colonna otto. Qui l'otto può stare in tre caselle: righe quattro, sei e otto.",
+      "audio": "course/audio/04-01/m4.mp3",
+      "durationMs": 9624,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 9404
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia colonna 8",
+        "note r4c8: 1 4 8",
+        "note r6c8: 1 4 8",
+        "note r8c8: 7 8",
+        "colora candidato r4c8 8 verde",
+        "colora candidato r6c8 8 verde",
+        "colora candidato r8c8 8 verde"
+      ]
+    },
+    {
+      "text": "Qui non sappiamo dove sarà. Ma sappiamo una cosa: non possono essere otto tutte e due, perché sono nella stessa colonna. Al massimo una. Questo è un link debole.",
+      "audio": "course/audio/04-01/m5.mp3",
+      "durationMs": 11736,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 11546
+        }
+      ],
+      "scene": [
+        "link debole r4c8:8 - r6c8:8"
+      ]
+    },
+    {
+      "text": "Si disegna tratteggiato. Dice solo: se una è otto, l'altra non lo è. Quindi un link forte è anche debole, ma non il contrario.",
+      "audio": "course/audio/04-01/m6.mp3",
+      "durationMs": 8904,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 8824
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ricorda: forte vuol dire una delle due, debole vuol dire al massimo una. Tutti i disegni di questo modulo sono link forti e deboli messi in fila.",
+      "audio": "course/audio/04-01/m7.mp3",
+      "durationMs": 9024,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 8784
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Un link forte tra due caselle per l'otto in una riga significa che…",
+      "choices": [
+        "una delle due è sicuramente otto",
+        "al massimo una è otto",
+        "nessuna è otto"
+      ],
+      "correct": 0,
+      "why": "In quella riga l'otto ha solo quei due posti."
+    },
+    {
+      "q": "Un link debole significa che…",
+      "choices": [
+        "le due caselle non possono essere entrambe otto",
+        "sono sicuramente otto",
+        "sono vuote"
+      ],
+      "correct": 0,
+      "why": "Se una è otto, l'altra non può esserlo."
+    },
+    {
+      "q": "Se un numero ha tre posti in una colonna, tra due di questi c'è…",
+      "choices": [
+        "un link forte",
+        "un link debole",
+        "nessun legame"
+      ],
+      "correct": 1,
+      "why": "Con tre posti non si può garantire che una sia sicuramente otto, ma due non possono esserlo insieme."
+    }
+  ]
+}

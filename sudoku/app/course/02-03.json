@@ -1,0 +1,125 @@
+{
+  "id": "02-03",
+  "title": "Contare — scegliere la cifra con più indizi",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Un buon solutore non cerca alla cieca. Conta. Prima di cominciare, guarda quante volte compare ogni numero.",
+      "audio": "course/audio/02-03/m1.mp3",
+      "durationMs": 7944,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 7784
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "In questa griglia il sei e l'otto compaiono cinque volte. Il nove quattro volte. Uno, tre, cinque e sette tre volte. Il due e il quattro solo due volte.",
+      "audio": "course/audio/02-03/m2.mp3",
+      "durationMs": 13344,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 13094
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 6"
+      ]
+    },
+    {
+      "text": "Più un numero è presente, meno posti gli restano. Il sei ha ancora sette caselle possibili in tutta la griglia. Anche l'otto sette.",
+      "audio": "course/audio/02-03/m3.mp3",
+      "durationMs": 9408,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9208
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cifra 8"
+      ]
+    },
+    {
+      "text": "Il due ne ha ventisette. Il quattro venticinque. Cercare il due, adesso, è fatica sprecata.",
+      "audio": "course/audio/02-03/m4.mp3",
+      "durationMs": 7464,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 7004
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cifra 2"
+      ]
+    },
+    {
+      "text": "Quindi: parti dal sei e dall'otto. Poi dal nove, e così via, scendendo. I numeri rari li lasci per dopo: quando la griglia si riempie, diventano frequenti anche loro.",
+      "audio": "course/audio/02-03/m5.mp3",
+      "durationMs": 12504,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 12204
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Se un numero è già scritto otto volte, la nona casella è regalata. Non serve nemmeno guardare. Controlla sempre, di tanto in tanto, i numeri quasi completi.",
+      "audio": "course/audio/02-03/m6.mp3",
+      "durationMs": 10968,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 10718
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Perché conviene partire dai numeri più frequenti?",
+      "choices": [
+        "sono più belli",
+        "sono più grandi",
+        "lasciano meno posti liberi"
+      ],
+      "correct": 2,
+      "why": "Ogni numero scritto cancella una riga, una colonna e un riquadro: più ce ne sono, meno posti restano."
+    },
+    {
+      "q": "Un numero compare otto volte. Cosa fai?",
+      "choices": [
+        "lo ignori",
+        "lo cancelli",
+        "scrivi il nono nella casella rimasta"
+      ],
+      "correct": 2,
+      "why": "È l'ultima cella del numero: c'è un solo posto dove può andare."
+    },
+    {
+      "q": "Quale numero conviene cercare per primo in questa griglia?",
+      "choices": [
+        "il due",
+        "il quattro",
+        "il sei o l'otto"
+      ],
+      "correct": 2,
+      "why": "Sei e otto sono i più frequenti e hanno pochissimi posti liberi."
+    }
+  ]
+}

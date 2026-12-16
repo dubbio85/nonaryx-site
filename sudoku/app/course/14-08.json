@@ -1,0 +1,139 @@
+{
+  "id": "14-08",
+  "title": "Esame finale e diploma Campione",
+  "grid": "640020300070600200512000046050318769000040000080900050700060001035780000020003007",
+  "steps": [
+    {
+      "text": "Siamo arrivati all'ultima lezione. L'esame finale è una simulazione di gara: tre griglie di fila, con il tempo. Ti serve tutto quello che hai imparato.",
+      "audio": "course/audio/14-08/m1.mp3",
+      "durationMs": 9048,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8978
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Prima di cominciare, ricordati il piano. Guarda le tre griglie per dieci secondi. Comincia dalla più facile. Scrivi pochi appunti, quelli del tipo «o questo o quello». Appena scrivi un numero, torna a quella cifra. E se per un minuto non scrivi niente, cambia griglia.",
+      "audio": "course/audio/14-08/m2.mp3",
+      "durationMs": 18168,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 17958
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Controlla con calma i numeri prima di consegnare: cinque secondi, con il dito che scorre le righe. E scrivi il diario, subito dopo.",
+      "audio": "course/audio/14-08/m3.mp3",
+      "durationMs": 8448,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 8228
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Le tre griglie sono diverse tra loro. La prima è la più facile: ha trentatré numeri e si risolve con i singoli. Le altre due sono più strette. Ho controllato con un programma che tutte e tre hanno una sola soluzione.",
+      "audio": "course/audio/14-08/m4.mp3",
+      "durationMs": 13416,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 13196
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Se superi l'esame, ricevi il diploma Campione. Ma il vero premio è un altro: ora guardi una griglia, e sai cosa fare. Buona gara, e grazie per aver fatto tutta la strada.",
+      "audio": "course/audio/14-08/m5.mp3",
+      "durationMs": 11616,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 11376
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Qual è il primo passo di un round?",
+      "choices": [
+        "scrivere tutti i candidati",
+        "guardare tutte le griglie e cominciare dalla più facile",
+        "risolvere la prima che capita"
+      ],
+      "correct": 1,
+      "why": "Il piano viene prima della rincorsa."
+    },
+    {
+      "q": "Cosa fai se per circa un minuto non trovi nessuna mossa?",
+      "choices": [
+        "continuo a fissare",
+        "cambio griglia o metodo",
+        "scrivo a caso"
+      ],
+      "correct": 1,
+      "why": "Il tempo passato a guardare non dà punti."
+    },
+    {
+      "q": "Cosa fai prima di consegnare?",
+      "choices": [
+        "controllo con il dito righe e colonne per cinque secondi",
+        "consegno subito",
+        "ricomincio"
+      ],
+      "correct": 0,
+      "why": "Un controllo rapido evita gli errori silenziosi."
+    },
+    {
+      "q": "ESERCIZIO: gara 1 640020300070600200512000046050318769000040000080900050700060001035780000020003007 — obiettivo 4 minuti",
+      "choices": [
+        "Fatto entro il tempo",
+        "Più lento",
+        "Non provato"
+      ],
+      "correct": 0,
+      "why": "Soli singoli. Obiettivo provvisorio."
+    },
+    {
+      "q": "ESERCIZIO: gara 2 001005000050802100000019040000000300400200000300001400500000910019600020830000500 — obiettivo 8 minuti",
+      "choices": [
+        "Fatto entro il tempo",
+        "Più lento",
+        "Non provato"
+      ],
+      "correct": 0,
+      "why": "Servono tecniche oltre i singoli. Obiettivo provvisorio."
+    },
+    {
+      "q": "ESERCIZIO: gara 3 038000100074210000200008009003900000520003070090020800000097020000080000000000006 — obiettivo 12 minuti",
+      "choices": [
+        "Fatto entro il tempo",
+        "Più lento",
+        "Non provato"
+      ],
+      "correct": 0,
+      "why": "Servono tecniche oltre i singoli. Obiettivo provvisorio."
+    }
+  ]
+}

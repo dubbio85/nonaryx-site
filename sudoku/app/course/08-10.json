@@ -1,0 +1,129 @@
+{
+  "id": "08-10",
+  "title": "Pesci complessi: Franken e Mutant",
+  "grid": "030200810900010035810000000001080040006107580583000001308450000000000650050020008",
+  "steps": [
+    {
+      "text": "I pesci complessi cambiano le regole del gioco: le unità di base e di copertura non sono solo righe e colonne, ma possono includere i riquadri. Se ci sono righe e riquadri insieme, si chiama pesce Franken. Se si mescolano righe, colonne e riquadri in modo più libero, si chiama Mutant. La logica è sempre quella: tante basi quante coperture.",
+      "audio": "course/audio/08-10/m1.mp3",
+      "durationMs": 22944,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 22734
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Qui la cifra è il quattro. Le unità di base sono riga sei e riquadro due. In ciascuna il quattro ha pochi posti.",
+      "audio": "course/audio/08-10/m2.mp3",
+      "durationMs": 7968,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 7708
+        }
+      ],
+      "scene": [
+        "evidenzia riga 6",
+        "evidenzia riquadro 2",
+        "colora candidato r1c5 4 blu",
+        "colora candidato r1c6 4 blu",
+        "colora candidato r2c6 4 blu",
+        "colora candidato r3c5 4 blu",
+        "colora candidato r3c6 4 blu",
+        "colora candidato r6c5 4 blu",
+        "colora candidato r6c6 4 blu"
+      ]
+    },
+    {
+      "text": "Tutti quei posti stanno dentro due altre unità, le coperture: colonna cinque e colonna sei. Le basi sono righe, ma una copertura è un riquadro: per questo il pesce è Franken.",
+      "audio": "course/audio/08-10/m3.mp3",
+      "durationMs": 11664,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 11524
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia colonna 5",
+        "evidenzia colonna 6",
+        "colora candidato r1c5 4 blu",
+        "colora candidato r1c6 4 blu",
+        "colora candidato r2c6 4 blu",
+        "colora candidato r3c5 4 blu",
+        "colora candidato r3c6 4 blu",
+        "colora candidato r6c5 4 blu",
+        "colora candidato r6c6 4 blu"
+      ]
+    },
+    {
+      "text": "Le due basi hanno bisogno di due quattro, uno per base, e ogni copertura ne può contenere uno solo. Quindi i due quattro delle basi riempiono le due coperture. Fuori dalle basi, nelle coperture, il quattro non può stare. Togliamo il quattro in riga cinque, colonna cinque.",
+      "audio": "course/audio/08-10/m4.mp3",
+      "durationMs": 17208,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 16998
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r5c5: 3 4 9",
+        "togli r5c5: 4"
+      ]
+    },
+    {
+      "text": "Nella pratica i pesci Franken e Mutant si cercano con un programma o con molta esperienza. Ti basta sapere che esistono e come ragionano: sono catene a forma di rete.",
+      "audio": "course/audio/08-10/m5.mp3",
+      "durationMs": 11184,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10984
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cosa distingue un pesce Franken da uno normale?",
+      "choices": [
+        "usa due cifre",
+        "usa solo colonne",
+        "usa anche i riquadri come basi o coperture"
+      ],
+      "correct": 2,
+      "why": "Il pesce normale usa solo righe contro colonne."
+    },
+    {
+      "q": "Cosa serve perché il pesce funzioni?",
+      "choices": [
+        "tre cifre uguali",
+        "una casella sola",
+        "tante basi quante coperture, e ogni posto delle basi dentro le coperture"
+      ],
+      "correct": 2,
+      "why": "Sono i conti che garantiscono che le basi riempiano le coperture."
+    },
+    {
+      "q": "Dove si elimina?",
+      "choices": [
+        "nelle caselle delle coperture fuori dalle basi",
+        "nelle basi",
+        "in tutta la griglia"
+      ],
+      "correct": 0,
+      "why": "Le coperture sono già occupate dai due della cifra delle basi."
+    }
+  ]
+}

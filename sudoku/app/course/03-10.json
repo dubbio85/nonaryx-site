@@ -1,0 +1,148 @@
+{
+  "id": "03-10",
+  "title": "Quando non esiste nessuna di queste — come accorgersene",
+  "grid": "430018679081096204960040108648923715279851463153674982890062341024130896316489527",
+  "steps": [
+    {
+      "text": "A volte tutte le tecniche del modulo non servono. Impara a riconoscerlo, così non perdi tempo. Questa è una griglia così.",
+      "audio": "course/audio/03-10/m1.mp3",
+      "durationMs": 9144,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8514
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Controlliamo con ordine. Prima i singoli: nessuna casella ha un solo candidato, e nessun numero ha un solo posto.",
+      "audio": "course/audio/03-10/m2.mp3",
+      "durationMs": 8976,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 8706
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 5"
+      ]
+    },
+    {
+      "text": "Poi i bloccati, pointing e claiming: nessun numero è chiuso su una riga o colonna dentro un riquadro in modo utile.",
+      "audio": "course/audio/03-10/m3.mp3",
+      "durationMs": 8136,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 7916
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Poi coppie, triple e quadruple, nude e nascoste: niente. Guarda la riga sette: restano solo due caselle, con cinque e sette. È una coppia, ma non toglie niente a nessuno, perché nella riga non c'è altro da pulire.",
+      "audio": "course/audio/03-10/m4.mp3",
+      "durationMs": 14784,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 14564
+        }
+      ],
+      "scene": [
+        "note r7c3: 5 7",
+        "note r7c4: 5 7",
+        "evidenzia cella r7c3",
+        "evidenzia cella r7c4"
+      ]
+    },
+    {
+      "text": "Se hai controllato tutto e non trovi niente, non è un errore tuo. La griglia chiede una tecnica più grande. Guardiamo il cinque. Compare solo due volte in riga uno e solo due volte in riga sette.",
+      "audio": "course/audio/03-10/m5.mp3",
+      "durationMs": 12768,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 12558
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cifra 5",
+        "note r1c3: 2 5",
+        "note r1c4: 2 5",
+        "note r7c3: 5 7",
+        "note r7c4: 5 7"
+      ]
+    },
+    {
+      "text": "Quelle quattro caselle disegnano un rettangolo. È il tema del prossimo modulo: i disegni su una sola cifra.",
+      "audio": "course/audio/03-10/m6.mp3",
+      "durationMs": 7248,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 7038
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c3",
+        "evidenzia cella r1c4",
+        "evidenzia cella r7c3",
+        "evidenzia cella r7c4"
+      ]
+    },
+    {
+      "text": "Quindi: controlla le tecniche in ordine, dalla più semplice. Se non trovi niente, passa alla prossima famiglia, senza rimproverarti.",
+      "audio": "course/audio/03-10/m7.mp3",
+      "durationMs": 8016,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 7936
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Se non trovi nessuna tecnica del modulo, cosa fai?",
+      "choices": [
+        "passi a una famiglia più grande, i disegni su una cifra",
+        "ricominci la partita",
+        "indovini"
+      ],
+      "correct": 0,
+      "why": "Non c'è colpa: la griglia ha bisogno di tecniche più avanzate."
+    },
+    {
+      "q": "Perché controllare in ordine, dal più facile?",
+      "choices": [
+        "è uguale",
+        "perché lo dice il regolamento",
+        "le tecniche semplici sono più veloci e spesso bastano"
+      ],
+      "correct": 2,
+      "why": "Si usa la più economica che funziona."
+    },
+    {
+      "q": "Una coppia nuda è utile sempre?",
+      "choices": [
+        "solo con tre caselle",
+        "sì sempre",
+        "no, serve che tolga candidati ad altre caselle della stessa unità"
+      ],
+      "correct": 2,
+      "why": "Qui la riga ha solo due caselle libere: non c'è niente da togliere."
+    }
+  ]
+}

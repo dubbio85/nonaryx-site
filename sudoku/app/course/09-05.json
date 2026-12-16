@@ -1,0 +1,171 @@
+{
+  "id": "09-05",
+  "title": "Tentativi ordinati — provare senza fare confusione",
+  "grid": "000010653050860201160000804006000937031047560570306410600000025305600089008009046",
+  "steps": [
+    {
+      "text": "Provare senza metodo è il modo più veloce di rovinare una griglia. Ecco il metodo in cinque regole.",
+      "audio": "course/audio/09-05/m1.mp3",
+      "durationMs": 6696,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 6366
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Prima regola: si prova solo quando tutte le tecniche sono finite. Seconda: si sceglie una cella con due candidati, perché ogni ramo è uno solo. Terza: si segna il tentativo con un colore, e solo con quello. Quarta: si segue un solo ramo fino alla fine. Quinta: se non porta a un assurdo, si cancella tutto, si segna la cella come provata, e si va avanti.",
+      "audio": "course/audio/09-05/m2.mp3",
+      "durationMs": 25704,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 25454
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Proviamolo. Riga otto, colonna cinque, ha il due e il sette.",
+      "audio": "course/audio/09-05/m3.mp3",
+      "durationMs": 5904,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 5434
+        }
+      ],
+      "scene": [
+        "evidenzia cella r8c5",
+        "note r8c5: 2 7"
+      ]
+    },
+    {
+      "text": "Con il due, il sette di riga otto resta solo in colonna sette, e lo scriviamo; poi i singoli si fermano. Nessun assurdo.",
+      "audio": "course/audio/09-05/m4.mp3",
+      "durationMs": 9216,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 8876
+        }
+      ],
+      "scene": [
+        "colora candidato r8c5 2 blu",
+        "note r8c7: 1 7",
+        "colora candidato r8c7 7 blu"
+      ]
+    },
+    {
+      "text": "Con il sette, riga otto, colonna sette, resta con l'uno, e poi basta. Neanche qui un assurdo. Tentativo sprecato: lo cancelliamo.",
+      "audio": "course/audio/09-05/m5.mp3",
+      "durationMs": 10776,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10496
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Proviamo un'altra cella. Riga cinque, colonna quattro: due e nove. Con il due, il due in riga cinque porta l'otto in colonna nove, il nove in colonna uno e un due in riga sei, colonna tre.",
+      "audio": "course/audio/09-05/m6.mp3",
+      "durationMs": 14304,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 14054
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c4",
+        "note r5c4: 2 9",
+        "colora candidato r5c4 2 blu"
+      ]
+    },
+    {
+      "text": "A questo punto riga sei, colonna nove, non ha più nessun candidato. Assurdo.",
+      "audio": "course/audio/09-05/m7.mp3",
+      "durationMs": 6216,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 6046
+        }
+      ],
+      "scene": [
+        "colora r6c9 rosso"
+      ]
+    },
+    {
+      "text": "Il due è falso, quindi in riga cinque, colonna quattro, va il nove. Si cancella ogni segno blu e si scrive il nove.",
+      "audio": "course/audio/09-05/m8.mp3",
+      "durationMs": 9144,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 8614
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "scrivi r5c4=9"
+      ]
+    },
+    {
+      "text": "Cosa abbiamo imparato? Si fa un tentativo alla volta, si segna con un colore, e si cancella tutto prima del successivo. Se i segni restano in giro, dopo due tentativi non sai più cosa è vero e cosa no.",
+      "audio": "course/audio/09-05/m9.mp3",
+      "durationMs": 12888,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 12698
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Perché si prova su una cella con due candidati?",
+      "choices": [
+        "perché ha sempre l'assurdo",
+        "ogni ipotesi ha un solo ramo da seguire",
+        "perché è la più facile da scrivere"
+      ],
+      "correct": 1,
+      "why": "Con due candidati, rifiutarne uno vuol dire accettare l'altro."
+    },
+    {
+      "q": "Il tentativo non porta a nessun assurdo. Cosa fai?",
+      "choices": [
+        "cancelli tutti i segni di prova e passi ad altro",
+        "scrivi l'ipotesi",
+        "continui a scrivere ipotesi nuove sopra"
+      ],
+      "correct": 0,
+      "why": "Senza assurdo non hai dimostrato niente: cancelli e non lasci segni in giro."
+    },
+    {
+      "q": "Perché usare un colore per i tentativi?",
+      "choices": [
+        "perché è più bello",
+        "perché la voce lo chiede",
+        "per poterli cancellare tutti insieme senza confonderli con le certezze"
+      ],
+      "correct": 2,
+      "why": "Il colore separa ciò che è certo da ciò che è provato."
+    }
+  ]
+}

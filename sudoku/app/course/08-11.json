@@ -1,0 +1,152 @@
+{
+  "id": "08-11",
+  "title": "Esercizio guidato: griglie estreme con ALS",
+  "grid": "000800600461953007708160003000086000687010932000300000830001050005238000000040308",
+  "steps": [
+    {
+      "text": "Esercizio guidato, griglia estrema. Cerchiamo due eliminazioni con gli insiemi quasi bloccati: un ALS-XZ e un ALS-XY-Wing. Ricorda il metodo: individua gli insiemi, trova le cifre collegante, controlla chi vede cosa.",
+      "audio": "course/audio/08-11/m1.mp3",
+      "durationMs": 16416,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 16216
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Primo disegno. Un insieme è riga uno, colonna cinque e riga uno, colonna sei, con le cifre due, quattro e sette. L'altro è riga tre, colonna sei e riga cinque, colonna sei, con le cifre due, quattro e cinque. La cifra collegante è il due, la cifra comune è il quattro.",
+      "audio": "course/audio/08-11/m2.mp3",
+      "durationMs": 23304,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 23074
+        }
+      ],
+      "scene": [
+        "note r1c5: 2 7",
+        "colora r1c5 blu",
+        "note r1c6: 2 4 7",
+        "colora r1c6 blu",
+        "note r3c6: 2 4",
+        "colora r3c6 verde",
+        "note r5c6: 4 5",
+        "colora r5c6 verde",
+        "colora candidato r1c5 2 giallo",
+        "colora candidato r1c6 2 giallo",
+        "colora candidato r3c6 2 giallo"
+      ]
+    },
+    {
+      "text": "Il quattro è in uno dei due insiemi, sicuro. Togliamo il quattro in riga sei, colonna sei, perché vede tutte le caselle che lo hanno.",
+      "audio": "course/audio/08-11/m3.mp3",
+      "durationMs": 10008,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9528
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r1c6 4 arancio",
+        "colora candidato r3c6 4 arancio",
+        "colora candidato r5c6 4 arancio",
+        "note r6c6: 2 4 5 7 9",
+        "togli r6c6: 4"
+      ]
+    },
+    {
+      "text": "Secondo disegno, l'ALS-XY-Wing. Tre insiemi in fila: riga quattro, colonna quattro e riga cinque, colonna quattro, poi riga cinque, colonna sei, poi riga uno, colonna sei e riga tre, colonna sei. Collegano il cinque e il quattro, e il primo e l'ultimo hanno il sette in comune.",
+      "audio": "course/audio/08-11/m4.mp3",
+      "durationMs": 22344,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 22104
+        }
+      ],
+      "scene": [
+        "note r4c4: 4 5 7",
+        "colora r4c4 blu",
+        "note r5c4: 4 5",
+        "colora r5c4 blu",
+        "note r5c6: 4 5",
+        "colora r5c6 verde",
+        "note r1c6: 2 4 7",
+        "colora r1c6 giallo",
+        "note r3c6: 2 4",
+        "colora r3c6 giallo"
+      ]
+    },
+    {
+      "text": "Il sette è nel primo o nell'ultimo insieme. Togliamo il sette in riga sei, colonna sei.",
+      "audio": "course/audio/08-11/m5.mp3",
+      "durationMs": 7248,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 7028
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r4c4 7 rosso",
+        "colora candidato r1c6 7 rosso",
+        "note r6c6: 2 4 5 7 9",
+        "togli r6c6: 7"
+      ]
+    },
+    {
+      "text": "Due eliminazioni, due disegni. Nelle gare si parte sempre dai disegni più corti e si sale solo quando servono. Per l'esame ricorda: cifra collegante, cifra comune, chi vede tutto.",
+      "audio": "course/audio/08-11/m6.mp3",
+      "durationMs": 12696,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 12616
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quale disegno usa due insiemi e due cifre?",
+      "choices": [
+        "ALS-XY-Wing",
+        "Sue de Coq",
+        "ALS-XZ"
+      ],
+      "correct": 2,
+      "why": "L'ALS-XZ ha due insiemi, una cifra collegante e una comune."
+    },
+    {
+      "q": "Quanti insiemi ha un ALS-XY-Wing?",
+      "choices": [
+        "tre",
+        "due",
+        "uno"
+      ],
+      "correct": 0,
+      "why": "Tre insiemi in fila."
+    },
+    {
+      "q": "Dove si elimina in un ALS-XZ?",
+      "choices": [
+        "in tutta la riga",
+        "nelle caselle che vedono tutte le caselle con la cifra comune",
+        "dentro gli insiemi"
+      ],
+      "correct": 1,
+      "why": "Una di quelle caselle è vera."
+    }
+  ]
+}

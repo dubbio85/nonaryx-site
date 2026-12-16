@@ -1,0 +1,147 @@
+{
+  "id": "12-16",
+  "title": "Come imparare una variante nuova in due minuti",
+  "grid": "600200008000360902000000305000006090000000050000590000040100809820000000907000000",
+  "steps": [
+    {
+      "text": "In gara spesso trovi una variante che non conosci. Hai due minuti per capirla. Ecco un metodo in quattro domande.",
+      "audio": "course/audio/12-16/m1.mp3",
+      "durationMs": 7056,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 6806
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Prima domanda: che cosa è disegnato? Un cerchio, una linea, un numero fuori dalla griglia, una forma. Dai un nome a ogni elemento. Qui c'è un cerchio e una linea: un termometro.",
+      "audio": "course/audio/12-16/m2.mp3",
+      "durationMs": 15456,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 15236
+        }
+      ],
+      "scene": [
+        "evidenzia cella r7c2",
+        "evidenzia cella r6c1",
+        "evidenzia cella r5c2"
+      ]
+    },
+    {
+      "text": "Seconda domanda: che cosa vieta, o che cosa impone? Un termometro impone: i numeri crescono dal bulbo.",
+      "audio": "course/audio/12-16/m3.mp3",
+      "durationMs": 8016,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 7776
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r7c2 arancio",
+        "colora r6c1 arancio",
+        "colora r5c2 arancio"
+      ]
+    },
+    {
+      "text": "Terza domanda: qual è la conseguenza più piccola? Cerca una casella dove la regola nuova si vede subito. Qui il bulbo è un quattro, quindi la seconda casella è almeno cinque.",
+      "audio": "course/audio/12-16/m4.mp3",
+      "durationMs": 12144,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11874
+        }
+      ],
+      "scene": [
+        "evidenzia cella r7c2",
+        "note r6c1: 1 2 3 4 7"
+      ]
+    },
+    {
+      "text": "Con le regole classiche i candidati erano uno, due, tre, quattro e sette: resta il sette.",
+      "audio": "course/audio/12-16/m5.mp3",
+      "durationMs": 7848,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 7568
+        }
+      ],
+      "scene": [
+        "togli r6c1: 1",
+        "togli r6c1: 2",
+        "togli r6c1: 3",
+        "togli r6c1: 4",
+        "scrivi r6c1=7"
+      ]
+    },
+    {
+      "text": "Quarta domanda: quali tecniche classiche funzionano ancora? Tutte. Quindi dopo la prima conseguenza, torna alla scansione normale. Una regola nuova non cancella quello che sai.",
+      "audio": "course/audio/12-16/m6.mp3",
+      "durationMs": 9576,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 9486
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Poi leggi con calma, e prova una sola mossa piccola per capire se hai capito bene. Se ti accorgi che la regola non torna, rileggi le regole: spesso c'è un dettaglio, come la ripetizione consentita.",
+      "audio": "course/audio/12-16/m7.mp3",
+      "durationMs": 12744,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 12524
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Qual è la prima domanda per una variante nuova?",
+      "choices": [
+        "quanti minuti mancano",
+        "chi l'ha inventata",
+        "che cosa è disegnato"
+      ],
+      "correct": 2,
+      "why": "Dare un nome agli elementi è il primo passo."
+    },
+    {
+      "q": "Cosa cerchi come seconda mossa?",
+      "choices": [
+        "la conseguenza più piccola della regola",
+        "la soluzione completa",
+        "un errore di stampa"
+      ],
+      "correct": 0,
+      "why": "Una casella dove la regola si vede subito."
+    },
+    {
+      "q": "Le tecniche classiche valgono ancora in una variante?",
+      "choices": [
+        "solo i singoli",
+        "sì, tutte",
+        "no"
+      ],
+      "correct": 1,
+      "why": "La regola nuova si somma a quelle classiche."
+    }
+  ]
+}

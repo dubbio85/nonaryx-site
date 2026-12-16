@@ -1,0 +1,137 @@
+{
+  "id": "02-07",
+  "title": "Sudoku facile — un percorso completo con la tabella di marcia",
+  "grid": "060890201084061005009000706690013000000600000508429603030046500000072460006005090",
+  "steps": [
+    {
+      "text": "Un Sudoku facile si risolve con un percorso semplice. Te lo do come tabella di marcia, in quattro punti.",
+      "audio": "course/audio/02-07/m1.mp3",
+      "durationMs": 7344,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 7044
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Uno: conta i numeri e parti dai più frequenti. Un numero che compare già molte volte lascia pochi posti liberi, e quindi le mosse sono più facili da trovare.",
+      "audio": "course/audio/02-07/m2.mp3",
+      "durationMs": 8904,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 8834
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 6"
+      ]
+    },
+    {
+      "text": "Due: scansiona un numero alla volta e scrivi ogni singolo che trovi. In questa griglia la sola scansione basta: quarantacinque mosse, una dopo l'altra, senza note. Non serve altro, e scrivere note qui sarebbe tempo perso.",
+      "audio": "course/audio/02-07/m3.mp3",
+      "durationMs": 16008,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 15808
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Tre: dopo ogni cifra scritta, controlla le unità quasi piene. Spesso c'è un'ultima cella, e quella costa un secondo.",
+      "audio": "course/audio/02-07/m4.mp3",
+      "durationMs": 8064,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 7824
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Quattro: quando finisci il giro, ricomincia da capo. Le cifre nuove aprono posti nuovi: un numero che prima aveva tre posti adesso può averne uno solo. Se per un giro intero non trovi nulla, solo allora scrivi le note.",
+      "audio": "course/audio/02-07/m5.mp3",
+      "durationMs": 14664,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 14444
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "La regola d'oro è l'ordine. Non saltare da un numero all'altro a caso: un giro completo, poi il successivo. Così non ti perdi e non controlli due volte la stessa cosa.",
+      "audio": "course/audio/02-07/m6.mp3",
+      "durationMs": 11184,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 10984
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Prova adesso, e segui la tabella senza saltare i punti.",
+      "audio": "course/audio/02-07/m7.mp3",
+      "durationMs": 3936,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 3686
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In un Sudoku facile, cosa basta spesso?",
+      "choices": [
+        "la scansione dei singoli nascosti",
+        "indovinare",
+        "le note complete in tutta la griglia"
+      ],
+      "correct": 0,
+      "why": "Qui bastano i singoli nascosti, senza scrivere nessuna nota."
+    },
+    {
+      "q": "Dopo una passata completa senza mosse, cosa fai?",
+      "choices": [
+        "ti arrendi",
+        "scrivi le note",
+        "scrivi a caso"
+      ],
+      "correct": 1,
+      "why": "Le note servono quando la scansione si ferma."
+    },
+    {
+      "q": "Qual è il punto uno della tabella di marcia?",
+      "choices": [
+        "cancellare tutto",
+        "scrivere le note",
+        "contare e partire dai numeri più frequenti"
+      ],
+      "correct": 2,
+      "why": "I numeri frequenti lasciano meno posti e danno mosse più facili."
+    }
+  ]
+}

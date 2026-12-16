@@ -1,0 +1,77 @@
+[
+ {
+  "t": "Queste sono le Impostazioni. Te le spiego una per una, in modo semplicissimo. Le trovi toccando l'ingranaggio in alto a destra nella Home.",
+  "a": "audio/impostazioni-1.mp3",
+  "ms": 9456
+ },
+ {
+  "t": "Per prima cosa, Invita amici e Ambasciatori: qui trovi il tuo link d'invito, la gara del mese, e puoi proporre idee per il gioco. Rivedi la guida riapre la presentazione di Nonaryx.",
+  "a": "audio/impostazioni-2.mp3",
+  "ms": 12984
+ },
+ {
+  "t": "Nella sezione Aspetto scegli il tema: Sistema segue il telefono, Chiaro è bianco, Scuro è nero. Sotto, i colori del gioco: se uno ha il lucchetto, si sblocca salendo di livello. Poi scegli la lingua.",
+  "a": "audio/impostazioni-3.mp3",
+  "ms": 13008
+ },
+ {
+  "t": "Animazioni accende o spegne i movimenti: spegnile se vuoi un gioco più essenziale. Modalità daltonici cambia i colori per distinguerli meglio.",
+  "a": "audio/impostazioni-4.mp3",
+  "ms": 9768
+ },
+ {
+  "t": "Nel Gameplay: Mostra timer fa vedere il tempo che passa. Mostra numeri rimanenti ti dice quante volte ti serve ancora ogni cifra.",
+  "a": "audio/impostazioni-5.mp3",
+  "ms": 9168
+ },
+ {
+  "t": "Evidenzia celle correlate colora la riga, la colonna e il riquadro della casella che tocchi, e le cifre uguali. Rimuovi automaticamente le note toglie da solo i candidati quando scrivi un numero.",
+  "a": "audio/impostazioni-6.mp3",
+  "ms": 13008
+ },
+ {
+  "t": "Mantieni schermo attivo evita che il telefono si spenga mentre giochi. Rivedi il tutorial ti rifà fare il giro guidato alla prossima partita.",
+  "a": "audio/impostazioni-7.mp3",
+  "ms": 8304
+ },
+ {
+  "t": "In Audio e feedback: Effetti sonori accende i suoni, con il cursore del volume. Vibrazione fa vibrare il telefono quando tocchi. Modalità mancino sposta comandi e tastierino a sinistra.",
+  "a": "audio/impostazioni-8.mp3",
+  "ms": 12216
+ },
+ {
+  "t": "Giocatore: qui cambi il tuo nickname, il nome che vedono gli altri. Accessibilità: Giocare senza mani ti fa giocare con la fotocamera davanti, muovendo la testa o con le espressioni del viso.",
+  "a": "audio/impostazioni-9.mp3",
+  "ms": 12624
+ },
+ {
+  "t": "Nella sezione Privacy trovi prima l'Informativa, per leggere come vengono trattati i tuoi dati, e le Opzioni privacy degli annunci, per scegliere se vedere pubblicità personalizzata.",
+  "a": "audio/impostazioni-10.mp3",
+  "ms": 10416
+ },
+ {
+  "t": "Classifica mondiale online: quando è accesa, i tuoi risultati compaiono in classifica con il tuo nickname. Visibile nella stanza decide se gli altri ti vedono online e possono sfidarti.",
+  "a": "audio/impostazioni-11.mp3",
+  "ms": 12816
+ },
+ {
+  "t": "Notifiche di amici e messaggi ti avvisa quando arriva una richiesta di amicizia o un messaggio. Le chat silenziate non fanno suono.",
+  "a": "audio/impostazioni-12.mp3",
+  "ms": 9048
+ },
+ {
+  "t": "Esci dall'account chiude la sessione e torna alla schermata iniziale. Elimina account cancella per sempre account, nickname e risultati online: fai attenzione, non si torna indietro.",
+  "a": "audio/impostazioni-13.mp3",
+  "ms": 13176
+ },
+ {
+  "t": "Assistenza: se hai bisogno di aiuto, scrivici su Telegram. In Gestione dati puoi azzerare le statistiche, la progressione, oppure tutti i dati di gioco. Prima ti chiede sempre una conferma.",
+  "a": "audio/impostazioni-14.mp3",
+  "ms": 13368
+ },
+ {
+  "t": "Questo è tutto. Ricorda: puoi cambiare ogni cosa quando vuoi.",
+  "a": "audio/impostazioni-15.mp3",
+  "ms": 4824
+ }
+]

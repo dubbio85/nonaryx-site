@@ -1,0 +1,138 @@
+{
+  "id": "10-09",
+  "title": "Dove tentare — scegliere la biforcazione giusta",
+  "grid": "000010653050860201160000804006000937031047560570306410600000025305600089008009046",
+  "steps": [
+    {
+      "text": "Quando le tecniche finiscono, tentare è lecito, ma non tutti i tentativi valgono. Un tentativo fatto bene si risolve in pochi secondi. Uno fatto male ti fa perdere minuti. Come scegliere?",
+      "audio": "course/audio/10-09/m1.mp3",
+      "durationMs": 12624,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 12384
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Un buon tentativo è una scelta tra due strade, e ognuna delle due deve muoversi in fretta: o finisce in un assurdo, o riempie altre caselle. Se un ramo non fa niente, non impari niente.",
+      "audio": "course/audio/10-09/m2.mp3",
+      "durationMs": 12096,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 11836
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Guarda riga otto, colonna cinque. Ha il due e il sette. Con il due si scrive un numero in più e poi basta. Con il sette ancora uno, e poi basta. Entrambi i rami si fermano subito: tentativo inutile.",
+      "audio": "course/audio/10-09/m3.mp3",
+      "durationMs": 15336,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 15116
+        }
+      ],
+      "scene": [
+        "evidenzia cella r8c5",
+        "note r8c5: 2 7"
+      ]
+    },
+    {
+      "text": "Guarda riga nove, colonna uno. Due e sette. Il due scrive cinque numeri, il sette nessuno. Sbilanciato: da una parte si muove, dall'altra niente. Meglio un'altra casella.",
+      "audio": "course/audio/10-09/m4.mp3",
+      "durationMs": 15624,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 15414
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r9c1",
+        "note r9c1: 2 7"
+      ]
+    },
+    {
+      "text": "Ora riga cinque, colonna quattro: due e nove. Con il due, dopo tre numeri si arriva a un assurdo. Con il nove, i singoli finiscono tutta la griglia. Uno dei due rami si chiude subito e l'altro risolve. Questo è il tentativo da fare.",
+      "audio": "course/audio/10-09/m5.mp3",
+      "durationMs": 19608,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 19398
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r5c4",
+        "note r5c4: 2 9"
+      ]
+    },
+    {
+      "text": "La seconda regola: un tentativo solo. Tentare due volte nella stessa griglia significa che hai scelto male la prima. E segna il tentativo con un colore o una sottolineatura, così, se sbagli, cancelli tutto in un colpo.",
+      "audio": "course/audio/10-09/m6.mp3",
+      "durationMs": 13776,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 13576
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cosa rende buono un tentativo?",
+      "choices": [
+        "ha molti candidati",
+        "entrambi i rami si muovono in fretta: assurdo o molti numeri",
+        "non si segna"
+      ],
+      "correct": 1,
+      "why": "Un ramo fermo non dà nessuna informazione."
+    },
+    {
+      "q": "Perché r8c5 (due o sette) è un tentativo debole?",
+      "choices": [
+        "perché ha tre candidati",
+        "con tutti e due i rami si scrive un solo numero e poi i singoli si fermano",
+        "perché è in un riquadro vuoto"
+      ],
+      "correct": 1,
+      "why": "I due rami si fermano subito: niente assurdo, niente progresso."
+    },
+    {
+      "q": "Quanti tentativi conviene fare in una griglia?",
+      "choices": [
+        "quanti si vuole",
+        "uno, scelto bene",
+        "mai"
+      ],
+      "correct": 1,
+      "why": "Un solo tentativo ben scelto; due è segno di una scelta sbagliata."
+    },
+    {
+      "q": "ESERCIZIO: nella stessa griglia, prova r2c6 (3 o 4) e dì a voce quale ramo porta all'assurdo e in quanti numeri; obiettivo: meno di quaranta secondi.",
+      "choices": [
+        "Fatto entro il tempo",
+        "Fatto ma più lento",
+        "Non l'ho ancora provato"
+      ],
+      "correct": 0,
+      "why": "Ripeti l'esercizio finché il tempo scende: è l'allenamento della lezione."
+    }
+  ]
+}

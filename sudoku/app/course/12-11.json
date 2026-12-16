@@ -1,0 +1,126 @@
+{
+  "id": "12-11",
+  "title": "Little Killer",
+  "grid": "093000745008030090010050000030500001051000000080007359000000020000100080000000900",
+  "steps": [
+    {
+      "text": "Nel Little Killer ci sono frecce fuori dalla griglia, con un numero. La freccia guarda lungo una diagonale. Il numero è la somma delle cifre di quella diagonale. Qui le cifre si possono ripetere, se non sono nella stessa riga, colonna o riquadro.",
+      "audio": "course/audio/12-11/m1.mp3",
+      "durationMs": 16224,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 15994
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cella r2c1",
+        "evidenzia cella r1c2"
+      ]
+    },
+    {
+      "text": "Le diagonali sono tante e partono dal bordo. Ognuna ha la sua somma. Leggi bene da che parte guarda la freccia: dalla lunghezza della diagonale dipende tutto.",
+      "audio": "course/audio/12-11/m2.mp3",
+      "durationMs": 11136,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10886
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Guarda questa. La freccia parte accanto alla casella riga due, colonna uno, e sale verso destra. La diagonale ha due caselle: riga due colonna uno, e riga uno colonna due. La somma è quattordici.",
+      "audio": "course/audio/12-11/m3.mp3",
+      "durationMs": 14496,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 14236
+        }
+      ],
+      "scene": [
+        "evidenzia cella r2c1",
+        "evidenzia cella r1c2"
+      ]
+    },
+    {
+      "text": "In riga uno colonna due c'è già un nove. Allora l'altra casella vale quattordici meno nove: cinque.",
+      "audio": "course/audio/12-11/m4.mp3",
+      "durationMs": 7416,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 6986
+        }
+      ],
+      "scene": [
+        "scrivi r2c1=5"
+      ]
+    },
+    {
+      "text": "Attenzione: qui la tabella delle combinazioni non vale in automatico. Tre caselle con somma sei possono essere uno, due e tre, ma anche due, due e due, se le caselle non si vedono tra loro.",
+      "audio": "course/audio/12-11/m5.mp3",
+      "durationMs": 13776,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 13536
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Quindi, nel Little Killer, per ogni diagonale scrivi il minimo e il massimo possibili, e cerca le caselle in cui il minimo e il massimo si incontrano. Con le diagonali lunghe, controlla quanti numeri sono già dati.",
+      "audio": "course/audio/12-11/m6.mp3",
+      "durationMs": 12624,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 12384
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa indica il numero vicino alla freccia?",
+      "choices": [
+        "il numero di caselle",
+        "la somma delle cifre della diagonale",
+        "la cifra della prima casella"
+      ],
+      "correct": 1,
+      "why": "È la somma delle cifre su tutta la diagonale."
+    },
+    {
+      "q": "In una diagonale del Little Killer le cifre possono ripetersi?",
+      "choices": [
+        "sì, se non si vedono in riga, colonna o riquadro",
+        "mai",
+        "solo il nove"
+      ],
+      "correct": 0,
+      "why": "A differenza delle gabbie del Killer, la diagonale non vieta le ripetizioni."
+    },
+    {
+      "q": "Diagonale di due caselle, somma quattordici, una vale nove. L'altra?",
+      "choices": [
+        "quattordici",
+        "cinque",
+        "nove"
+      ],
+      "correct": 1,
+      "why": "Quattordici meno nove fa cinque."
+    }
+  ]
+}

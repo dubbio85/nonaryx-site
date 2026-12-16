@@ -1,0 +1,144 @@
+{
+  "id": "12-12",
+  "title": "Sandwich",
+  "grid": "600200008000307902000000005000006090090000000060590400040100809800000000907000000",
+  "steps": [
+    {
+      "text": "Nel Sandwich ci sono numeri fuori dalla griglia, uno per ogni riga e per ogni colonna. In ogni riga o colonna l'uno e il nove sono il pane del panino. Il numero fuori è la somma di quello che sta in mezzo.",
+      "audio": "course/audio/12-12/m1.mp3",
+      "durationMs": 13608,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 13218
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia riga 9"
+      ]
+    },
+    {
+      "text": "Non conta chi è a sinistra o a destra: l'uno e il nove possono essere in qualsiasi ordine. Si sommano solo le cifre tra i due.",
+      "audio": "course/audio/12-12/m2.mp3",
+      "durationMs": 7344,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 7264
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia riga 9"
+      ]
+    },
+    {
+      "text": "Il caso più semplice è lo zero. Zero vuol dire niente in mezzo: l'uno e il nove sono vicini. In riga nove l'indizio è zero e in riga nove, colonna uno, c'è già il nove.",
+      "audio": "course/audio/12-12/m3.mp3",
+      "durationMs": 11376,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 11186
+        }
+      ],
+      "scene": [
+        "evidenzia cella r9c1"
+      ]
+    },
+    {
+      "text": "Allora l'uno deve essere accanto al nove. Il nove è sul bordo, quindi l'uno può stare solo in riga nove, colonna due.",
+      "audio": "course/audio/12-12/m4.mp3",
+      "durationMs": 8736,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 8526
+        }
+      ],
+      "scene": [
+        "evidenzia cella r9c2",
+        "scrivi r9c2=1"
+      ]
+    },
+    {
+      "text": "Anche la colonna nove ha indizio zero. Qui il nove è in riga sette, quindi l'uno è subito sopra o subito sotto: riga sei o riga otto. Due scelte: non basta ancora, ma hai già ridotto molto.",
+      "audio": "course/audio/12-12/m5.mp3",
+      "durationMs": 12696,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 12476
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia colonna 9",
+        "evidenzia cella r7c9",
+        "evidenzia cella r6c9",
+        "evidenzia cella r8c9"
+      ]
+    },
+    {
+      "text": "All'altro estremo, la somma più alta possibile è trentacinque: tutti gli altri sette numeri, da due a otto, in mezzo. Con trentacinque, uno e nove stanno ai due lati.",
+      "audio": "course/audio/12-12/m6.mp3",
+      "durationMs": 10584,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 10394
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Un buon metodo: parti dagli indizi piccoli e da quelli grandi. Gli indizi di mezzo danno molte possibilità e si lasciano per ultimi.",
+      "audio": "course/audio/12-12/m7.mp3",
+      "durationMs": 7968,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 7938
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa si somma nel Sandwich?",
+      "choices": [
+        "solo l'uno e il nove",
+        "tutta la riga",
+        "i numeri tra l'uno e il nove"
+      ],
+      "correct": 2,
+      "why": "Il panino è fatto dall'uno e dal nove, il ripieno è la somma."
+    },
+    {
+      "q": "Indizio zero: cosa vuol dire?",
+      "choices": [
+        "non ci sono né uno né nove",
+        "uno e nove sono vicini",
+        "uno e nove sono uguali"
+      ],
+      "correct": 1,
+      "why": "Tra i due non c'è nessuna casella."
+    },
+    {
+      "q": "Qual è la somma massima possibile del ripieno?",
+      "choices": [
+        "ventotto",
+        "quarantacinque",
+        "trentacinque"
+      ],
+      "correct": 2,
+      "why": "Due più tre fino a otto fa trentacinque."
+    }
+  ]
+}

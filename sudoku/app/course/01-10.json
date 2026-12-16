@@ -1,0 +1,133 @@
+{
+  "id": "01-10",
+  "title": "Controllare senza barare — errori e correzioni (Esame 1)",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Tutti sbagliano, all'inizio. L'importante è accorgersene subito. Vediamo come si controlla, senza barare.",
+      "audio": "course/audio/01-10/m1.mp3",
+      "durationMs": 8424,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8194
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Primo segnale: il doppione. Immagina di scrivere un cinque nella casella riga tre, colonna uno.",
+      "audio": "course/audio/01-10/m2.mp3",
+      "durationMs": 7224,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 6954
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c1",
+        "scrivi r3c1=5"
+      ]
+    },
+    {
+      "text": "Nella stessa colonna, e nello stesso riquadro, c'è già un cinque. Due cinque nella stessa unità: è impossibile.",
+      "audio": "course/audio/01-10/m3.mp3",
+      "durationMs": 7488,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 7228
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c1",
+        "colora r3c1 rosso",
+        "colora r1c1 rosso"
+      ]
+    },
+    {
+      "text": "Se vedi un doppione, hai sbagliato tu. Torna indietro e togli l'ultimo numero scritto.",
+      "audio": "course/audio/01-10/m4.mp3",
+      "durationMs": 5664,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 5314
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Secondo segnale: una casella senza candidati, o un numero senza posto. La griglia ha una sola soluzione, quindi qualcosa non va: da qualche parte hai scritto un numero sbagliato.",
+      "audio": "course/audio/01-10/m5.mp3",
+      "durationMs": 12264,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 12024
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "La regola d'oro: ogni numero che scrivi deve avere un motivo. Un singolo nascosto, un singolo nudo, un ultimo numero. Se scrivi per fortuna, non è una mossa: è una scommessa.",
+      "audio": "course/audio/01-10/m6.mp3",
+      "durationMs": 13608,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 13278
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ora tocca a te. Alla fine del modulo c'è il primo esame.",
+      "audio": "course/audio/01-10/m7.mp3",
+      "durationMs": 4944,
+      "markers": [],
+      "scene": []
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Vedi due cinque nello stesso riquadro. Cosa significa?",
+      "choices": [
+        "che c'è un errore da correggere",
+        "che va bene così",
+        "che hai finito"
+      ],
+      "correct": 0,
+      "why": "Ogni numero compare una volta sola per riquadro, riga e colonna."
+    },
+    {
+      "q": "Quando puoi fidarti di una mossa?",
+      "choices": [
+        "quando hai fretta",
+        "quando hai un motivo preciso, come un singolo",
+        "quando senti che è giusta"
+      ],
+      "correct": 1,
+      "why": "Una mossa certa è sempre spiegabile con la logica."
+    },
+    {
+      "q": "Una casella resta senza candidati. Cosa fai?",
+      "choices": [
+        "scrivi un numero a caso",
+        "ricominci col telefono spento",
+        "cerchi l'errore fra i numeri scritti prima"
+      ],
+      "correct": 2,
+      "why": "Con soluzione unica, una casella vuota di candidati dice che hai scritto qualcosa di sbagliato."
+    }
+  ]
+}

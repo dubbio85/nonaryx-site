@@ -1,0 +1,147 @@
+{
+  "id": "05-03",
+  "title": "WXYZ-Wing: quattro celle, quattro cifre",
+  "grid": "917435826256798134004261975500079482070024359492583617049852760005347290720916540",
+  "steps": [
+    {
+      "text": "Il WXYZ-Wing è un XYZ-Wing allargato: quattro celle che insieme hanno solo quattro cifre. Guarda.",
+      "audio": "course/audio/05-03/m1.mp3",
+      "durationMs": 8976,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8726
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "note r4c2: 3 6",
+        "note r4c3: 1 3",
+        "note r5c3: 1 8",
+        "note r8c2: 6 8"
+      ]
+    },
+    {
+      "text": "Le quattro celle sono riga quattro, colonna due, riga quattro, colonna tre, riga cinque, colonna tre e riga otto, colonna due. Le cifre in gioco sono uno, tre, sei e otto.",
+      "audio": "course/audio/05-03/m2.mp3",
+      "durationMs": 14304,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14064
+        }
+      ],
+      "scene": [
+        "colora r4c2 giallo",
+        "colora r4c3 giallo",
+        "colora r5c3 giallo",
+        "colora r8c2 giallo"
+      ]
+    },
+    {
+      "text": "Prendi le cifre uno, tre e sei. Per ognuna, le celle che la contengono si vedono tra loro. Quindi ognuna può stare in una cella sola. Tre cifre di questo tipo riempiono al massimo tre celle. Ma le celle sono quattro.",
+      "audio": "course/audio/05-03/m3.mp3",
+      "durationMs": 16776,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 16566
+        }
+      ],
+      "scene": [
+        "evidenzia cella r4c2"
+      ]
+    },
+    {
+      "text": "Ne resta una per forza: la cella che prende l'otto. L'otto sta quindi in una delle celle che lo contengono: riga cinque, colonna tre e riga otto, colonna due.",
+      "audio": "course/audio/05-03/m4.mp3",
+      "durationMs": 11448,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11168
+        }
+      ],
+      "scene": [
+        "colora candidato r5c3 8 verde",
+        "colora candidato r8c2 8 verde"
+      ]
+    },
+    {
+      "text": "Ogni cella che le vede tutte non può essere otto. È la cella riga nove, colonna tre.",
+      "audio": "course/audio/05-03/m5.mp3",
+      "durationMs": 6768,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 6338
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r9c3",
+        "note r9c3: 3 8"
+      ]
+    },
+    {
+      "text": "Togliamo l'otto da riga nove, colonna tre.",
+      "audio": "course/audio/05-03/m6.mp3",
+      "durationMs": 3288,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 2688
+        }
+      ],
+      "scene": [
+        "togli r9c3: 8"
+      ]
+    },
+    {
+      "text": "Il trucco è contare: quattro celle, tre cifre che non si possono ripetere, e l'ultima cella deve per forza prendere la cifra rimasta.",
+      "audio": "course/audio/05-03/m7.mp3",
+      "durationMs": 8088,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 8038
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quante celle e quante cifre ha un WXYZ-Wing?",
+      "choices": [
+        "quattro celle e quattro cifre",
+        "tre celle e quattro cifre",
+        "quattro celle e cinque cifre"
+      ],
+      "correct": 0,
+      "why": "Quattro celle che insieme hanno quattro cifre."
+    },
+    {
+      "q": "Perché una cella deve prendere la cifra finale?",
+      "choices": [
+        "a caso",
+        "le altre tre cifre riempiono al massimo tre celle",
+        "perché è la più grande"
+      ],
+      "correct": 1,
+      "why": "Ogni altra cifra sta in una cella sola, quindi non bastano per quattro celle."
+    },
+    {
+      "q": "Cosa si fa alla cifra finale?",
+      "choices": [
+        "si toglie dalle celle che vedono tutte le celle che la contengono",
+        "si scrive ovunque",
+        "si ignora"
+      ],
+      "correct": 0,
+      "why": "Una di quelle celle è sicuramente quella cifra, chi le vede tutte la perde."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "10-11",
+  "title": "Allenarsi con la griglia di confronto",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Come si sa se si è davvero migliorati? Il tempo di una partita nuova dice poco, perché ogni griglia è diversa. Serve un metro fisso: una griglia di confronto.",
+      "audio": "course/audio/10-11/m1.mp3",
+      "durationMs": 9744,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 9624
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Prendi una griglia, risolvila e annota il tempo. Poi, dopo qualche settimana, risolvila ancora. Ma non la stessa: una versione rimescolata. Si scambiano le cifre, si scambiano righe e colonne dentro le fasce, si scambiano le fasce.",
+      "audio": "course/audio/10-11/m2.mp3",
+      "durationMs": 15864,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 15644
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "La griglia sembra completamente diversa. Ma è la stessa: stessa difficoltà, stessi passaggi, stessa soluzione con le cifre cambiate. Per la memoria è nuova, per la tecnica no.",
+      "audio": "course/audio/10-11/m3.mp3",
+      "durationMs": 11328,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 11308
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Se la risolvi più in fretta, è merito della tecnica, perché non la ricordi. Fallo qualche volta e guarda i tempi: se vanno giù, stai migliorando. Un solo risultato può essere fortuna.",
+      "audio": "course/audio/10-11/m4.mp3",
+      "durationMs": 11976,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11756
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Nel gioco c'è uno strumento che lo fa da solo. Tieni un piccolo gruppo di griglie di confronto, sceglile varie: con un passaggio che ti riesce difficile, con uno facile, e ritornaci ogni tanto.",
+      "audio": "course/audio/10-11/m5.mp3",
+      "durationMs": 11664,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 11414
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Perché risolvere una griglia rimescolata e non la stessa?",
+      "choices": [
+        "perché è più difficile",
+        "così la memoria non aiuta e il tempo misura la tecnica",
+        "perché cambia la soluzione"
+      ],
+      "correct": 1,
+      "why": "La griglia rimescolata è la stessa per la logica ma sembra nuova."
+    },
+    {
+      "q": "Cosa cambia in una griglia rimescolata?",
+      "choices": [
+        "cifre, righe e colonne nelle fasce, le fasce",
+        "le regole",
+        "la difficoltà"
+      ],
+      "correct": 0,
+      "why": "La struttura logica resta uguale."
+    },
+    {
+      "q": "Un solo tempo migliore dimostra il progresso?",
+      "choices": [
+        "solo se è sotto i cinque minuti",
+        "sì",
+        "no, ne servono più d'uno"
+      ],
+      "correct": 2,
+      "why": "Più tempi su più prove tolgono il dubbio della fortuna."
+    },
+    {
+      "q": "ESERCIZIO: risolvi la griglia di confronto 625010000000307900030460000162000009000900630040000801090080003070090004803020005 (la rimescolata della pilota) e annota il tempo; tra due settimane ripetila: obiettivo, scendere sotto il tempo di oggi.",
+      "choices": [
+        "Fatto entro il tempo",
+        "Fatto ma più lento",
+        "Non l'ho ancora provato"
+      ],
+      "correct": 0,
+      "why": "Ripeti l'esercizio finché il tempo scende: è l'allenamento della lezione."
+    }
+  ]
+}

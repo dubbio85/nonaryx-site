@@ -1,0 +1,182 @@
+{
+  "id": "07-03",
+  "title": "Cicli: X-Cycle e regole del ciclo",
+  "grid": "298501703736089501514700009307900150962158374105070906453697010679812435821005697",
+  "steps": [
+    {
+      "text": "Se una catena torna al punto di partenza, diventa un ciclo. Prendiamo una sola cifra e un giro chiuso che alterna link forti e link deboli. Quando l'alternanza è perfetta, il ciclo si chiama continuo.",
+      "audio": "course/audio/07-03/m1.mp3",
+      "durationMs": 13656,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 13436
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Partiamo dal due in riga sette, colonna nove. Nella colonna nove il due ha solo due posti: riga sette, colonna nove e riga quattro, colonna nove. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-03/m2.mp3",
+      "durationMs": 14544,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14294
+        }
+      ],
+      "scene": [
+        "note r7c9: 2 8",
+        "colora candidato r7c9 2 blu",
+        "note r4c9: 2 8",
+        "colora candidato r4c9 2 arancio",
+        "link forte r7c9:2 - r4c9:2"
+      ]
+    },
+    {
+      "text": "Il due in riga quattro, colonna cinque guarda il due in riga quattro, colonna nove nella riga quattro: non possono essere veri insieme. Link debole.",
+      "audio": "course/audio/07-03/m3.mp3",
+      "durationMs": 10584,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 10334
+        }
+      ],
+      "scene": [
+        "note r4c5: 2 4 6",
+        "colora candidato r4c5 2 blu",
+        "link debole r4c9:2 - r4c5:2"
+      ]
+    },
+    {
+      "text": "Nella colonna cinque il due ha solo due posti: riga quattro, colonna cinque e riga tre, colonna cinque. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-03/m4.mp3",
+      "durationMs": 11784,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11574
+        }
+      ],
+      "scene": [
+        "note r3c5: 2 3 6",
+        "colora candidato r3c5 2 arancio",
+        "link forte r4c5:2 - r3c5:2"
+      ]
+    },
+    {
+      "text": "Il due in riga tre, colonna sette guarda il due in riga tre, colonna cinque nella riga tre: non possono essere veri insieme. Link debole.",
+      "audio": "course/audio/07-03/m5.mp3",
+      "durationMs": 10464,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10244
+        }
+      ],
+      "scene": [
+        "note r3c7: 2 8",
+        "colora candidato r3c7 2 blu",
+        "link debole r3c5:2 - r3c7:2"
+      ]
+    },
+    {
+      "text": "Nella colonna sette il due ha solo due posti: riga tre, colonna sette e riga sette, colonna sette. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-03/m6.mp3",
+      "durationMs": 11664,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 11414
+        }
+      ],
+      "scene": [
+        "note r7c7: 2 8",
+        "colora candidato r7c7 2 arancio",
+        "link forte r3c7:2 - r7c7:2"
+      ]
+    },
+    {
+      "text": "Ora chiudiamo il cerchio. Il due in riga sette, colonna sette guarda il due in riga sette, colonna nove: ultimo link debole. Il ciclo alterna forte e debole senza eccezioni, e allora in ogni coppia unita da un link debole uno dei due è vero e l'altro è falso.",
+      "audio": "course/audio/07-03/m7.mp3",
+      "durationMs": 19656,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 19416
+        }
+      ],
+      "scene": [
+        "link debole r7c7:2 - r7c9:2"
+      ]
+    },
+    {
+      "text": "Guardiamo il link debole tra il due in riga tre, colonna cinque e il due in riga tre, colonna sette. Uno dei due è vero per forza. Il due in riga tre, colonna otto li vede tutti e due: allora non può essere vero. Lo togliamo.",
+      "audio": "course/audio/07-03/m8.mp3",
+      "durationMs": 15888,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 15668
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r3c5 2 blu",
+        "colora candidato r3c7 2 blu",
+        "note r3c8: 2 6 8",
+        "togli r3c8: 2"
+      ]
+    },
+    {
+      "text": "Riepilogo delle regole. Primo: ciclo continuo, forte e debole sempre alternati, e ogni link debole elimina in tutte le caselle che vedono i due nodi. Secondo: se il ciclo ha un punto dove si incontrano due link deboli, quella cifra è falsa. Terzo: se si incontrano due link forti, è vera.",
+      "audio": "course/audio/07-03/m9.mp3",
+      "durationMs": 21936,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 21716
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cosa rende continuo un ciclo?",
+      "choices": [
+        "ha sempre quattro nodi",
+        "forti e deboli si alternano senza eccezioni",
+        "usa due cifre"
+      ],
+      "correct": 1,
+      "why": "Senza interruzioni, ogni link debole unisce un vero e un falso."
+    },
+    {
+      "q": "In un ciclo continuo, cosa succede a una casella che vede i due nodi di un link debole?",
+      "choices": [
+        "perde quella cifra",
+        "la riceve",
+        "non cambia"
+      ],
+      "correct": 0,
+      "why": "Uno dei due nodi è vero, quindi la casella che li vede non può avere quella cifra."
+    },
+    {
+      "q": "Nel ciclo discontinuo, due link deboli si incontrano in un nodo. Cosa concludi?",
+      "choices": [
+        "quel nodo è falso",
+        "niente",
+        "quel nodo è vero"
+      ],
+      "correct": 0,
+      "why": "Se fosse vero, la catena lo contraddirebbe: va tolto."
+    }
+  ]
+}

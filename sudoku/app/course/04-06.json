@@ -1,0 +1,162 @@
+{
+  "id": "04-06",
+  "title": "Empty Rectangle",
+  "grid": "900104065160059400405637090609548000048316950531792684816405009094003516350961040",
+  "steps": [
+    {
+      "text": "L'Empty Rectangle, rettangolo vuoto. Il nome viene da un riquadro in cui un numero forma una croce, con un angolo vuoto. Guardiamo il due.",
+      "audio": "course/audio/04-06/m1.mp3",
+      "durationMs": 10896,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 10696
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 2"
+      ]
+    },
+    {
+      "text": "Nel riquadro sette, in basso a sinistra, il due può stare solo in due caselle: riga otto, colonna uno, e riga nove, colonna tre.",
+      "audio": "course/audio/04-06/m2.mp3",
+      "durationMs": 9216,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 8986
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 7",
+        "note r8c1: 2 7",
+        "note r9c3: 2 7"
+      ]
+    },
+    {
+      "text": "Se immagini la riga otto e la colonna tre, quelle due caselle stanno sui bracci di una croce. Il due è solo sulla croce, e il resto del riquadro è vuoto.",
+      "audio": "course/audio/04-06/m3.mp3",
+      "durationMs": 10416,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 10206
+        }
+      ],
+      "scene": [
+        "evidenzia riga 8",
+        "evidenzia colonna 3"
+      ]
+    },
+    {
+      "text": "Adesso guarda la colonna quattro. Il due ha solo due posti: riga due e riga otto. Un link forte.",
+      "audio": "course/audio/04-06/m4.mp3",
+      "durationMs": 7488,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 7288
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia colonna 4",
+        "note r2c4: 2 8",
+        "note r8c4: 2 8",
+        "link forte r2c4:2 - r8c4:2"
+      ]
+    },
+    {
+      "text": "La riga otto è proprio il braccio della croce. Ragiona. Se il due della colonna quattro sta in riga otto, la riga otto è presa: il due del riquadro non può essere in riga otto, colonna uno. Allora è in riga nove, colonna tre, e la colonna tre è presa.",
+      "audio": "course/audio/04-06/m5.mp3",
+      "durationMs": 18576,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 18326
+        }
+      ],
+      "scene": [
+        "colora r8c4 giallo",
+        "evidenzia cella r9c3"
+      ]
+    },
+    {
+      "text": "Se invece il due della colonna quattro sta in riga due, quella riga è presa. In tutti e due i casi la casella riga due, colonna tre, non è due. Nel primo caso la colonna tre è presa, nel secondo la riga due.",
+      "audio": "course/audio/04-06/m6.mp3",
+      "durationMs": 13008,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 12758
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r2c3",
+        "note r2c3: 2 3 7"
+      ]
+    },
+    {
+      "text": "Via il due.",
+      "audio": "course/audio/04-06/m7.mp3",
+      "durationMs": 744,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 654
+        }
+      ],
+      "scene": [
+        "togli r2c3: 2"
+      ]
+    },
+    {
+      "text": "Ricorda: il numero del riquadro forma una croce. Un link forte fuori dal riquadro, su uno dei bracci. Poi si toglie nell'incrocio tra l'altro braccio e l'altra estremità del link.",
+      "audio": "course/audio/04-06/m8.mp3",
+      "durationMs": 13224,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 13074
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa è la croce dell'Empty Rectangle?",
+      "choices": [
+        "due righe vuote",
+        "tutte le possibilità del numero nel riquadro stanno su una riga e una colonna",
+        "un riquadro pieno"
+      ],
+      "correct": 1,
+      "why": "Il resto del riquadro è senza quel numero."
+    },
+    {
+      "q": "Cosa serve oltre alla croce?",
+      "choices": [
+        "un numero scritto",
+        "un'altra croce",
+        "un link forte fuori dal riquadro, su una riga o colonna della croce"
+      ],
+      "correct": 2,
+      "why": "Il link forte ha un'estremità sul braccio della croce."
+    },
+    {
+      "q": "Dove si toglie il numero?",
+      "choices": [
+        "sulla croce",
+        "dove l'altro braccio della croce incontra la riga o colonna dell'altra estremità del link",
+        "nel riquadro"
+      ],
+      "correct": 1,
+      "why": "Quella casella vede tutti e due i casi possibili."
+    }
+  ]
+}

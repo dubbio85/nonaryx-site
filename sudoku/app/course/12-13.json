@@ -1,0 +1,150 @@
+{
+  "id": "12-13",
+  "title": "Termometri",
+  "grid": "600200008000360902000000305000006090000000050000590000040100809820000000907000000",
+  "steps": [
+    {
+      "text": "Un termometro è una linea con un bulbo, un cerchio, a un'estremità. I numeri lungo la linea aumentano a partire dal bulbo, sempre, e mai uguali.",
+      "audio": "course/audio/12-13/m1.mp3",
+      "durationMs": 10848,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 10618
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "colora r7c2 arancio",
+        "colora r6c1 arancio",
+        "colora r5c2 arancio"
+      ]
+    },
+    {
+      "text": "Quindi, se ci sono tre caselle, la prima è almeno uno, la seconda almeno due, la terza almeno tre. E all'altra estremità: la punta è al massimo nove, la penultima al massimo otto.",
+      "audio": "course/audio/12-13/m2.mp3",
+      "durationMs": 12576,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 12356
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r7c2 arancio",
+        "colora r6c1 arancio",
+        "colora r5c2 arancio"
+      ]
+    },
+    {
+      "text": "Guarda questo termometro di tre caselle. Il bulbo, in riga sette colonna due, è un quattro. Il secondo numero, in riga sei colonna uno, deve essere più grande di quattro.",
+      "audio": "course/audio/12-13/m3.mp3",
+      "durationMs": 12336,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 12086
+        }
+      ],
+      "scene": [
+        "evidenzia cella r7c2",
+        "evidenzia cella r6c1",
+        "evidenzia cella r5c2"
+      ]
+    },
+    {
+      "text": "E deve lasciare posto alla punta: al massimo otto. Quindi la casella è tra cinque e otto. Con le regole classiche i suoi candidati sono uno, due, tre, quattro e sette. Resta solo il sette.",
+      "audio": "course/audio/12-13/m4.mp3",
+      "durationMs": 13704,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 13464
+        }
+      ],
+      "scene": [
+        "note r6c1: 1 2 3 4 7",
+        "togli r6c1: 1",
+        "togli r6c1: 2",
+        "togli r6c1: 3",
+        "togli r6c1: 4",
+        "scrivi r6c1=7"
+      ]
+    },
+    {
+      "text": "E la punta, riga cinque colonna due, deve essere più grande di sette: otto o nove.",
+      "audio": "course/audio/12-13/m5.mp3",
+      "durationMs": 6816,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 6196
+        }
+      ],
+      "scene": [
+        "note r5c2: 8 9"
+      ]
+    },
+    {
+      "text": "Per cercare nei termometri: guarda prima il bulbo e la punta. Un bulbo alto, oppure una punta bassa, è quasi sempre un errore da evitare. E conta le caselle: più il termometro è lungo, più i numeri sono obbligati.",
+      "audio": "course/audio/12-13/m6.mp3",
+      "durationMs": 16224,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 16014
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Un termometro lungo nove caselle ha un solo modo: da uno a nove. Uno di sette caselle ha il bulbo tra uno e tre, e la punta tra sette e nove.",
+      "audio": "course/audio/12-13/m7.mp3",
+      "durationMs": 9384,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 9164
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa succede ai numeri lungo un termometro?",
+      "choices": [
+        "diminuiscono",
+        "sono tutti uguali",
+        "crescono dal bulbo alla punta"
+      ],
+      "correct": 2,
+      "why": "Dal bulbo alla punta il numero aumenta sempre."
+    },
+    {
+      "q": "Può un termometro avere due numeri uguali?",
+      "choices": [
+        "sì, se sono vicini",
+        "no, crescono sempre",
+        "sì, uno"
+      ],
+      "correct": 1,
+      "why": "La crescita è stretta: mai uguali."
+    },
+    {
+      "q": "Un termometro di quattro caselle: il bulbo al massimo può essere...",
+      "choices": [
+        "quattro",
+        "nove",
+        "sei"
+      ],
+      "correct": 2,
+      "why": "Con quattro caselle, il bulbo al massimo è sei: poi sette, otto e nove."
+    }
+  ]
+}

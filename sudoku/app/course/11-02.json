@@ -1,0 +1,127 @@
+{
+  "id": "11-02",
+  "title": "Concentrazione e pause — quando fermarsi",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "La concentrazione è come una batteria: dura un po', poi cala. Tutti hanno una durata diversa, e la scopri provando. Per molti sono venti o trenta minuti di attenzione piena.",
+      "audio": "course/audio/11-02/m1.mp3",
+      "durationMs": 11784,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 11494
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Come capire che è ora di fermarsi? Ci sono tre segnali. Primo: rileggi più volte la stessa riga senza vederla. Secondo: scrivi un numero e subito dopo non sei sicuro di averlo scritto giusto. Terzo: ti viene fretta senza motivo.",
+      "audio": "course/audio/11-02/m2.mp3",
+      "durationMs": 15624,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 15414
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Guarda un esempio di quello che si perde quando l'attenzione cala. Questa casella, riga cinque colonna cinque, ha un solo candidato possibile. Con l'attenzione piena lo vedi in tre secondi.",
+      "audio": "course/audio/11-02/m3.mp3",
+      "durationMs": 12648,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 12418
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cella r5c5",
+        "evidenzia riga 5",
+        "evidenzia colonna 5"
+      ]
+    },
+    {
+      "text": "Nella riga ci sono già quattro, otto, tre e uno. Nella colonna sette, nove, sei, due, uno e otto. Nel riquadro sei, otto, tre e due. Manca solo il cinque.",
+      "audio": "course/audio/11-02/m4.mp3",
+      "durationMs": 16896,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 16716
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 5",
+        "note r5c5: 5"
+      ]
+    },
+    {
+      "text": "Quando sei stanco, gli stessi tre sguardi richiedono un minuto, e a volte sbagli. È il segnale per fare una pausa.",
+      "audio": "course/audio/11-02/m5.mp3",
+      "durationMs": 7848,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 7578
+        }
+      ],
+      "scene": [
+        "scrivi r5c5=5"
+      ]
+    },
+    {
+      "text": "Una buona pausa dura cinque minuti. Alzati, bevi un bicchiere d'acqua, guarda lontano dallo schermo. Non aprire un altro gioco: la testa deve riposare, non cambiare schermo.",
+      "audio": "course/audio/11-02/m6.mp3",
+      "durationMs": 13104,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 12774
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quale è un segnale che devi fare una pausa?",
+      "choices": [
+        "hai finito la griglia",
+        "hai trovato una mossa",
+        "rileggi la stessa riga senza vederla"
+      ],
+      "correct": 2,
+      "why": "Rileggere senza vedere è il segno di attenzione calata."
+    },
+    {
+      "q": "Quanto dovrebbe durare una pausa?",
+      "choices": [
+        "nessuna pausa",
+        "circa cinque minuti, lontano dallo schermo",
+        "un'ora"
+      ],
+      "correct": 1,
+      "why": "Pochi minuti lontano dallo schermo bastano per ripartire."
+    },
+    {
+      "q": "Quali cifre mancano ai candidati di riga cinque colonna cinque?",
+      "choices": [
+        "nessuna",
+        "tutte le cifre",
+        "solo il cinque rimane possibile"
+      ],
+      "correct": 2,
+      "why": "Riga, colonna e riquadro escludono tutte le cifre tranne il cinque."
+    }
+  ]
+}

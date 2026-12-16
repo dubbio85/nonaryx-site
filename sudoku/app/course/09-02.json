@@ -1,0 +1,175 @@
+{
+  "id": "09-02",
+  "title": "Nishio — provare una cifra in un posto",
+  "grid": "453921786091700500087050019946007051538000607712560890800000005300040000100370000",
+  "steps": [
+    {
+      "text": "Il Nishio è la forzatura vista dalla parte di una cifra. Invece di guardare una cella con due candidati, guardi una cifra che in un'unità ha solo due posti.",
+      "audio": "course/audio/09-02/m1.mp3",
+      "durationMs": 9768,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 9668
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 3"
+      ]
+    },
+    {
+      "text": "Guarda la colonna nove. Il tre può stare solo in due caselle: riga due, colonna nove e riga sei, colonna nove.",
+      "audio": "course/audio/09-02/m2.mp3",
+      "durationMs": 8136,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 7936
+        }
+      ],
+      "scene": [
+        "evidenzia colonna 9",
+        "note r2c9: 2 3 4",
+        "note r6c9: 3 4"
+      ]
+    },
+    {
+      "text": "Proviamo il tre in alto, in riga due. Lo coloriamo di blu.",
+      "audio": "course/audio/09-02/m3.mp3",
+      "durationMs": 5136,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 4866
+        }
+      ],
+      "scene": [
+        "colora candidato r2c9 3 blu"
+      ]
+    },
+    {
+      "text": "Il tre in riga due toglie il tre da riga due, colonna cinque. Quella casella aveva tre e otto: resta l'otto.",
+      "audio": "course/audio/09-02/m4.mp3",
+      "durationMs": 8208,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 7788
+        }
+      ],
+      "scene": [
+        "note r2c5: 3 8",
+        "togli r2c5: 3",
+        "colora candidato r2c5 8 blu"
+      ]
+    },
+    {
+      "text": "Ora l'otto è in colonna cinque. Riga quattro, colonna cinque, aveva tre e otto: resta il tre.",
+      "audio": "course/audio/09-02/m5.mp3",
+      "durationMs": 6984,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 6674
+        }
+      ],
+      "scene": [
+        "note r4c5: 3 8",
+        "togli r4c5: 8",
+        "colora candidato r4c5 3 blu"
+      ]
+    },
+    {
+      "text": "Guarda la riga sei. Il tre poteva stare in due caselle. Una è nel riquadro del tre appena trovato, l'altra è nella colonna del primo tre.",
+      "audio": "course/audio/09-02/m6.mp3",
+      "durationMs": 9456,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 9206
+        }
+      ],
+      "scene": [
+        "evidenzia riga 6",
+        "colora r6c6 rosso",
+        "colora r6c9 rosso"
+      ]
+    },
+    {
+      "text": "Entrambe cancellate. La riga sei è senza tre: assurdo. Il tre non può stare in riga due, colonna nove.",
+      "audio": "course/audio/09-02/m7.mp3",
+      "durationMs": 7944,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 7574
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "togli r2c9: 3"
+      ]
+    },
+    {
+      "text": "Allora, in colonna nove, il tre ha un solo posto: riga sei. Scriviamolo.",
+      "audio": "course/audio/09-02/m8.mp3",
+      "durationMs": 7104,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 6784
+        }
+      ],
+      "scene": [
+        "scrivi r6c9=3"
+      ]
+    },
+    {
+      "text": "Pensa a come lavora un esperto: sceglie una cifra con due posti, prova uno, e non scrive niente finché non ha un assurdo. Fa il tentativo nella testa. Per questo si chiama anche ragionamento a due o tre passi: oltre, nessuno riesce a tenere tutto a mente.",
+      "audio": "course/audio/09-02/m9.mp3",
+      "durationMs": 16608,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 16418
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cosa distingue il Nishio da una forzatura per cella?",
+      "choices": [
+        "non c'è nessuna ipotesi",
+        "si parte sempre da una cella vuota",
+        "si parte da una cifra che ha due posti in un'unità"
+      ],
+      "correct": 2,
+      "why": "Il Nishio sceglie una cifra con due posti in una riga, colonna o riquadro, e prova uno dei due."
+    },
+    {
+      "q": "Con il tre in riga due, colonna nove, che cosa succede alla riga sei?",
+      "choices": [
+        "il tre non ha più posto",
+        "il tre resta in due posti",
+        "il tre si scrive subito"
+      ],
+      "correct": 0,
+      "why": "Una casella perde il tre dal riquadro, l'altra dalla colonna: la riga sei resta senza."
+    },
+    {
+      "q": "Dopo l'assurdo, dove va il tre della colonna nove?",
+      "choices": [
+        "non si sa",
+        "in riga sei",
+        "in riga due"
+      ],
+      "correct": 1,
+      "why": "Tolto il posto di riga due, resta solo riga sei, colonna nove."
+    }
+  ]
+}

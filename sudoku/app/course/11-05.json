@@ -1,0 +1,126 @@
+{
+  "id": "11-05",
+  "title": "Imparare dagli errori senza demoralizzarsi",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Un errore non dice che sei scarso. Dice dove devi guardare meglio. I campioni sbagliano come tutti: la differenza è come riparano.",
+      "audio": "course/audio/11-05/m1.mp3",
+      "durationMs": 7896,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 7846
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Guarda questo caso. Qui, nella griglia, scriviamo un cinque in riga quattro, colonna quattro. Sembra possibile: nessun altro cinque lo vede subito.",
+      "audio": "course/audio/11-05/m2.mp3",
+      "durationMs": 10656,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10386
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cella r4c4"
+      ]
+    },
+    {
+      "text": "Ma qualche mossa dopo, la casella riga cinque, colonna cinque non ha più nessun candidato. Questo è il segnale: da qualche parte c'è un errore.",
+      "audio": "course/audio/11-05/m3.mp3",
+      "durationMs": 9696,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9256
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c5",
+        "colora r5c5 rosso"
+      ]
+    },
+    {
+      "text": "Non ricominciare. Torna indietro, un passo alla volta, fino all'ultimo numero di cui eri sicuro. Il colpevole è tra quelli scritti dopo.",
+      "audio": "course/audio/11-05/m4.mp3",
+      "durationMs": 9048,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 9008
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r4c4"
+      ]
+    },
+    {
+      "text": "Per imparare, scrivi una riga nel diario: che numero era, perché lo avevo scritto, cosa non avevo guardato. Qui non avevo guardato il riquadro del centro.",
+      "audio": "course/audio/11-05/m5.mp3",
+      "durationMs": 9744,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 9674
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 5"
+      ]
+    },
+    {
+      "text": "Dopo una settimana di diario vedrai che gli errori sono quasi sempre gli stessi tre. E così sai cosa controllare per primo.",
+      "audio": "course/audio/11-05/m6.mp3",
+      "durationMs": 8064,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 7794
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quando una casella resta senza candidati, cosa significa?",
+      "choices": [
+        "c'è un errore scritto prima",
+        "non si può risolvere",
+        "la griglia è finita"
+      ],
+      "correct": 0,
+      "why": "Una casella senza candidati è sempre il sintomo di un numero sbagliato."
+    },
+    {
+      "q": "Cosa fai appena scopri l'errore?",
+      "choices": [
+        "cancelli tutto",
+        "ricominci da zero",
+        "torni indietro all'ultimo numero sicuro"
+      ],
+      "correct": 2,
+      "why": "Tornare indietro risparmia tempo e mantiene il lavoro giusto."
+    },
+    {
+      "q": "A cosa serve il diario degli errori?",
+      "choices": [
+        "a punirsi",
+        "a vedere quali errori ripeti e controllarli per primi",
+        "a niente"
+      ],
+      "correct": 1,
+      "why": "Gli errori ricorrenti sono pochi: conoscerli li previene."
+    }
+  ]
+}

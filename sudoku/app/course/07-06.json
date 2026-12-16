@@ -1,0 +1,173 @@
+{
+  "id": "07-06",
+  "title": "Catene con gruppi",
+  "grid": "000907480050000100000040260810004032640302801900781654090000346000436020060009510",
+  "steps": [
+    {
+      "text": "Una catena può usare anche gruppi di caselle: due o tre caselle di un riquadro che stanno sulla stessa riga o colonna, trattate come un solo nodo. Un gruppo vale se è vera la cifra in una qualunque delle sue caselle.",
+      "audio": "course/audio/07-06/m1.mp3",
+      "durationMs": 13968,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 13748
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Partiamo dal sette in riga otto, colonna due. Nella casella in riga otto, colonna due sono rimasti solo il sette e l'otto: se non è il sette, è per forza l'otto. Link forte.",
+      "audio": "course/audio/07-06/m2.mp3",
+      "durationMs": 13104,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 12874
+        }
+      ],
+      "scene": [
+        "note r8c2: 7 8",
+        "colora candidato r8c2 7 blu",
+        "note r8c2: 7 8",
+        "colora candidato r8c2 8 arancio",
+        "evidenzia cella r8c2"
+      ]
+    },
+    {
+      "text": "L'otto in riga otto, colonna nove guarda l'otto in riga otto, colonna due nella riga otto: non possono essere veri insieme. Link debole.",
+      "audio": "course/audio/07-06/m3.mp3",
+      "durationMs": 10584,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 10324
+        }
+      ],
+      "scene": [
+        "note r8c9: 7 8 9",
+        "colora candidato r8c9 8 blu",
+        "link debole r8c2:8 - r8c9:8"
+      ]
+    },
+    {
+      "text": "Nella colonna nove l'otto ha solo due posti: riga otto, colonna nove e riga nove, colonna nove. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-06/m4.mp3",
+      "durationMs": 11928,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11728
+        }
+      ],
+      "scene": [
+        "note r9c9: 7 8",
+        "colora candidato r9c9 8 arancio",
+        "link forte r8c9:8 - r9c9:8"
+      ]
+    },
+    {
+      "text": "Nella stessa casella, riga nove, colonna nove, non possono stare insieme l'otto e il sette. Se è vero l'otto, il sette è falso. Link debole.",
+      "audio": "course/audio/07-06/m5.mp3",
+      "durationMs": 8808,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 8638
+        }
+      ],
+      "scene": [
+        "note r9c9: 7 8",
+        "colora candidato r9c9 7 blu",
+        "evidenzia cella r9c9"
+      ]
+    },
+    {
+      "text": "Nel riquadro nove il sette ha solo due posti: riga nove, colonna nove e il gruppo riga otto, colonna sette e riga otto, colonna nove. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-06/m6.mp3",
+      "durationMs": 13368,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 13168
+        }
+      ],
+      "scene": [
+        "note r8c7: 7 9",
+        "note r8c9: 7 8 9",
+        "colora candidato r8c7 7 arancio",
+        "colora candidato r8c9 7 arancio",
+        "link forte r9c9:7 - r8c7:7"
+      ]
+    },
+    {
+      "text": "Riassumiamo. Il primo estremo, il sette in riga otto, colonna due, e l'ultimo, il gruppo del sette in riga otto, colonna sette e riga otto, colonna nove, sono uniti da una catena che parte e finisce con un link forte: almeno uno dei due è vero. Un candidato che non può convivere con nessuno dei due è falso. Togliamo il sette in riga otto, colonna uno e il sette in riga otto, colonna tre.",
+      "audio": "course/audio/07-06/m7.mp3",
+      "durationMs": 26904,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 26644
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r8c2 7 blu",
+        "colora candidato r8c7 7 blu",
+        "colora candidato r8c9 7 blu",
+        "note r8c1: 1 5 7",
+        "note r8c3: 1 5 7 8",
+        "togli r8c1: 7",
+        "togli r8c3: 7"
+      ]
+    },
+    {
+      "text": "Il gruppo apre catene che con le caselle singole non ci sono. Ricordati: il gruppo vede solo ciò che vedono tutte le sue caselle insieme.",
+      "audio": "course/audio/07-06/m8.mp3",
+      "durationMs": 9216,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 8916
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cos'è un gruppo in una catena?",
+      "choices": [
+        "un numero di caselle qualsiasi",
+        "due o tre caselle di una stessa unità trattate come un nodo",
+        "una casella con tre candidati"
+      ],
+      "correct": 1,
+      "why": "Il gruppo sta nell'incrocio tra un riquadro e una riga o colonna."
+    },
+    {
+      "q": "Quando è vero un gruppo?",
+      "choices": [
+        "mai",
+        "quando la cifra è in una delle sue caselle",
+        "quando è in tutte le sue caselle"
+      ],
+      "correct": 1,
+      "why": "Il nodo-gruppo è vero se la cifra sta in una qualunque delle sue caselle."
+    },
+    {
+      "q": "Cosa vede un gruppo?",
+      "choices": [
+        "tutta la griglia",
+        "solo la sua riga",
+        "solo le caselle che vedono tutte le sue caselle"
+      ],
+      "correct": 2,
+      "why": "Per eliminare in modo corretto serve che ogni casella del gruppo veda il bersaglio."
+    }
+  ]
+}

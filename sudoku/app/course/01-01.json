@@ -1,0 +1,174 @@
+{
+  "id": "01-01",
+  "title": "Cos'è il Sudoku e come si vince",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Benvenuto nel corso. Alla fine saprai risolvere Sudoku che oggi ti sembrano impossibili. Cominciamo da zero.",
+      "audio": "course/audio/01-01/m1.mp3",
+      "durationMs": 7848,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 7428
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Questa è una griglia di Sudoku. Ha nove righe, nove colonne, e in tutto ottantuno caselle.",
+      "audio": "course/audio/01-01/m2.mp3",
+      "durationMs": 5928,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 5728
+        }
+      ],
+      "scene": [
+        "evidenzia riga 1",
+        "evidenzia colonna 1"
+      ]
+    },
+    {
+      "text": "Alcune caselle hanno già un numero. Questi si chiamano numeri dati. In questa griglia sono trenta.",
+      "audio": "course/audio/01-01/m3.mp3",
+      "durationMs": 6936,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 6776
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c1",
+        "evidenzia cella r1c2",
+        "evidenzia cella r1c5",
+        "evidenzia cella r2c1",
+        "evidenzia cella r2c4",
+        "evidenzia cella r2c5",
+        "evidenzia cella r2c6",
+        "evidenzia cella r3c2",
+        "evidenzia cella r3c3",
+        "evidenzia cella r3c8",
+        "evidenzia cella r4c1",
+        "evidenzia cella r4c5",
+        "evidenzia cella r4c9",
+        "evidenzia cella r5c1",
+        "evidenzia cella r5c4",
+        "evidenzia cella r5c6",
+        "evidenzia cella r5c9",
+        "evidenzia cella r6c1",
+        "evidenzia cella r6c5",
+        "evidenzia cella r6c9",
+        "evidenzia cella r7c2",
+        "evidenzia cella r7c7",
+        "evidenzia cella r7c8",
+        "evidenzia cella r8c4",
+        "evidenzia cella r8c5",
+        "evidenzia cella r8c6",
+        "evidenzia cella r8c9",
+        "evidenzia cella r9c5",
+        "evidenzia cella r9c8",
+        "evidenzia cella r9c9"
+      ]
+    },
+    {
+      "text": "Il tuo compito è riempire tutte le caselle vuote con i numeri da uno a nove. Ma c'è una regola. Ogni riga deve contenere ogni numero da uno a nove, una volta sola.",
+      "audio": "course/audio/01-01/m4.mp3",
+      "durationMs": 10704,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10474
+        }
+      ],
+      "scene": [
+        "evidenzia riga 1"
+      ]
+    },
+    {
+      "text": "Lo stesso vale per ogni colonna.",
+      "audio": "course/audio/01-01/m5.mp3",
+      "durationMs": 3024,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 2614
+        }
+      ],
+      "scene": [
+        "evidenzia colonna 1"
+      ]
+    },
+    {
+      "text": "E vale anche per i nove grandi quadrati da tre per tre, che chiamiamo riquadri.",
+      "audio": "course/audio/01-01/m6.mp3",
+      "durationMs": 5544,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 5254
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 1"
+      ]
+    },
+    {
+      "text": "Un buon Sudoku ha una sola soluzione. Questo è importante: significa che non devi mai tirare a indovinare. Ogni numero si può dedurre con la logica.",
+      "audio": "course/audio/01-01/m7.mp3",
+      "durationMs": 9696,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 9666
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ed è proprio questo che impareremo: a ragionare, un passo alla volta. Nella prossima lezione impariamo a leggere la griglia.",
+      "audio": "course/audio/01-01/m8.mp3",
+      "durationMs": 8208,
+      "markers": [],
+      "scene": []
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quante volte può comparire il numero sette in una riga?",
+      "choices": [
+        "tante quante servono",
+        "una",
+        "due"
+      ],
+      "correct": 1,
+      "why": "Ogni numero compare una volta sola in ogni riga, colonna e riquadro."
+    },
+    {
+      "q": "Un Sudoku ben fatto ha...",
+      "choices": [
+        "nessuna soluzione",
+        "molte soluzioni",
+        "una sola soluzione"
+      ],
+      "correct": 2,
+      "why": "Con una sola soluzione si può sempre dedurre senza tirare a indovinare."
+    },
+    {
+      "q": "Quanti riquadri ci sono in una griglia?",
+      "choices": [
+        "tre",
+        "ottantuno",
+        "nove"
+      ],
+      "correct": 2,
+      "why": "Sono nove riquadri da tre per tre."
+    }
+  ]
+}

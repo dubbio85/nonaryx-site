@@ -1,0 +1,151 @@
+{
+  "id": "11-07",
+  "title": "Un piano di dodici settimane dal livello esperto al livello gara",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Questo secondo piano parte da chi risolve già griglie difficili e vuole misurarsi in gara. Qui contano due cose: la velocità e la sicurezza.",
+      "audio": "course/audio/11-07/m1.mp3",
+      "durationMs": 8856,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8826
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Settimane uno e due: il metodo del modulo dieci. Scansione a fasce, note ai bordi, il progresso porta progresso. Ogni giorno una griglia con il tempo.",
+      "audio": "course/audio/11-07/m2.mp3",
+      "durationMs": 12144,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 11834
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Settimane tre e quattro: allenamento con la griglia di confronto, la stessa griglia rimescolata. Se la risolvi più in fretta, è migliorata la tecnica, non la memoria.",
+      "audio": "course/audio/11-07/m3.mp3",
+      "durationMs": 10296,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 10216
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Settimane cinque e sei: le catene e gli insiemi quasi bloccati, ma solo quelli che ti servono davvero. In gara si usano poche tecniche, molto ben conosciute.",
+      "audio": "course/audio/11-07/m4.mp3",
+      "durationMs": 10536,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10496
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Settimane sette e otto: le varianti. Una variante a settimana, partendo dalle diagonali e dagli irregolari.",
+      "audio": "course/audio/11-07/m5.mp3",
+      "durationMs": 7368,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 7268
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Settimane nove e dieci: simulazioni di gara. Tre griglie di fila, con il tempo, e il diario degli errori.",
+      "audio": "course/audio/11-07/m6.mp3",
+      "durationMs": 7008,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 6718
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Settimana undici: riposo attivo, solo ripassi. Settimana dodici: una simulazione completa, nelle stesse condizioni della gara vera, alla stessa ora.",
+      "audio": "course/audio/11-07/m7.mp3",
+      "durationMs": 10416,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 10216
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Il giorno prima della gara non provare tecniche nuove. Fai una sola griglia facile e vai a dormire presto.",
+      "audio": "course/audio/11-07/m8.mp3",
+      "durationMs": 7008,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 6568
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Perché la griglia di confronto rimescolata?",
+      "choices": [
+        "per capire se la tecnica è migliorata, non la memoria",
+        "per divertirsi",
+        "per allenare i numeri dati"
+      ],
+      "correct": 0,
+      "why": "Una griglia rimescolata è nuova per la memoria ma uguale per la logica."
+    },
+    {
+      "q": "Cosa fai il giorno prima della gara?",
+      "choices": [
+        "una griglia facile e riposo",
+        "una maratona",
+        "tecniche nuove"
+      ],
+      "correct": 0,
+      "why": "Il giorno prima si evita la fatica e le novità."
+    },
+    {
+      "q": "Quante tecniche si usano in gara?",
+      "choices": [
+        "tutte quelle del corso",
+        "nessuna",
+        "poche, conosciute molto bene"
+      ],
+      "correct": 2,
+      "why": "Velocità e sicurezza vengono dalla familiarità."
+    }
+  ]
+}

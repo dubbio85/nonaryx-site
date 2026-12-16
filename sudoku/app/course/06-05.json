@@ -1,0 +1,132 @@
+{
+  "id": "06-05",
+  "title": "Hidden Rectangle e Avoidable Rectangle",
+  "grid": "250903710817245369000107205742356891531498672000712453025871900109634520400529100",
+  "steps": [
+    {
+      "text": "Il rettangolo nascosto. Un angolo, riga tre, colonna due, ha solo sei e nove. L'angolo opposto, riga sei, colonna uno, ha sei e nove più altro.",
+      "audio": "course/audio/06-05/m1.mp3",
+      "durationMs": 11856,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 11646
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "note r3c1: 3 6 9",
+        "note r3c2: 6 9",
+        "note r6c1: 6 9",
+        "note r6c2: 6 8 9",
+        "colora r3c2 giallo",
+        "colora r6c1 blu"
+      ]
+    },
+    {
+      "text": "Guarda il nove nella riga e nella colonna di riga sei, colonna uno. In tutte e due, il nove può stare solo nel rettangolo. Sono due link forti.",
+      "audio": "course/audio/06-05/m2.mp3",
+      "durationMs": 9456,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 9326
+        }
+      ],
+      "scene": [
+        "evidenzia riga 6",
+        "evidenzia colonna 1",
+        "evidenzia cifra 9"
+      ]
+    },
+    {
+      "text": "Se riga sei, colonna uno fosse sei, il nove dovrebbe andare negli altri due angoli, e riga tre, colonna due sarebbe sei: rettangolo mortale. Questo vale perché una griglia ben fatta ha una sola soluzione.",
+      "audio": "course/audio/06-05/m3.mp3",
+      "durationMs": 13944,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 13754
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r6c1"
+      ]
+    },
+    {
+      "text": "Quindi riga sei, colonna uno non può essere sei. Lo togliamo.",
+      "audio": "course/audio/06-05/m4.mp3",
+      "durationMs": 5088,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 4828
+        }
+      ],
+      "scene": [
+        "togli r6c1: 6"
+      ]
+    },
+    {
+      "text": "Avoidable Rectangle, il rettangolo evitabile, a parole. Succede a metà partita: tre angoli del rettangolo sono numeri che hai scritto tu, non numeri dati dall'inizio. Due cifre formano un disegno a croce, per esempio uno e due, e il quarto angolo ha ancora il candidato che chiuderebbe il rettangolo. Quel candidato va tolto: chiuderebbe il rettangolo mortale. Attenzione: i numeri dati dall'inizio non contano, perché non si possono scambiare.",
+      "audio": "course/audio/06-05/m5.mp3",
+      "durationMs": 31104,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 30914
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Non vediamo il rettangolo evitabile su una griglia di questa lezione: non l'abbiamo trovato in quelle controllate, quindi lo spieghiamo solo con il ragionamento. Ricorda: nel nascosto serve una cifra con due link forti, nell'evitabile servono tre angoli scritti da te. In tutti e due i casi vale solo se la griglia ha una sola soluzione.",
+      "audio": "course/audio/06-05/m6.mp3",
+      "durationMs": 19416,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 19216
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa serve al rettangolo nascosto?",
+      "choices": [
+        "tre angoli uguali",
+        "una riga piena",
+        "una cifra con link forti sulla riga e sulla colonna dell'angolo opposto"
+      ],
+      "correct": 2,
+      "why": "I due link forti obbligano a evitare il rettangolo mortale."
+    },
+    {
+      "q": "Quale cifra si toglie nel rettangolo nascosto?",
+      "choices": [
+        "l'altra cifra della coppia dall'angolo opposto",
+        "la cifra del link forte",
+        "tutte"
+      ],
+      "correct": 0,
+      "why": "Se restasse, il rettangolo mortale si chiuderebbe."
+    },
+    {
+      "q": "Nel rettangolo evitabile, i tre angoli",
+      "choices": [
+        "devono essere dati",
+        "devono essere vuoti",
+        "devono essere scritti da noi, non dati"
+      ],
+      "correct": 2,
+      "why": "I numeri dati non si possono scambiare, quindi non servono per il disegno."
+    }
+  ]
+}

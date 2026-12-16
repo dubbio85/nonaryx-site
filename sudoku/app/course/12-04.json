@@ -1,0 +1,165 @@
+{
+  "id": "12-04",
+  "title": "Hyper / Windoku",
+  "grid": "210000006600000080080000200006500900000090700008307000060002800000013647007680120",
+  "steps": [
+    {
+      "text": "Nel Sudoku hyper, o Windoku, ci sono quattro finestre in più. Sono quattro quadrati da tre per tre, appoggiati nel mezzo, che non toccano il bordo della griglia.",
+      "audio": "course/audio/12-04/m1.mp3",
+      "durationMs": 10968,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 10708
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "colora r2c2 verde",
+        "colora r2c3 verde",
+        "colora r2c4 verde",
+        "colora r3c2 verde",
+        "colora r3c3 verde",
+        "colora r3c4 verde",
+        "colora r4c2 verde",
+        "colora r4c3 verde",
+        "colora r4c4 verde"
+      ]
+    },
+    {
+      "text": "Le finestre sono nelle righe due, tre, quattro e sei, sette, otto; e nelle colonne due, tre, quattro e sei, sette, otto. Ogni finestra deve avere i numeri da uno a nove, una volta sola.",
+      "audio": "course/audio/12-04/m2.mp3",
+      "durationMs": 15888,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 15668
+        }
+      ],
+      "scene": [
+        "colora r6c6 verde",
+        "colora r6c7 verde",
+        "colora r6c8 verde",
+        "colora r7c6 verde",
+        "colora r7c7 verde",
+        "colora r7c8 verde",
+        "colora r8c6 verde",
+        "colora r8c7 verde",
+        "colora r8c8 verde"
+      ]
+    },
+    {
+      "text": "Le finestre si sovrappongono ai riquadri normali. Una stessa casella può stare in un riquadro e in una finestra. Così hai più indizi per ogni casella.",
+      "audio": "course/audio/12-04/m3.mp3",
+      "durationMs": 9144,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9124
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r6c6 verde",
+        "colora r6c7 verde",
+        "colora r6c8 verde",
+        "colora r7c6 verde",
+        "colora r7c7 verde",
+        "colora r7c8 verde",
+        "colora r8c6 verde",
+        "colora r8c7 verde",
+        "colora r8c8 verde"
+      ]
+    },
+    {
+      "text": "Guarda la casella riga sei, colonna sette. Con le sole regole classiche può essere quattro o cinque.",
+      "audio": "course/audio/12-04/m4.mp3",
+      "durationMs": 7104,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 6854
+        }
+      ],
+      "scene": [
+        "evidenzia cella r6c7",
+        "note r6c7: 4 5"
+      ]
+    },
+    {
+      "text": "Ma è dentro la finestra in basso a destra. Dentro questa finestra c'è già un quattro, in riga otto, colonna otto.",
+      "audio": "course/audio/12-04/m5.mp3",
+      "durationMs": 7536,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 7286
+        }
+      ],
+      "scene": [
+        "evidenzia cella r8c8"
+      ]
+    },
+    {
+      "text": "Quindi il quattro non può stare in riga sei, colonna sette. Resta il cinque.",
+      "audio": "course/audio/12-04/m6.mp3",
+      "durationMs": 5856,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 5366
+        }
+      ],
+      "scene": [
+        "togli r6c7: 4",
+        "scrivi r6c7=5"
+      ]
+    },
+    {
+      "text": "In gara, dopo ogni scansione classica, guarda le quattro finestre una per una. È la parte che si dimentica più spesso.",
+      "audio": "course/audio/12-04/m7.mp3",
+      "durationMs": 6816,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 6776
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quante finestre extra ha il Windoku?",
+      "choices": [
+        "due",
+        "quattro",
+        "nove"
+      ],
+      "correct": 1,
+      "why": "Sono quattro finestre da tre per tre, nel mezzo."
+    },
+    {
+      "q": "Una finestra deve contenere...",
+      "choices": [
+        "i numeri da uno a nove, una volta",
+        "solo numeri pari",
+        "tre numeri uguali"
+      ],
+      "correct": 0,
+      "why": "Come ogni riquadro: tutte le cifre una volta sola."
+    },
+    {
+      "q": "Nella finestra c'è già un quattro. In una casella della finestra puoi scrivere il quattro?",
+      "choices": [
+        "no",
+        "solo in basso",
+        "sì"
+      ],
+      "correct": 0,
+      "why": "Anche la finestra ha un solo quattro."
+    }
+  ]
+}

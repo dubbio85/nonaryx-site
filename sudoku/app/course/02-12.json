@@ -1,0 +1,137 @@
+{
+  "id": "02-12",
+  "title": "Quanto tempo ci vuole davvero (Esame 2)",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Quanto ci vuole a risolvere un Sudoku? Una domanda onesta, e la risposta onesta è: dipende, e va bene così.",
+      "audio": "course/audio/02-12/m1.mp3",
+      "durationMs": 7056,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 6946
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Questa griglia ha cinquantuno caselle da riempire. Se per ogni mossa impieghi venti o trenta secondi, ti servono tra diciassette e ventisei minuti. Sono tempi normali per chi comincia.",
+      "audio": "course/audio/02-12/m2.mp3",
+      "durationMs": 11496,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 11206
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Le griglie più difficili richiedono più tempo, e a volte molto di più: non perché tu sia lento, ma perché le mosse sono più rare.",
+      "audio": "course/audio/02-12/m3.mp3",
+      "durationMs": 8664,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 8364
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Non misurarti sul tempo all'inizio. Misurati sugli errori. Prima la precisione, poi la velocità. La velocità arriva da sola, con l'abitudine.",
+      "audio": "course/audio/02-12/m4.mp3",
+      "durationMs": 10608,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10378
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Come ti alleni, allora? Con griglie facili, una dopo l'altra, finché le chiudi senza errori e senza dover tornare indietro. Solo dopo, quando sei sicuro, comincia a guardare l'orologio.",
+      "audio": "course/audio/02-12/m5.mp3",
+      "durationMs": 12528,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 12278
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ripassiamo il modulo. Hai imparato la scansione per cifre, per riquadri e per fasce, a contare per scegliere il numero giusto, a scrivere e aggiornare le note, a seguire una tabella di marcia, a ripartire dal giro di ricerca e a ritrovare un errore senza ricominciare.",
+      "audio": "course/audio/02-12/m6.mp3",
+      "durationMs": 18024,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 17814
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Hai finito il secondo modulo. Ora c'è l'esame. In bocca al lupo.",
+      "audio": "course/audio/02-12/m7.mp3",
+      "durationMs": 5376,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 5166
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa conviene migliorare per primo?",
+      "choices": [
+        "il numero di note",
+        "la precisione",
+        "la velocità"
+      ],
+      "correct": 1,
+      "why": "La velocità arriva con l'abitudine, se prima sei preciso."
+    },
+    {
+      "q": "Perché una griglia difficile richiede più tempo?",
+      "choices": [
+        "l'app è più lenta",
+        "le mosse sono più rare",
+        "è più grande"
+      ],
+      "correct": 1,
+      "why": "Servono tecniche più avanzate per trovarle."
+    },
+    {
+      "q": "A venti-trenta secondi per mossa, una griglia con cinquantuno caselle da riempire richiede circa...",
+      "choices": [
+        "venti minuti",
+        "due minuti",
+        "due ore"
+      ],
+      "correct": 0,
+      "why": "Cinquantuno mosse per venti o trenta secondi fanno fra diciassette e ventisei minuti."
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "03-06",
+  "title": "Tripla nascosta",
+  "grid": "700860492000290301000430508005386127000174659600952843300528916129643785568719234",
+  "steps": [
+    {
+      "text": "Ora la tripla nascosta. Tre numeri, tre sole caselle, ma con altri candidati che disturbano. Guardiamo la colonna due.",
+      "audio": "course/audio/03-06/m1.mp3",
+      "durationMs": 8736,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8586
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia colonna 2",
+        "note r1c2: 1 3 5",
+        "note r2c2: 4 5 8",
+        "note r5c2: 3 8"
+      ]
+    },
+    {
+      "text": "Il tre, in questa colonna, può stare solo in riga uno e riga cinque. Il cinque, in riga uno e riga due. L'otto, in riga due e riga cinque.",
+      "audio": "course/audio/03-06/m2.mp3",
+      "durationMs": 11376,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 11156
+        }
+      ],
+      "scene": [
+        "colora candidato r1c2 3 verde",
+        "colora candidato r5c2 3 verde",
+        "colora candidato r1c2 5 blu",
+        "colora candidato r2c2 5 blu",
+        "colora candidato r2c2 8 viola",
+        "colora candidato r5c2 8 viola"
+      ]
+    },
+    {
+      "text": "Tre numeri, e tra tutti usano solo tre caselle: riga uno, riga due, riga cinque.",
+      "audio": "course/audio/03-06/m3.mp3",
+      "durationMs": 6504,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 6224
+        }
+      ],
+      "scene": [
+        "colora r1c2 giallo",
+        "colora r2c2 giallo",
+        "colora r5c2 giallo"
+      ]
+    },
+    {
+      "text": "Quindi quelle tre caselle contengono proprio tre, cinque e otto. Ogni altro candidato lì dentro è impossibile. Riga uno: via l'uno.",
+      "audio": "course/audio/03-06/m4.mp3",
+      "durationMs": 8568,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 8538
+        }
+      ],
+      "scene": [
+        "togli r1c2: 1"
+      ]
+    },
+    {
+      "text": "Riga due: via il quattro.",
+      "audio": "course/audio/03-06/m5.mp3",
+      "durationMs": 3144,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 2914
+        }
+      ],
+      "scene": [
+        "togli r2c2: 4"
+      ]
+    },
+    {
+      "text": "Perché funziona? Tre numeri devono trovare casa, e hanno a disposizione soltanto queste tre caselle. Se una casella andasse a un altro numero, uno dei tre resterebbe senza posto, e non si può.",
+      "audio": "course/audio/03-06/m6.mp3",
+      "durationMs": 12336,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 12096
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c2",
+        "evidenzia cella r2c2",
+        "evidenzia cella r5c2"
+      ]
+    },
+    {
+      "text": "Per trovarla si parte dai numeri: per ogni numero della colonna conta le caselle possibili. Quando tre numeri usano insieme solo tre caselle, hai la tripla. Non serve che ogni numero stia in tutte e tre: qui ognuno ne ha solo due.",
+      "audio": "course/audio/03-06/m7.mp3",
+      "durationMs": 16488,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 16308
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Come per la coppia: i numeri contano le caselle. Se tre numeri hanno solo tre caselle, quelle caselle sono loro. Ma attenzione: con quattro caselle non vale, servono tante caselle quanti numeri.",
+      "audio": "course/audio/03-06/m8.mp3",
+      "durationMs": 14208,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 13998
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa rende nascosta una tripla?",
+      "choices": [
+        "tre numeri già scritti",
+        "tre numeri che stanno solo in tre caselle, che hanno anche altri candidati",
+        "tre caselle vuote"
+      ],
+      "correct": 1,
+      "why": "Le caselle sono piene di altri candidati, che si tolgono."
+    },
+    {
+      "q": "Cosa si toglie dalle tre caselle?",
+      "choices": [
+        "i candidati diversi da tre, cinque e otto",
+        "tre, cinque e otto",
+        "niente"
+      ],
+      "correct": 0,
+      "why": "Le tre caselle sono dei tre numeri."
+    },
+    {
+      "q": "Una tripla nascosta con tre numeri e quattro caselle va bene?",
+      "choices": [
+        "sì",
+        "solo in un riquadro",
+        "no, servono tante caselle quanti numeri"
+      ],
+      "correct": 2,
+      "why": "Tre numeri, tre caselle: se le caselle sono quattro, non c'è la regola."
+    }
+  ]
+}

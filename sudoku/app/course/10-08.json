@@ -1,0 +1,135 @@
+{
+  "id": "10-08",
+  "title": "Il limite di tempo mentale — quando cambiare modo",
+  "grid": "007039042000400010040108500805002000026987150000000280254893001900764325003251498",
+  "steps": [
+    {
+      "text": "Il tempo passato a guardare non dà punti. Si guadagna solo quando si scrive. Allora serve un orologio mentale: se in circa un minuto non scrivi nemmeno una nota nuova, cambia modo.",
+      "audio": "course/audio/10-08/m1.mp3",
+      "durationMs": 12816,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 12576
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Questa griglia è un buon esempio. Dopo i primi passi non c'è più nessun singolo, nessuna coppia, nessun pesce. Se continui a girare con gli stessi occhi, puoi perdere minuti.",
+      "audio": "course/audio/10-08/m2.mp3",
+      "durationMs": 12456,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 12266
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Cosa vuol dire cambiare modo? Primo: guardare le caselle con due candidati e provare con la mente una delle due strade, pochi passi, senza scrivere. È il tentativo mentale. Secondo: usare i colori, per vedere quali candidati sono legati.",
+      "audio": "course/audio/10-08/m3.mp3",
+      "durationMs": 16896,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 16666
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c1",
+        "note r3c1: 3 6"
+      ]
+    },
+    {
+      "text": "Qui, per esempio, riga tre colonna uno ha il tre e il sei. Provi il tre nella testa. Tre in quella casella dà quattro in riga cinque, e questo dà tre alla fine della riga cinque. Ora guardi la riga due: il tre non ha più posto.",
+      "audio": "course/audio/10-08/m4.mp3",
+      "durationMs": 16128,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 15918
+        }
+      ],
+      "scene": [
+        "colora candidato r3c1 3 rosso",
+        "colora candidato r3c1 6 verde"
+      ]
+    },
+    {
+      "text": "In pochi secondi hai trovato la mossa. Se avessi continuato a guardare le stesse righe non ci saresti arrivato.",
+      "audio": "course/audio/10-08/m5.mp3",
+      "durationMs": 7728,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 7138
+        }
+      ],
+      "scene": [
+        "scrivi r3c1=6"
+      ]
+    },
+    {
+      "text": "Il minuto non è una legge: se la gara ha griglie difficili o dubbie, può diventare trenta secondi. Se stai ancora facendo progressi, non cambiare. La regola è: quando senti che non stai scrivendo niente, agisci.",
+      "audio": "course/audio/10-08/m6.mp3",
+      "durationMs": 14184,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 13964
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa fai se in circa un minuto non scrivi nessuna nota nuova?",
+      "choices": [
+        "continui uguale",
+        "cambi modo di guardare: tentativi mentali o colori",
+        "ricominci la griglia"
+      ],
+      "correct": 1,
+      "why": "Il tempo passato a guardare non dà punti."
+    },
+    {
+      "q": "Perché il tentativo mentale non si scrive subito?",
+      "choices": [
+        "perché è proibito",
+        "perché è più lento",
+        "perché tieni solo ciò che hai dimostrato"
+      ],
+      "correct": 2,
+      "why": "Si scrive solo quando si è certi."
+    },
+    {
+      "q": "Il minuto è una legge?",
+      "choices": [
+        "non esiste",
+        "no, è una regola pratica che si adatta",
+        "sì, sempre sessanta"
+      ],
+      "correct": 1,
+      "why": "Con griglie difficili si accorcia, con progressi si può allungare."
+    },
+    {
+      "q": "ESERCIZIO: partendo dal punto in cui ti fermi in questa griglia (nessun singolo), trova la mossa in meno di sessanta secondi usando un tentativo mentale su una casella con due candidati.",
+      "choices": [
+        "Fatto entro il tempo",
+        "Fatto ma più lento",
+        "Non l'ho ancora provato"
+      ],
+      "correct": 0,
+      "why": "Ripeti l'esercizio finché il tempo scende: è l'allenamento della lezione."
+    }
+  ]
+}

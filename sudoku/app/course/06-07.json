@@ -1,0 +1,126 @@
+{
+  "id": "06-07",
+  "title": "BUG+1: una cella con un candidato in più",
+  "grid": "003718054074536028580942037758391462030427815040685793367154289815279346400863571",
+  "steps": [
+    {
+      "text": "BUG vuol dire griglia con tutte le celle a due candidati. Se una griglia fosse così, ogni cifra comparirebbe due volte in ogni riga, colonna e riquadro, e ci sarebbero più soluzioni. Una griglia ben fatta non può essere così.",
+      "audio": "course/audio/06-07/m1.mp3",
+      "durationMs": 15528,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 15308
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "note r1c1: 2 6 9",
+        "note r1c2: 2 9",
+        "note r1c7: 6 9",
+        "note r2c1: 1 9",
+        "note r2c7: 1 9",
+        "note r3c3: 1 6",
+        "note r3c7: 1 6",
+        "note r5c1: 6 9",
+        "note r5c3: 6 9",
+        "note r6c1: 1 2",
+        "note r6c3: 1 2",
+        "note r9c2: 2 9",
+        "note r9c3: 2 9"
+      ]
+    },
+    {
+      "text": "Guarda questa griglia: tutte le celle vuote hanno due candidati, tranne riga uno, colonna uno, che ne ha tre: due, sei e nove. Questo è il BUG più uno.",
+      "audio": "course/audio/06-07/m2.mp3",
+      "durationMs": 10944,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10614
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c1"
+      ]
+    },
+    {
+      "text": "Questo vale perché una griglia ben fatta ha una sola soluzione. Allora quella cella deve avere la cifra che sistema il disegno: quella che compare tre volte nella sua riga, nella sua colonna e nel suo riquadro. È il nove.",
+      "audio": "course/audio/06-07/m3.mp3",
+      "durationMs": 14424,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 14214
+        }
+      ],
+      "scene": [
+        "evidenzia riga 1",
+        "evidenzia colonna 1",
+        "evidenzia riquadro 1",
+        "evidenzia cifra 9"
+      ]
+    },
+    {
+      "text": "Se la cella fosse una delle altre due cifre, tutte le altre celle sarebbero a due candidati e la griglia sarebbe un BUG, con più soluzioni. Quindi scriviamo il nove in riga uno, colonna uno.",
+      "audio": "course/audio/06-07/m4.mp3",
+      "durationMs": 11784,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11584
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "scrivi r1c1=9"
+      ]
+    },
+    {
+      "text": "Dopo questa mossa la griglia si risolve con i singoli. Ricorda: serve una griglia ben fatta e un solo candidato in più.",
+      "audio": "course/audio/06-07/m5.mp3",
+      "durationMs": 8448,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 8198
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa succede in una griglia con tutte le celle a due candidati?",
+      "choices": [
+        "ha una sola soluzione",
+        "è finita",
+        "avrebbe più soluzioni"
+      ],
+      "correct": 2,
+      "why": "Ogni cifra apparirebbe due volte in ogni unità: ci sono almeno due modi di riempirla."
+    },
+    {
+      "q": "Quale cifra si scrive nel BUG+1?",
+      "choices": [
+        "quella che compare tre volte nella riga, colonna e riquadro della cella",
+        "la più piccola",
+        "la più grande"
+      ],
+      "correct": 0,
+      "why": "È quella che toglie il disegno mortale."
+    },
+    {
+      "q": "Quando si usa il BUG+1?",
+      "choices": [
+        "mai",
+        "sempre",
+        "quando la griglia ha una sola soluzione"
+      ],
+      "correct": 2,
+      "why": "Il ragionamento si fonda sull'unicità."
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "01-07",
+  "title": "I candidati — le note a matita",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "A volte la scansione si ferma. Allora serve un'altra arma: i candidati. Un candidato è un numero che, per ora, potrebbe stare in una casella.",
+      "audio": "course/audio/01-07/m1.mp3",
+      "durationMs": 9336,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 9086
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cella r1c3"
+      ]
+    },
+    {
+      "text": "Prendiamo la casella riga uno, colonna tre. Quali numeri non può essere? Guardiamo la sua riga: ci sono cinque, tre e sette.",
+      "audio": "course/audio/01-07/m2.mp3",
+      "durationMs": 9456,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 9266
+        }
+      ],
+      "scene": [
+        "evidenzia riga 1"
+      ]
+    },
+    {
+      "text": "Guardiamo la sua colonna: c'è un otto.",
+      "audio": "course/audio/01-07/m3.mp3",
+      "durationMs": 3264,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 3024
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia colonna 3",
+        "evidenzia cella r1c3"
+      ]
+    },
+    {
+      "text": "Guardiamo il suo riquadro: ci sono cinque, tre, sei, nove e otto.",
+      "audio": "course/audio/01-07/m4.mp3",
+      "durationMs": 6696,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 6406
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia riquadro 1",
+        "evidenzia cella r1c3"
+      ]
+    },
+    {
+      "text": "In tutto sono esclusi tre, cinque, sei, sette, otto e nove. Restano uno, due e quattro. Questi sono i candidati della casella.",
+      "audio": "course/audio/01-07/m5.mp3",
+      "durationMs": 10416,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10166
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r1c3",
+        "note r1c3: 1 2 4"
+      ]
+    },
+    {
+      "text": "Nell'app li scrivi con la matita, in piccolo, dentro la casella. Sono promemoria, non certezze. Quando una cifra viene scritta in una casella vicina, le note si aggiornano.",
+      "audio": "course/audio/01-07/m6.mp3",
+      "durationMs": 11448,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 11378
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c3"
+      ]
+    },
+    {
+      "text": "Il metodo, in pratica, è questo: parti da tutti i numeri da uno a nove e scarta quelli che vedi nella riga, nella colonna e nel riquadro. Quelli che restano sono i candidati. Si toglie, non si aggiunge.",
+      "audio": "course/audio/01-07/m7.mp3",
+      "durationMs": 13776,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 13516
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "A cosa servono? Quando una casella resta con un solo candidato, quel numero ci va per forza. E quando un numero ha un solo posto in una riga, la stessa cosa. Sono le mosse che imparerai nelle prossime lezioni.",
+      "audio": "course/audio/01-07/m8.mp3",
+      "durationMs": 14256,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 14016
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Un'attenzione. Una nota sbagliata è peggio di nessuna nota: se togli un candidato per errore, poi non lo ritrovi più. Nel dubbio, lascia il numero.",
+      "audio": "course/audio/01-07/m9.mp3",
+      "durationMs": 9384,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 9224
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cos'è un candidato?",
+      "choices": [
+        "un numero che potrebbe ancora stare in quella casella",
+        "un numero già scritto",
+        "un numero sbagliato"
+      ],
+      "correct": 0,
+      "why": "I candidati sono i numeri non ancora esclusi da riga, colonna e riquadro."
+    },
+    {
+      "q": "La casella riga uno, colonna tre non può essere sette. Perché?",
+      "choices": [
+        "perché la riga uno ha già un sette",
+        "perché è troppo grande",
+        "perché la colonna tre è vuota"
+      ],
+      "correct": 0,
+      "why": "Il sette è già scritto nella riga uno: non può ripetersi."
+    },
+    {
+      "q": "Le note a matita sono...",
+      "choices": [
+        "promemoria che si aggiornano",
+        "da scrivere solo a fine partita",
+        "risposte definitive"
+      ],
+      "correct": 0,
+      "why": "Servono a ricordare cosa è ancora possibile, e si correggono quando la griglia cambia."
+    }
+  ]
+}

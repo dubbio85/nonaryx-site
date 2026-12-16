@@ -1,0 +1,144 @@
+{
+  "id": "12-07",
+  "title": "Kropki (punti bianchi e neri)",
+  "grid": "400300008000600102000000004000009020000000000020760800050400703700000000609000000",
+  "steps": [
+    {
+      "text": "Il Kropki usa punti disegnati tra due caselle vicine. Un punto bianco vuol dire numeri consecutivi, come quattro e cinque. Un punto nero vuol dire che uno è il doppio dell'altro, come tre e sei, o due e quattro.",
+      "audio": "course/audio/12-07/m1.mp3",
+      "durationMs": 15024,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 14804
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cella r1c4",
+        "evidenzia cella r1c5"
+      ]
+    },
+    {
+      "text": "E se non c'è nessun punto? Allora le due caselle non sono né consecutive né una il doppio dell'altra. Anche l'assenza del punto è una informazione.",
+      "audio": "course/audio/12-07/m2.mp3",
+      "durationMs": 9336,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 9246
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Attenzione a un caso: la coppia uno e due. Uno è la metà di due, e anche consecutivo. In questo corso si disegna un punto nero. Controlla sempre le regole della gara.",
+      "audio": "course/audio/12-07/m3.mp3",
+      "durationMs": 12576,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 12346
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Guarda la casella riga uno, colonna cinque. Tra lei e il tre, a sinistra, c'è un punto bianco. Quindi può essere due oppure quattro.",
+      "audio": "course/audio/12-07/m4.mp3",
+      "durationMs": 8976,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 8806
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c5",
+        "evidenzia cella r1c4",
+        "note r1c5: 2 4"
+      ]
+    },
+    {
+      "text": "Ma in riga uno c'è già un quattro, in colonna uno. Resta il due.",
+      "audio": "course/audio/12-07/m5.mp3",
+      "durationMs": 5088,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 4508
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c1",
+        "togli r1c5: 4",
+        "scrivi r1c5=2"
+      ]
+    },
+    {
+      "text": "E sotto, in riga due colonna cinque, c'è un punto nero con il due. Il doppio di due è quattro, la metà è uno. Allora la casella sotto è uno o quattro.",
+      "audio": "course/audio/12-07/m6.mp3",
+      "durationMs": 11664,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 11404
+        }
+      ],
+      "scene": [
+        "evidenzia cella r2c5",
+        "note r2c5: 1 4"
+      ]
+    },
+    {
+      "text": "Con i punti neri, ricorda le coppie: uno e due, due e quattro, tre e sei, quattro e otto. Il cinque, il sette e il nove non hanno un punto nero possibile.",
+      "audio": "course/audio/12-07/m7.mp3",
+      "durationMs": 13296,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 13086
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa vuol dire un punto bianco?",
+      "choices": [
+        "numeri consecutivi",
+        "numeri uguali",
+        "uno è il doppio dell'altro"
+      ],
+      "correct": 0,
+      "why": "Bianco è consecutivo."
+    },
+    {
+      "q": "Cosa vuol dire un punto nero?",
+      "choices": [
+        "uno è il doppio dell'altro",
+        "somma dieci",
+        "numeri consecutivi"
+      ],
+      "correct": 0,
+      "why": "Nero è il rapporto uno a due."
+    },
+    {
+      "q": "Un cinque può avere un punto nero con una casella vicina?",
+      "choices": [
+        "sì, con il dieci",
+        "solo con il due",
+        "no, né il doppio né la metà sono cifre"
+      ],
+      "correct": 2,
+      "why": "Il doppio di cinque è dieci e la metà è due virgola cinque: non vanno."
+    }
+  ]
+}

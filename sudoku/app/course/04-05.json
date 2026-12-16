@@ -1,0 +1,176 @@
+{
+  "id": "04-05",
+  "title": "2-String Kite",
+  "grid": "726943185853167400941285367319652874068714903070839010085401030130506008097328001",
+  "steps": [
+    {
+      "text": "Il 2-String Kite, l'aquilone a due fili. Guardiamo il due.",
+      "audio": "course/audio/04-05/m1.mp3",
+      "durationMs": 4176,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 3816
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 2"
+      ]
+    },
+    {
+      "text": "Nella riga cinque il due ha solo due posti: colonna uno e colonna otto. Primo filo, un link forte.",
+      "audio": "course/audio/04-05/m2.mp3",
+      "durationMs": 8544,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 8124
+        }
+      ],
+      "scene": [
+        "evidenzia riga 5",
+        "note r5c1: 2 5",
+        "note r5c8: 2 5",
+        "link forte r5c1:2 - r5c8:2"
+      ]
+    },
+    {
+      "text": "Nella colonna tre, solo due posti: riga sei e riga otto. Secondo filo.",
+      "audio": "course/audio/04-05/m3.mp3",
+      "durationMs": 6864,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 6644
+        }
+      ],
+      "scene": [
+        "evidenzia colonna 3",
+        "note r6c3: 2 4",
+        "note r8c3: 2 4",
+        "link forte r6c3:2 - r8c3:2"
+      ]
+    },
+    {
+      "text": "Guarda: una casella di ogni filo sta nel riquadro quattro. Riga cinque, colonna uno, e riga sei, colonna tre. Si vedono, quindi tra loro c'è un link debole.",
+      "audio": "course/audio/04-05/m4.mp3",
+      "durationMs": 11664,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11364
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 4",
+        "link debole r5c1:2 - r6c3:2"
+      ]
+    },
+    {
+      "text": "I due fili sono uniti nel riquadro. Le altre due estremità, riga cinque colonna otto, e riga otto colonna tre, sono le punte dell'aquilone.",
+      "audio": "course/audio/04-05/m5.mp3",
+      "durationMs": 10488,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10308
+        }
+      ],
+      "scene": [
+        "schema two-string-kite"
+      ]
+    },
+    {
+      "text": "Ragiona. Se la casella del riquadro in riga cinque, colonna uno, è due, allora la casella del riquadro in riga sei, colonna tre, non lo è, e il due della colonna tre sta in riga otto. Se invece la casella in riga cinque, colonna uno, non è due, allora il due della riga cinque sta in colonna otto.",
+      "audio": "course/audio/04-05/m6.mp3",
+      "durationMs": 19056,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 18816
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "schema two-string-kite"
+      ]
+    },
+    {
+      "text": "Il risultato è semplice: una delle due punte è sempre due. O la riga cinque colonna otto, o la riga otto colonna tre.",
+      "audio": "course/audio/04-05/m7.mp3",
+      "durationMs": 9528,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 9238
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c8",
+        "evidenzia cella r8c3"
+      ]
+    },
+    {
+      "text": "La casella riga otto, colonna otto, le vede tutte e due: una dalla riga, una dalla colonna. Via il due.",
+      "audio": "course/audio/04-05/m8.mp3",
+      "durationMs": 8304,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 7964
+        }
+      ],
+      "scene": [
+        "note r8c8: 2 4 9",
+        "togli r8c8: 2"
+      ]
+    },
+    {
+      "text": "Ricorda: due fili uniti in un riquadro. Le punte si tolgono insieme dalle caselle che le vedono entrambe.",
+      "audio": "course/audio/04-05/m9.mp3",
+      "durationMs": 7416,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 7096
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa unisce i due fili del 2-String Kite?",
+      "choices": [
+        "la stessa riga",
+        "la stessa cifra scritta",
+        "due caselle dei fili nello stesso riquadro"
+      ],
+      "correct": 2,
+      "why": "È il link debole nel riquadro."
+    },
+    {
+      "q": "Dove sta il numero da togliere?",
+      "choices": [
+        "in una casella che vede tutte e due le punte",
+        "fra i fili",
+        "sulla punta"
+      ],
+      "correct": 0,
+      "why": "La casella vede una punta da una riga e l'altra da una colonna."
+    },
+    {
+      "q": "Cosa distingue il kite dallo skyscraper?",
+      "choices": [
+        "non ci sono link forti",
+        "sono due righe",
+        "i fili sono una riga e una colonna, uniti in un riquadro"
+      ],
+      "correct": 2,
+      "why": "Il kite mescola una riga e una colonna."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "02-05",
+  "title": "Come scrivere le note in fretta e in modo ordinato",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Scrivere le note senza metodo è lento e pieno di errori. Il metodo giusto è uno: lavora un riquadro alla volta.",
+      "audio": "course/audio/02-05/m1.mp3",
+      "durationMs": 7968,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 7698
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia riquadro 5"
+      ]
+    },
+    {
+      "text": "Primo passo: elenca i numeri che mancano al riquadro. Nel riquadro cinque sono già scritti due, tre, sei e otto. Mancano uno, quattro, cinque, sette e nove.",
+      "audio": "course/audio/02-05/m2.mp3",
+      "durationMs": 12456,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 12216
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 5"
+      ]
+    },
+    {
+      "text": "Secondo passo: casella per casella, parti da quei cinque numeri e togli quelli che la riga o la colonna hanno già. Riga quattro, colonna quattro. La colonna ha già l'uno e il quattro. Restano cinque, sette e nove.",
+      "audio": "course/audio/02-05/m3.mp3",
+      "durationMs": 16584,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 16334
+        }
+      ],
+      "scene": [
+        "evidenzia cella r4c4",
+        "note r4c4: 5 7 9"
+      ]
+    },
+    {
+      "text": "Riga quattro, colonna sei. Restano uno, quattro e sette.",
+      "audio": "course/audio/02-05/m4.mp3",
+      "durationMs": 5736,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 5406
+        }
+      ],
+      "scene": [
+        "evidenzia cella r4c6",
+        "note r4c6: 1 4 7"
+      ]
+    },
+    {
+      "text": "Riga sei, colonna quattro. Restano cinque e nove.",
+      "audio": "course/audio/02-05/m5.mp3",
+      "durationMs": 5016,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 4686
+        }
+      ],
+      "scene": [
+        "evidenzia cella r6c4",
+        "note r6c4: 5 9"
+      ]
+    },
+    {
+      "text": "Riga sei, colonna sei. Restano uno e quattro.",
+      "audio": "course/audio/02-05/m6.mp3",
+      "durationMs": 5544,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 4784
+        }
+      ],
+      "scene": [
+        "evidenzia cella r6c6",
+        "note r6c6: 1 4"
+      ]
+    },
+    {
+      "text": "E la casella centrale ha un solo candidato, il cinque.",
+      "audio": "course/audio/02-05/m7.mp3",
+      "durationMs": 3984,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 3934
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c5",
+        "note r5c5: 5"
+      ]
+    },
+    {
+      "text": "Un riquadro finito, poi passi al successivo. Scrivi sempre i numeri in ordine crescente, nello stesso posto della casella: così l'occhio li trova subito.",
+      "audio": "course/audio/02-05/m8.mp3",
+      "durationMs": 9864,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 9604
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Qual è il primo passo per scrivere le note di un riquadro?",
+      "choices": [
+        "cancellare la riga",
+        "elencare i numeri che gli mancano",
+        "scrivere nove numeri in ogni casella"
+      ],
+      "correct": 1,
+      "why": "Si parte dai numeri mancanti, poi si tolgono quelli che riga e colonna hanno già."
+    },
+    {
+      "q": "Nel riquadro cinque, quali numeri mancano?",
+      "choices": [
+        "uno, due, tre",
+        "due, tre, sei, otto",
+        "uno, quattro, cinque, sette, nove"
+      ],
+      "correct": 2,
+      "why": "Sono già scritti due, tre, sei e otto."
+    },
+    {
+      "q": "Perché scrivere le note in ordine crescente?",
+      "choices": [
+        "per fare prima",
+        "perché lo vuole la regola",
+        "per ritrovarle subito con l'occhio"
+      ],
+      "correct": 2,
+      "why": "Un ordine fisso evita errori e rende le note leggibili."
+    }
+  ]
+}

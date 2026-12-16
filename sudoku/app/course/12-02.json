@@ -1,0 +1,155 @@
+{
+  "id": "12-02",
+  "title": "Sudoku X (diagonali)",
+  "grid": "210000006600000040080000200901300400000010700005008000060004500000083169007650820",
+  "steps": [
+    {
+      "text": "Il Sudoku X ha una regola in più. Le due diagonali lunghe, da un angolo all'altro, devono contenere anche loro ogni numero da uno a nove una volta sola.",
+      "audio": "course/audio/12-02/m1.mp3",
+      "durationMs": 9456,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8966
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "colora r1c1 giallo",
+        "colora r2c2 giallo",
+        "colora r3c3 giallo",
+        "colora r4c4 giallo",
+        "colora r5c5 giallo",
+        "colora r6c6 giallo",
+        "colora r7c7 giallo",
+        "colora r8c8 giallo",
+        "colora r9c9 giallo",
+        "colora r1c9 giallo",
+        "colora r2c8 giallo",
+        "colora r3c7 giallo",
+        "colora r4c6 giallo",
+        "colora r5c5 giallo",
+        "colora r6c4 giallo",
+        "colora r7c3 giallo",
+        "colora r8c2 giallo",
+        "colora r9c1 giallo"
+      ]
+    },
+    {
+      "text": "Quindi ogni casella sulla diagonale ha quattro unità da rispettare: riga, colonna, riquadro e diagonale. Più unità vuol dire più candidati che si tolgono.",
+      "audio": "course/audio/12-02/m2.mp3",
+      "durationMs": 9144,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 8904
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r1c9 giallo",
+        "colora r2c8 giallo",
+        "colora r3c7 giallo",
+        "colora r4c6 giallo",
+        "colora r5c5 giallo",
+        "colora r6c4 giallo",
+        "colora r7c3 giallo",
+        "colora r8c2 giallo",
+        "colora r9c1 giallo"
+      ]
+    },
+    {
+      "text": "Guarda la casella riga otto, colonna due. Con le regole classiche può essere due, quattro o cinque.",
+      "audio": "course/audio/12-02/m3.mp3",
+      "durationMs": 7584,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 7344
+        }
+      ],
+      "scene": [
+        "evidenzia cella r8c2",
+        "note r8c2: 2 4 5"
+      ]
+    },
+    {
+      "text": "Ma è sulla diagonale che sale da sinistra in basso a destra in alto. Su quella diagonale ci sono già un due, in riga tre colonna sette, e un quattro, in riga due colonna otto.",
+      "audio": "course/audio/12-02/m4.mp3",
+      "durationMs": 11544,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11344
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c7",
+        "evidenzia cella r2c8"
+      ]
+    },
+    {
+      "text": "Allora il due e il quattro sono già usati. In riga otto, colonna due può andare solo il cinque. Lo scriviamo.",
+      "audio": "course/audio/12-02/m5.mp3",
+      "durationMs": 8544,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 8314
+        }
+      ],
+      "scene": [
+        "togli r8c2: 2",
+        "togli r8c2: 4",
+        "scrivi r8c2=5"
+      ]
+    },
+    {
+      "text": "Per cercare nel Sudoku X, dopo la scansione normale, guarda ogni cifra anche lungo le due diagonali. Il centro della griglia è in tutte e due, e quindi è la casella più vincolata.",
+      "audio": "course/audio/12-02/m6.mp3",
+      "durationMs": 11616,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 11366
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c5",
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quante diagonali devono avere tutte le cifre da uno a nove?",
+      "choices": [
+        "nove",
+        "una sola",
+        "due, le diagonali lunghe"
+      ],
+      "correct": 2,
+      "why": "Sono le due diagonali che vanno da un angolo all'altro."
+    },
+    {
+      "q": "Una casella al centro della griglia in un Sudoku X a quante diagonali appartiene?",
+      "choices": [
+        "a una sola",
+        "a tutte e due",
+        "a nessuna"
+      ],
+      "correct": 1,
+      "why": "Il centro è l'incrocio delle due diagonali."
+    },
+    {
+      "q": "Sulla diagonale ci sono già un due e un quattro. In una casella della diagonale quei numeri si possono scrivere?",
+      "choices": [
+        "no, sono già usati",
+        "solo il quattro",
+        "sì, due volte"
+      ],
+      "correct": 0,
+      "why": "Anche sulla diagonale ogni numero compare una volta sola."
+    }
+  ]
+}

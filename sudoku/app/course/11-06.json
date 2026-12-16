@@ -1,0 +1,137 @@
+{
+  "id": "11-06",
+  "title": "Un piano di dodici settimane dal livello medio al livello esperto",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Ecco un piano di dodici settimane. È una proposta: adattala a te. Si parte dal livello medio, cioè sai già scrivere le note e fare i singoli, e si arriva al livello esperto. Ogni giorno quindici o venti minuti, un giorno di riposo a settimana.",
+      "audio": "course/audio/11-06/m1.mp3",
+      "durationMs": 16104,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 15894
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Settimane uno e due: intersezioni e coppie. Sono i candidati bloccati e le coppie nude e nascoste. Ogni giorno una griglia media, e due esercizi di riconoscimento.",
+      "audio": "course/audio/11-06/m2.mp3",
+      "durationMs": 11256,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 11016
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Settimane tre e quattro: tripla e quadrupla, poi l'X-Wing. Da qui la griglia si guarda con le note complete.",
+      "audio": "course/audio/11-06/m3.mp3",
+      "durationMs": 7464,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 7194
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Settimane cinque e sei: gli altri disegni su una cifra, cioè Skyscraper, Kite, Empty Rectangle, e le ali, XY-Wing e XYZ-Wing.",
+      "audio": "course/audio/11-06/m4.mp3",
+      "durationMs": 10656,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10516
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Settimana sette: le colorazioni. Settimana otto: l'unicità, con prudenza, un tipo alla volta.",
+      "audio": "course/audio/11-06/m5.mp3",
+      "durationMs": 7104,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 7044
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Settimane nove e dieci: le catene semplici. Settimana undici: griglie difficili miste. Settimana dodici: ripasso e un esame con tre griglie di fila.",
+      "audio": "course/audio/11-06/m6.mp3",
+      "durationMs": 10224,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 10014
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ogni domenica scrivi tre righe: cosa ho imparato, dove sbaglio, cosa farò la settimana dopo. E se resti indietro, non saltare avanti: ripeti la settimana.",
+      "audio": "course/audio/11-06/m7.mp3",
+      "durationMs": 10464,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 10164
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quanto tempo al giorno prevede il piano?",
+      "choices": [
+        "quindici o venti minuti",
+        "cinque ore",
+        "un minuto"
+      ],
+      "correct": 0,
+      "why": "Poco ma ogni giorno, come nella lezione sulla costanza."
+    },
+    {
+      "q": "Se resti indietro, cosa fai?",
+      "choices": [
+        "abbandoni",
+        "salti avanti",
+        "ripeti la settimana"
+      ],
+      "correct": 2,
+      "why": "Il piano si adatta a te: l'ordine delle tecniche conta."
+    },
+    {
+      "q": "Cosa fai ogni domenica?",
+      "choices": [
+        "una gara di sei ore",
+        "niente",
+        "scrivi tre righe di bilancio"
+      ],
+      "correct": 2,
+      "why": "Il bilancio settimanale ti dice dove correggere."
+    }
+  ]
+}

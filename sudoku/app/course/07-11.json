@@ -1,0 +1,150 @@
+{
+  "id": "07-11",
+  "title": "Catene, pesci e ali: lo stesso disegno",
+  "grid": "400000198810060035503018004700821306630500081108000007300080412241000879987142003",
+  "steps": [
+    {
+      "text": "Riepiloghiamo il modulo con un confronto. Un X-Wing è un pesce: due righe, due colonne, una cifra. Ma guardalo come un ciclo.",
+      "audio": "course/audio/07-11/m1.mp3",
+      "durationMs": 9648,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 9378
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Partiamo dal cinque in riga uno, colonna sei. Nella riga uno il cinque ha solo due posti: riga uno, colonna sei e riga uno, colonna cinque. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-11/m2.mp3",
+      "durationMs": 14256,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14006
+        }
+      ],
+      "scene": [
+        "note r1c6: 3 5 7",
+        "colora candidato r1c6 5 blu",
+        "note r1c5: 3 5 7",
+        "colora candidato r1c5 5 arancio",
+        "link forte r1c6:5 - r1c5:5"
+      ]
+    },
+    {
+      "text": "Il cinque in riga otto, colonna cinque guarda il cinque in riga uno, colonna cinque nella colonna cinque: non possono essere veri insieme. Link debole.",
+      "audio": "course/audio/07-11/m3.mp3",
+      "durationMs": 10128,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9878
+        }
+      ],
+      "scene": [
+        "note r8c5: 3 5",
+        "colora candidato r8c5 5 blu",
+        "link debole r1c5:5 - r8c5:5"
+      ]
+    },
+    {
+      "text": "Nella riga otto il cinque ha solo due posti: riga otto, colonna cinque e riga otto, colonna sei. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-11/m4.mp3",
+      "durationMs": 10848,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10578
+        }
+      ],
+      "scene": [
+        "note r8c6: 3 5 6",
+        "colora candidato r8c6 5 arancio",
+        "link forte r8c5:5 - r8c6:5"
+      ]
+    },
+    {
+      "text": "Ora chiudiamo il cerchio. Il cinque in riga otto, colonna sei guarda il cinque in riga uno, colonna sei: ultimo link debole. Il ciclo alterna forte e debole senza eccezioni, e allora in ogni coppia unita da un link debole uno dei due è vero e l'altro è falso.",
+      "audio": "course/audio/07-11/m5.mp3",
+      "durationMs": 18504,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 18264
+        }
+      ],
+      "scene": [
+        "link debole r8c6:5 - r1c6:5"
+      ]
+    },
+    {
+      "text": "Guardiamo il link debole tra il cinque in riga otto, colonna sei e il cinque in riga uno, colonna sei. Uno dei due è vero per forza. Il cinque in riga sette, colonna sei li vede tutti e due: allora non può essere vero. Lo togliamo.",
+      "audio": "course/audio/07-11/m6.mp3",
+      "durationMs": 14664,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 14454
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r8c6 5 blu",
+        "colora candidato r1c6 5 blu",
+        "note r7c6: 5 6 7 9",
+        "togli r7c6: 5"
+      ]
+    },
+    {
+      "text": "Un pesce è un ciclo chiuso su una cifra, un'ala è una catena corta. Il linguaggio delle catene li contiene tutti. Per questo il modulo sulle catene è il punto di arrivo. Per l'esame di questo modulo ricorda: quando vedi una catena, chiediti sempre quali sono i link forti, quali i deboli e dove stanno gli estremi.",
+      "audio": "course/audio/07-11/m7.mp3",
+      "durationMs": 22176,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 21916
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Un X-Wing visto come ciclo ha quanti nodi?",
+      "choices": [
+        "sei",
+        "quattro",
+        "due"
+      ],
+      "correct": 1,
+      "why": "Quattro caselle: due righe per due colonne."
+    },
+    {
+      "q": "Un ciclo continuo di una sola cifra permette di eliminare...",
+      "choices": [
+        "la cifra dalle caselle che vedono i due nodi di un link debole",
+        "tutte le cifre di una casella",
+        "la cifra da tutta la griglia"
+      ],
+      "correct": 0,
+      "why": "Si usa il link debole: uno dei due nodi è vero."
+    },
+    {
+      "q": "Qual è l'idea comune a pesci, ali e catene?",
+      "choices": [
+        "provare a caso",
+        "link forti e deboli alternati",
+        "contare le caselle libere"
+      ],
+      "correct": 1,
+      "why": "Sono tutte catene di deduzione tra candidati."
+    }
+  ]
+}

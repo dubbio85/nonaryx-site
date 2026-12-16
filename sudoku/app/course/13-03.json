@@ -1,0 +1,116 @@
+{
+  "id": "13-03",
+  "title": "Simmetrie e griglie \"uguali",
+  "grid": "003600020009007800040010006506004008000509000400800905200080050005400300080006700",
+  "steps": [
+    {
+      "text": "Due griglie possono sembrare diverse e invece essere la stessa. Ci sono mosse che non cambiano le regole. Puoi scambiare due cifre fra loro, per esempio tutti gli uno diventano cinque e tutti i cinque diventano uno. Puoi scambiare due righe dentro la stessa fascia di tre. Puoi scambiare due fasce intere. Lo stesso per le colonne. E puoi ribaltare la griglia, cambiando righe con colonne.",
+      "audio": "course/audio/13-03/m1.mp3",
+      "durationMs": 26496,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 26326
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Ho provato queste mosse su un Sudoku vero, in modo casuale. La griglia che esce sembra tutta nuova. Ma ha ancora una sola soluzione, ed è la vecchia soluzione, trasformata allo stesso modo. Il programma lo conferma. Se unisci tutte queste mosse, sono più di mille miliardi di modi diversi di cambiare aspetto.",
+      "audio": "course/audio/13-03/m2.mp3",
+      "durationMs": 20928,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 20708
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Un'altra simmetria riguarda i numeri dati. Guarda questa griglia. Ha un tre in riga uno, colonna tre.",
+      "audio": "course/audio/13-03/m3.mp3",
+      "durationMs": 8616,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 8416
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c3"
+      ]
+    },
+    {
+      "text": "Dalla parte opposta, ruotando la griglia di mezzo giro, c'è la cella riga nove, colonna sette. Anche lei ha un numero dato.",
+      "audio": "course/audio/13-03/m4.mp3",
+      "durationMs": 8688,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 8478
+        }
+      ],
+      "scene": [
+        "evidenzia cella r9c7"
+      ]
+    },
+    {
+      "text": "Succede così per tutte le caselle: se una è piena, anche la sua opposta lo è. I numeri possono essere diversi, ma la posizione è simmetrica. Chi costruisce i Sudoku spesso sceglie questo disegno perché è bello da vedere. La griglia ha ventotto numeri e una sola soluzione: controllato.",
+      "audio": "course/audio/13-03/m5.mp3",
+      "durationMs": 19248,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 19058
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Nel gioco userai un rimescolatore di griglie: serve per allenarti con una griglia che hai già risolto, ma cambiata in modo che tu non la riconosca. Se la risolvi più in fretta, è migliorata la tua tecnica, non la memoria.",
+      "audio": "course/audio/13-03/m6.mp3",
+      "durationMs": 13824,
+      "markers": [],
+      "scene": []
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quale di queste mosse conserva le regole del Sudoku?",
+      "choices": [
+        "cancellare una riga",
+        "spostare un solo numero a caso",
+        "scambiare due cifre in tutta la griglia"
+      ],
+      "correct": 2,
+      "why": "Scambiare due cifre dappertutto non cambia nulla delle regole, e la soluzione si trasforma allo stesso modo."
+    },
+    {
+      "q": "Cosa vuol dire che lo schema dei numeri dati è simmetrico per mezzo giro?",
+      "choices": [
+        "la griglia è uguale riga per riga",
+        "se una casella ha un numero dato, anche la sua opposta lo ha",
+        "tutti i numeri sono uguali"
+      ],
+      "correct": 1,
+      "why": "Si parla solo della posizione dei numeri dati, non delle cifre."
+    },
+    {
+      "q": "Trasformata con scambi di righe, colonne e cifre, una griglia a soluzione unica cosa diventa?",
+      "choices": [
+        "ancora a soluzione unica, con soluzione trasformata",
+        "una griglia senza soluzione",
+        "una griglia con molte soluzioni"
+      ],
+      "correct": 0,
+      "why": "Le mosse conservano le regole, quindi anche l'unicità."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "07-01",
+  "title": "Che cos'è una catena",
+  "grid": "000134080085267403004895700008652100560371804000948000200409650000506300856723941",
+  "steps": [
+    {
+      "text": "Una catena è un modo di ragionare: parti da un'ipotesi e vedi cosa ne segue, un passo alla volta. Ogni passo è un legame tra due candidati, cioè due numeri che una casella può ancora contenere. I legami sono di due tipi.",
+      "audio": "course/audio/07-01/m1.mp3",
+      "durationMs": 15048,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 14848
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Un link debole dice: questi due non possono essere veri insieme, perché si vedono. Un link forte dice di più: almeno uno dei due è vero, perché non c'è un terzo posto. Una catena alterna forte e debole.",
+      "audio": "course/audio/07-01/m2.mp3",
+      "durationMs": 11976,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 11826
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Guarda questa griglia, a metà partita, con il due. Partiamo dal due in riga uno, colonna sette. Nella colonna sette il due ha solo due posti: riga uno, colonna sette e riga sei, colonna sette. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-01/m3.mp3",
+      "durationMs": 21288,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 21078
+        }
+      ],
+      "scene": [
+        "note r1c7: 2 5",
+        "colora candidato r1c7 2 blu",
+        "note r6c7: 2 5",
+        "colora candidato r6c7 2 arancio",
+        "link forte r1c7:2 - r6c7:2"
+      ]
+    },
+    {
+      "text": "Il due in riga cinque, colonna otto guarda il due in riga sei, colonna sette nel riquadro sei: non possono essere veri insieme. Link debole.",
+      "audio": "course/audio/07-01/m4.mp3",
+      "durationMs": 9648,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 9428
+        }
+      ],
+      "scene": [
+        "note r5c8: 2 9",
+        "colora candidato r5c8 2 blu",
+        "link debole r6c7:2 - r5c8:2"
+      ]
+    },
+    {
+      "text": "Nella riga cinque il due ha solo due posti: riga cinque, colonna otto e riga cinque, colonna tre. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-01/m5.mp3",
+      "durationMs": 11136,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10916
+        }
+      ],
+      "scene": [
+        "note r5c3: 2 9",
+        "colora candidato r5c3 2 arancio",
+        "link forte r5c8:2 - r5c3:2"
+      ]
+    },
+    {
+      "text": "Riassumiamo. Il primo estremo, il due in riga uno, colonna sette, e l'ultimo, il due in riga cinque, colonna tre, sono uniti da una catena che parte e finisce con un link forte: almeno uno dei due è vero. Un candidato che non può convivere con nessuno dei due è falso. Togliamo il due in riga uno, colonna tre.",
+      "audio": "course/audio/07-01/m6.mp3",
+      "durationMs": 22008,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 21808
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r1c7 2 blu",
+        "colora candidato r5c3 2 blu",
+        "note r1c3: 2 7 9",
+        "togli r1c3: 2"
+      ]
+    },
+    {
+      "text": "Hai visto la forma di ogni catena: forte, debole, forte. Quando il primo e l'ultimo anello sono uniti così, uno dei due estremi è sicuramente vero, e questo basta per eliminare. Nelle prossime lezioni la catena diventa più lunga, ma il ragionamento resta questo.",
+      "audio": "course/audio/07-01/m7.mp3",
+      "durationMs": 17208,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 16958
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cosa dice un link forte tra due candidati?",
+      "choices": [
+        "sono veri tutti e due",
+        "almeno uno dei due è vero",
+        "nessuno dei due è vero"
+      ],
+      "correct": 1,
+      "why": "Il link forte vale quando non c'è un terzo posto: se uno è falso, l'altro è vero."
+    },
+    {
+      "q": "Che cosa dice un link debole?",
+      "choices": [
+        "i due candidati non possono essere veri insieme",
+        "uno dei due è sicuramente vero",
+        "i due candidati sono uguali"
+      ],
+      "correct": 0,
+      "why": "Due candidati che si vedono non possono stare insieme, ma potrebbero essere falsi tutti e due."
+    },
+    {
+      "q": "Una catena parte e finisce con un link forte. Cosa sai degli estremi?",
+      "choices": [
+        "sono sempre uguali",
+        "sono tutti e due falsi",
+        "almeno uno dei due è vero"
+      ],
+      "correct": 2,
+      "why": "I link debole e forte si alternano: se il primo estremo è falso, la catena fa diventare vero l'ultimo."
+    }
+  ]
+}

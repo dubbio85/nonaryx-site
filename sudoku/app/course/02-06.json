@@ -1,0 +1,150 @@
+{
+  "id": "02-06",
+  "title": "Aggiornare le note dopo ogni mossa",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Le note sono giuste solo se le tieni aggiornate. Ogni volta che scrivi un numero, devi togliere quel numero dalle note delle caselle che lo vedono. Vediamolo con un esempio.",
+      "audio": "course/audio/02-06/m1.mp3",
+      "durationMs": 11664,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 11454
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "note r5c2: 2 5",
+        "note r5c3: 2 5 6 9",
+        "note r5c7: 5 7 9",
+        "note r5c8: 2 5 9",
+        "note r4c4: 5 7 9",
+        "note r6c4: 5 9",
+        "note r7c5: 3 5"
+      ]
+    },
+    {
+      "text": "Scriviamo il cinque nella casella centrale.",
+      "audio": "course/audio/02-06/m2.mp3",
+      "durationMs": 3096,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 2876
+        }
+      ],
+      "scene": [
+        "scrivi r5c5=5"
+      ]
+    },
+    {
+      "text": "Primo giro: la riga. Il cinque sparisce dalle note della riga cinque.",
+      "audio": "course/audio/02-06/m3.mp3",
+      "durationMs": 6144,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 5654
+        }
+      ],
+      "scene": [
+        "togli r5c2: 5",
+        "togli r5c3: 5",
+        "togli r5c7: 5",
+        "togli r5c8: 5"
+      ]
+    },
+    {
+      "text": "Secondo giro: il riquadro. Il cinque sparisce da riga quattro, colonna quattro, e da riga sei, colonna quattro.",
+      "audio": "course/audio/02-06/m4.mp3",
+      "durationMs": 8256,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 7936
+        }
+      ],
+      "scene": [
+        "togli r4c4: 5",
+        "togli r6c4: 5"
+      ]
+    },
+    {
+      "text": "Terzo giro: la colonna. Il cinque sparisce da riga sette, colonna cinque.",
+      "audio": "course/audio/02-06/m5.mp3",
+      "durationMs": 5376,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 5126
+        }
+      ],
+      "scene": [
+        "togli r7c5: 5"
+      ]
+    },
+    {
+      "text": "Riga, riquadro, colonna. Sempre in quest'ordine, così non ne dimentichi una. E guarda che cosa è successo. Tre caselle sono rimaste con un solo candidato: due, nove e tre.",
+      "audio": "course/audio/02-06/m6.mp3",
+      "durationMs": 13128,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 12908
+        }
+      ],
+      "scene": [
+        "colora r5c2 verde",
+        "colora r6c4 verde",
+        "colora r7c5 verde"
+      ]
+    },
+    {
+      "text": "Una mossa ne ha regalate tre. È questo il motivo per cui aggiornare conviene.",
+      "audio": "course/audio/02-06/m7.mp3",
+      "durationMs": 5256,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 5006
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Hai scritto un numero. Cosa fai alle note?",
+      "choices": [
+        "togli quel numero da riga, colonna e riquadro",
+        "le cancelli tutte",
+        "niente"
+      ],
+      "correct": 0,
+      "why": "Quel numero non può più comparire nelle caselle che lo vedono."
+    },
+    {
+      "q": "In che ordine conviene aggiornare?",
+      "choices": [
+        "a caso",
+        "riga, riquadro, colonna, sempre lo stesso",
+        "solo la riga"
+      ],
+      "correct": 1,
+      "why": "Un ordine fisso evita dimenticanze."
+    },
+    {
+      "q": "Dopo l'aggiornamento una casella ha un solo candidato. Cosa significa?",
+      "choices": [
+        "è un singolo nudo: puoi scriverlo",
+        "serve ricominciare",
+        "è un errore"
+      ],
+      "correct": 0,
+      "why": "Un solo candidato rimasto vuol dire numero certo."
+    }
+  ]
+}

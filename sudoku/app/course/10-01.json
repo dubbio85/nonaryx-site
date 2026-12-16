@@ -1,0 +1,126 @@
+{
+  "id": "10-01",
+  "title": "Prepararsi e non farsi prendere dal panico",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "I campioni di velocità non iniziano scrivendo. Iniziano guardando, per qualche secondo, con due domande: che tipo di griglia è, e l'ho già vista? Una griglia classica è sempre la stessa regola, ma riconoscerla ti dice dove cercare.",
+      "audio": "course/audio/10-01/m1.mp3",
+      "durationMs": 14544,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 14304
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Poi si contano i numeri dati. Qui sono trenta. E si guarda quali cifre ci sono più volte. Il sei e l'otto compaiono cinque volte. Sono le cifre più utili da cercare per prime: ogni copia scarta righe, colonne e riquadri.",
+      "audio": "course/audio/10-01/m2.mp3",
+      "durationMs": 17376,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 17136
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 6",
+        "evidenzia cifra 8"
+      ]
+    },
+    {
+      "text": "Il due e il quattro compaiono solo due volte. Non sono il posto da cui partire.",
+      "audio": "course/audio/10-01/m3.mp3",
+      "durationMs": 6816,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 6576
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cifra 2",
+        "evidenzia cifra 4"
+      ]
+    },
+    {
+      "text": "Ora la parte più importante. Prima o poi arriva un momento in cui non vedi la mossa successiva. È normale. Non vuol dire che non c'è: vuol dire che non l'hai ancora trovata.",
+      "audio": "course/audio/10-01/m4.mp3",
+      "durationMs": 9144,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 9054
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "In quel momento la tentazione è scrivere: riempire tutte le note, ricopiare tutti i candidati. Sembra lavoro, ma scrivere non è progredire. Si progredisce quando scrivi un numero nuovo o una nota che ti avvicina a un numero.",
+      "audio": "course/audio/10-01/m5.mp3",
+      "durationMs": 14496,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 14276
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Allora, quando sei fermo, cambia modo di guardare. Prendi una cifra che non hai ancora guardato, oppure un'altra fascia di righe o colonne. Non fermarti a ripetere lo stesso sguardo.",
+      "audio": "course/audio/10-01/m6.mp3",
+      "durationMs": 12504,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 12304
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Da quali cifre conviene partire in questa griglia?",
+      "choices": [
+        "da quelle in ordine crescente",
+        "da quelle che compaiono meno volte",
+        "da quelle che compaiono più volte, come il sei e l'otto"
+      ],
+      "correct": 2,
+      "why": "Le copie già scritte scartano più righe, colonne e riquadri: il sei e l'otto compaiono cinque volte."
+    },
+    {
+      "q": "Non vedi la mossa successiva. Cosa fai?",
+      "choices": [
+        "cambi modo di guardare: un'altra cifra o un'altra fascia",
+        "ricominci la griglia",
+        "riempi subito tutte le note"
+      ],
+      "correct": 0,
+      "why": "Scrivere non è progredire: cambiare sguardo è più utile che ripetere lo stesso."
+    },
+    {
+      "q": "Perché chiedersi \"ho già visto questo tipo di griglia?\"",
+      "choices": [
+        "perché dice dove cercare e quali scorciatoie usare",
+        "perché la griglia cambia le regole",
+        "per non guardare le cifre date"
+      ],
+      "correct": 0,
+      "why": "Riconoscere il tipo orienta la ricerca fin dall'inizio."
+    }
+  ]
+}

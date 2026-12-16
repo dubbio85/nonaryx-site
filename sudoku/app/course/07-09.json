@@ -1,0 +1,200 @@
+{
+  "id": "07-09",
+  "title": "Catene lunghe: quando conviene smettere",
+  "grid": "000000467039074851047508329000420000806001042492007100000742010060000274724000503",
+  "steps": [
+    {
+      "text": "Le catene lunghe esistono, ma costano. Ogni anello in più è un'occasione per sbagliare, e il tempo che passi a controllarla è tempo perso. Qui la più corta che elimina questa cifra ha otto nodi. Proviamo a seguirla in modo rapido.",
+      "audio": "course/audio/07-09/m1.mp3",
+      "durationMs": 15408,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 15188
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Parto dal sei in riga sette, colonna nove. Casella riga sette, colonna nove: il sei oppure l'otto. Forte.",
+      "audio": "course/audio/07-09/m2.mp3",
+      "durationMs": 9144,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 8894
+        }
+      ],
+      "scene": [
+        "note r7c9: 6 8",
+        "colora candidato r7c9 6 blu",
+        "note r7c9: 6 8",
+        "colora candidato r7c9 8 arancio",
+        "evidenzia cella r7c9"
+      ]
+    },
+    {
+      "text": "L'otto in riga sette, colonna due vede l'otto in riga sette, colonna nove. Debole.",
+      "audio": "course/audio/07-09/m3.mp3",
+      "durationMs": 6504,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 6234
+        }
+      ],
+      "scene": [
+        "note r7c2: 5 8",
+        "colora candidato r7c2 8 blu",
+        "link debole r7c9:8 - r7c2:8"
+      ]
+    },
+    {
+      "text": "Casella riga sette, colonna due: l'otto oppure il cinque. Forte.",
+      "audio": "course/audio/07-09/m4.mp3",
+      "durationMs": 5808,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 5588
+        }
+      ],
+      "scene": [
+        "note r7c2: 5 8",
+        "colora candidato r7c2 5 arancio",
+        "evidenzia cella r7c2"
+      ]
+    },
+    {
+      "text": "Il cinque in riga cinque, colonna due vede il cinque in riga sette, colonna due. Debole.",
+      "audio": "course/audio/07-09/m5.mp3",
+      "durationMs": 6888,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 6638
+        }
+      ],
+      "scene": [
+        "note r5c2: 5 7",
+        "colora candidato r5c2 5 blu",
+        "link debole r7c2:5 - r5c2:5"
+      ]
+    },
+    {
+      "text": "Nella riga cinque il cinque sta solo in riga cinque, colonna due o in riga cinque, colonna cinque. Forte.",
+      "audio": "course/audio/07-09/m6.mp3",
+      "durationMs": 8256,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 7816
+        }
+      ],
+      "scene": [
+        "note r5c5: 3 5 9",
+        "colora candidato r5c5 5 arancio",
+        "link forte r5c2:5 - r5c5:5"
+      ]
+    },
+    {
+      "text": "Il cinque in riga sei, colonna cinque vede il cinque in riga cinque, colonna cinque. Debole.",
+      "audio": "course/audio/07-09/m7.mp3",
+      "durationMs": 8736,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 8496
+        }
+      ],
+      "scene": [
+        "note r6c5: 3 5 6 8",
+        "colora candidato r6c5 5 blu",
+        "link debole r5c5:5 - r6c5:5"
+      ]
+    },
+    {
+      "text": "Nella riga sei il cinque sta solo in riga sei, colonna cinque o in riga sei, colonna nove. Forte.",
+      "audio": "course/audio/07-09/m8.mp3",
+      "durationMs": 7056,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 6806
+        }
+      ],
+      "scene": [
+        "note r6c9: 5 6 8",
+        "colora candidato r6c9 5 arancio",
+        "link forte r6c5:5 - r6c9:5"
+      ]
+    },
+    {
+      "text": "Riassumiamo. Il primo estremo, il sei in riga sette, colonna nove, e l'ultimo, il cinque in riga sei, colonna nove, sono uniti da una catena che parte e finisce con un link forte: almeno uno dei due è vero. Un candidato che non può convivere con nessuno dei due è falso. Togliamo il sei in riga sei, colonna nove.",
+      "audio": "course/audio/07-09/m9.mp3",
+      "durationMs": 23304,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 22854
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r7c9 6 blu",
+        "colora candidato r6c9 5 blu",
+        "note r6c9: 5 6 8",
+        "togli r6c9: 6"
+      ]
+    },
+    {
+      "text": "Regola pratica: se dopo cinque o sei nodi non vedi l'eliminazione, cambia punto di partenza. Una catena lunga è una soluzione di ripiego, quando le altre tecniche sono finite.",
+      "audio": "course/audio/07-09/m10.mp3",
+      "durationMs": 11544,
+      "markers": [
+        {
+          "mark": "m10",
+          "atMs": 11364
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Perché conviene fermarsi con le catene molto lunghe?",
+      "choices": [
+        "sono sempre sbagliate",
+        "non esistono",
+        "aumentano gli errori e il tempo di controllo"
+      ],
+      "correct": 2,
+      "why": "Una catena lunga può essere giusta, ma costa molto."
+    },
+    {
+      "q": "Quando conviene cercare una catena lunga?",
+      "choices": [
+        "all'inizio di ogni partita",
+        "mai",
+        "quando le altre tecniche sono esaurite"
+      ],
+      "correct": 2,
+      "why": "È una risorsa per i momenti in cui tutto il resto non basta."
+    },
+    {
+      "q": "Se dopo cinque o sei nodi non vedi nulla, cosa fai?",
+      "choices": [
+        "continui senza limite",
+        "cambi punto di partenza",
+        "scrivi un numero a caso"
+      ],
+      "correct": 1,
+      "why": "Meglio ripartire che inseguire una catena infinita."
+    }
+  ]
+}

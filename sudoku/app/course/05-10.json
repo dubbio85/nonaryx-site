@@ -1,0 +1,146 @@
+{
+  "id": "05-10",
+  "title": "Scegliere tra ali e colori: quale prima",
+  "grid": "432076105517200640869415327274159836358764912691382574746501200125040760983627451",
+  "steps": [
+    {
+      "text": "In una griglia vera spesso si possono usare più tecniche. Quale scegliere? La regola è semplice: prima quella che costa meno fatica agli occhi. Guarda questa griglia.",
+      "audio": "course/audio/05-10/m1.mp3",
+      "durationMs": 10608,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 10558
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Primo: un Y-Wing. Il perno è riga sette, colonna cinque, le ali sono riga otto, colonna sei e riga sette, colonna otto. Elimina l'otto dalla cella riga otto, colonna nove. Tre celle da guardare, niente colori.",
+      "audio": "course/audio/05-10/m2.mp3",
+      "durationMs": 16656,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 16446
+        }
+      ],
+      "scene": [
+        "colora r7c5 giallo",
+        "colora r8c6 blu",
+        "colora r7c8 verde",
+        "togli r8c9: 8"
+      ]
+    },
+    {
+      "text": "Ma non è l'unica strada. Con la colorazione sull'otto si arriva alla stessa cella, riga otto, colonna nove, ma bisogna disegnare una catena di link forti e dare i colori.",
+      "audio": "course/audio/05-10/m3.mp3",
+      "durationMs": 11208,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 10778
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r1c4 8 verde",
+        "colora candidato r8c6 8 verde",
+        "colora candidato r2c9 8 verde",
+        "colora candidato r7c8 8 verde",
+        "colora candidato r8c4 8 rosso",
+        "colora candidato r2c6 8 rosso",
+        "colora candidato r1c8 8 rosso",
+        "colora candidato r7c9 8 rosso",
+        "link forte r1c4:8 - r1c8:8",
+        "link forte r2c6:8 - r2c9:8",
+        "link forte r7c8:8 - r7c9:8",
+        "link forte r1c4:8 - r8c4:8",
+        "link forte r2c6:8 - r8c6:8",
+        "link forte r1c8:8 - r7c8:8",
+        "link forte r1c4:8 - r2c6:8",
+        "link forte r1c8:8 - r2c9:8",
+        "link forte r8c4:8 - r8c6:8"
+      ]
+    },
+    {
+      "text": "Un'altra mossa è il W-Wing con le celle riga uno, colonna quattro e riga sette, colonna otto: toglie l'otto da riga uno, colonna otto.",
+      "audio": "course/audio/05-10/m4.mp3",
+      "durationMs": 11424,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11044
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r1c4 giallo",
+        "colora r7c8 giallo",
+        "togli r1c8: 8"
+      ]
+    },
+    {
+      "text": "Come scegliere? Primo, le ali brevi: Y-Wing e XYZ-Wing, perché hanno solo tre celle. Secondo, il W-Wing e i Remote Pairs. Terzo, la colorazione semplice. Per ultima la Medusa, che richiede più lavoro.",
+      "audio": "course/audio/05-10/m5.mp3",
+      "durationMs": 17088,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 16858
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Se una tecnica semplice fa progredire, usala e poi ricomincia la scansione dei singoli: spesso si sblocca tutto. Le tecniche pesanti si tengono per quando le semplici sono finite.",
+      "audio": "course/audio/05-10/m6.mp3",
+      "durationMs": 11184,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 10944
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quale tecnica si prova per prima?",
+      "choices": [
+        "la Medusa",
+        "la più difficile",
+        "la più semplice da vedere, come il Y-Wing"
+      ],
+      "correct": 2,
+      "why": "Meno celle e meno colori da seguire: meno fatica e meno errori."
+    },
+    {
+      "q": "Si può arrivare alla stessa eliminazione con due tecniche?",
+      "choices": [
+        "solo con i singoli",
+        "mai",
+        "sì, spesso"
+      ],
+      "correct": 2,
+      "why": "In questa griglia il Y-Wing e la colorazione tolgono lo stesso candidato."
+    },
+    {
+      "q": "Dopo un'eliminazione cosa si fa?",
+      "choices": [
+        "si cambia griglia",
+        "si ricomincia con i singoli",
+        "si smette"
+      ],
+      "correct": 1,
+      "why": "Dopo ogni mossa nuovi singoli possono comparire: si riguarda la griglia."
+    }
+  ]
+}

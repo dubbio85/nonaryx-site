@@ -1,0 +1,127 @@
+{
+  "id": "02-08",
+  "title": "Sudoku medio — quando la scansione non basta più",
+  "grid": "060090201084001905009000706600013800000000100500400603030946510000372460006185390",
+  "steps": [
+    {
+      "text": "In un Sudoku medio la scansione ti porta avanti, poi si ferma. Qui l'abbiamo già fatta: dieci mosse. Questa è la griglia a quel punto.",
+      "audio": "course/audio/02-08/m1.mp3",
+      "durationMs": 8736,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8506
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Controlliamo con calma. Cifra per cifra, riquadro per riquadro, non c'è più nessun singolo nascosto. Un numero con un solo posto non c'è.",
+      "audio": "course/audio/02-08/m2.mp3",
+      "durationMs": 11016,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10826
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Segnale importante: hai fatto un giro intero senza trovare niente. Non insistere. Scrivi le note.",
+      "audio": "course/audio/02-08/m3.mp3",
+      "durationMs": 7128,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 7118
+        }
+      ],
+      "scene": [
+        "evidenzia riga 2",
+        "evidenzia colonna 8",
+        "evidenzia riquadro 3"
+      ]
+    },
+    {
+      "text": "Prendiamo la casella riga due, colonna otto. Nella sua riga ci sono uno, quattro, cinque, otto e nove. Nella colonna ci sono uno, sei e nove. Nel riquadro, uno, due, cinque, sei, sette e nove.",
+      "audio": "course/audio/02-08/m4.mp3",
+      "durationMs": 16776,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 16566
+        }
+      ],
+      "scene": [
+        "evidenzia cella r2c8"
+      ]
+    },
+    {
+      "text": "Mettendo tutto insieme mancano solo il tre. Un solo candidato: singolo nudo.",
+      "audio": "course/audio/02-08/m5.mp3",
+      "durationMs": 5424,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 4994
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r2c8: 3",
+        "scrivi r2c8=3"
+      ]
+    },
+    {
+      "text": "Ecco perché la scansione non bastava: questo tre non era un singolo nascosto. Per vederlo servivano le note.",
+      "audio": "course/audio/02-08/m6.mp3",
+      "durationMs": 7584,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 7214
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa fai quando un giro intero di scansione non trova nulla?",
+      "choices": [
+        "ricominci da zero",
+        "scrivi le note",
+        "scrivi a caso"
+      ],
+      "correct": 1,
+      "why": "Le note mostrano mosse come il singolo nudo, che la scansione non vede."
+    },
+    {
+      "q": "Nella casella riga due, colonna otto, quale numero va?",
+      "choices": [
+        "tre",
+        "sette",
+        "due"
+      ],
+      "correct": 0,
+      "why": "Gli altri numeri sono già nella riga, nella colonna o nel riquadro."
+    },
+    {
+      "q": "Come si chiama una casella con un solo candidato?",
+      "choices": [
+        "singolo nudo",
+        "ultima cella",
+        "singolo nascosto"
+      ],
+      "correct": 0,
+      "why": "Il singolo nudo guarda la casella, non il numero."
+    }
+  ]
+}

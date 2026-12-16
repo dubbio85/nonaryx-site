@@ -1,0 +1,168 @@
+{
+  "id": "01-03",
+  "title": "Guardare con gli occhi — la scansione di una cifra",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Ora facciamo la prima vera mossa. Scegliamo un numero e cerchiamo dove può andare. Prendiamo il cinque.",
+      "audio": "course/audio/01-03/m1.mp3",
+      "durationMs": 6768,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 6518
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 5"
+      ]
+    },
+    {
+      "text": "In questa griglia il cinque compare già tre volte. Uno è in alto a sinistra, uno è nella riga due, e uno è nell'ultima colonna, in basso.",
+      "audio": "course/audio/01-03/m2.mp3",
+      "durationMs": 9864,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 9644
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c1",
+        "evidenzia cella r2c6",
+        "evidenzia cella r8c9"
+      ]
+    },
+    {
+      "text": "Guardiamo il riquadro in alto a destra, il tre. Il cinque manca. Dove può andare?",
+      "audio": "course/audio/01-03/m3.mp3",
+      "durationMs": 7464,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 7284
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 3"
+      ]
+    },
+    {
+      "text": "Il cinque della riga uno cancella tutta la riga uno.",
+      "audio": "course/audio/01-03/m4.mp3",
+      "durationMs": 4176,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 3906
+        }
+      ],
+      "scene": [
+        "barra riga 1 nel riquadro 3"
+      ]
+    },
+    {
+      "text": "Il cinque della riga due cancella la riga due.",
+      "audio": "course/audio/01-03/m5.mp3",
+      "durationMs": 3456,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 3176
+        }
+      ],
+      "scene": [
+        "barra riga 2 nel riquadro 3"
+      ]
+    },
+    {
+      "text": "E il cinque dell'ultima colonna cancella la colonna nove.",
+      "audio": "course/audio/01-03/m6.mp3",
+      "durationMs": 3408,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 3328
+        }
+      ],
+      "scene": [
+        "barra colonna 9 nel riquadro 3"
+      ]
+    },
+    {
+      "text": "Nella riga tre, la casella al centro è già occupata da un sei. Ne resta una sola libera: riga tre, colonna sette.",
+      "audio": "course/audio/01-03/m7.mp3",
+      "durationMs": 8904,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 8514
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c7"
+      ]
+    },
+    {
+      "text": "Il cinque può andare solo lì. Allora ce lo scriviamo.",
+      "audio": "course/audio/01-03/m8.mp3",
+      "durationMs": 5256,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 4346
+        }
+      ],
+      "scene": [
+        "scrivi r3c7=5"
+      ]
+    },
+    {
+      "text": "Questa si chiama scansione. Prendi un numero, guarda dove ci sono già altri numeri uguali, e scarta le righe e le colonne. Quando in un riquadro resta una sola casella libera, hai trovato la mossa.",
+      "audio": "course/audio/01-03/m9.mp3",
+      "durationMs": 13344,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 13094
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Perché il cinque va in riga tre, colonna sette?",
+      "choices": [
+        "per caso",
+        "perché è il numero più grande",
+        "è l'unica casella libera del riquadro dove il cinque può stare"
+      ],
+      "correct": 2,
+      "why": "Gli altri cinque cancellano righe e colonne: resta una sola casella."
+    },
+    {
+      "q": "Cosa cancella un cinque già scritto in una riga?",
+      "choices": [
+        "tutta quella riga per il cinque",
+        "niente",
+        "tutta la griglia"
+      ],
+      "correct": 0,
+      "why": "Il cinque non può comparire due volte nella stessa riga."
+    },
+    {
+      "q": "Se in un riquadro restano due caselle possibili per il cinque, cosa fai?",
+      "choices": [
+        "cancelli il riquadro",
+        "non scrivi niente e cerchi un altro indizio",
+        "lo scrivi in una a caso"
+      ],
+      "correct": 1,
+      "why": "Con due possibilità non c'è ancora una certezza: si passa ad altro."
+    }
+  ]
+}

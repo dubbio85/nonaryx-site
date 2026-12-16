@@ -1,0 +1,160 @@
+{
+  "id": "04-11",
+  "title": "Swordfish e Jellyfish con pinna",
+  "grid": "036029748790608123208073695000286079620791804879005261357912486962804017481067902",
+  "steps": [
+    {
+      "text": "La pinna funziona anche con tre righe, nello Swordfish. Guardiamo il cinque.",
+      "audio": "course/audio/04-11/m1.mp3",
+      "durationMs": 6528,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 5948
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 5"
+      ]
+    },
+    {
+      "text": "Riga uno: il cinque ha due posti, colonna uno e colonna quattro.",
+      "audio": "course/audio/04-11/m2.mp3",
+      "durationMs": 4776,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 4526
+        }
+      ],
+      "scene": [
+        "evidenzia riga 1",
+        "colora candidato r1c1 5 verde",
+        "colora candidato r1c4 5 verde"
+      ]
+    },
+    {
+      "text": "Riga nove: colonna quattro e colonna otto.",
+      "audio": "course/audio/04-11/m3.mp3",
+      "durationMs": 3456,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 3176
+        }
+      ],
+      "scene": [
+        "evidenzia riga 9",
+        "colora candidato r9c4 5 verde",
+        "colora candidato r9c8 5 verde"
+      ]
+    },
+    {
+      "text": "Riga cinque: colonna otto, e anche colonna tre. Quest'ultima è la pinna, fuori dalle tre colonne uno, quattro e otto.",
+      "audio": "course/audio/04-11/m4.mp3",
+      "durationMs": 9528,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 9128
+        }
+      ],
+      "scene": [
+        "evidenzia riga 5",
+        "colora candidato r5c8 5 verde",
+        "colora candidato r5c3 5 arancio"
+      ]
+    },
+    {
+      "text": "Senza la pinna sarebbe uno Swordfish perfetto: tre righe, tre colonne. Con la pinna, la pinna fa le veci della colonna uno.",
+      "audio": "course/audio/04-11/m5.mp3",
+      "durationMs": 8904,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 8684
+        }
+      ],
+      "scene": [
+        "schema swordfish"
+      ]
+    },
+    {
+      "text": "Ragiona. Se la pinna è cinque, sta nel riquadro quattro, e il cinque non può stare nel riquadro quattro in riga quattro, colonna uno. Se non lo è, vale lo Swordfish, e la colonna uno ha già il suo cinque.",
+      "audio": "course/audio/04-11/m6.mp3",
+      "durationMs": 13488,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 13248
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 4",
+        "evidenzia colonna 1"
+      ]
+    },
+    {
+      "text": "Riga quattro, colonna uno: via il cinque.",
+      "audio": "course/audio/04-11/m7.mp3",
+      "durationMs": 3816,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 3566
+        }
+      ],
+      "scene": [
+        "note r4c1: 1 5",
+        "togli r4c1: 5"
+      ]
+    },
+    {
+      "text": "Il Jellyfish con pinna è identico con quattro righe e quattro colonne. Sempre la stessa regola: si toglie solo nelle caselle che vedono la pinna e stanno nelle colonne di copertura.",
+      "audio": "course/audio/04-11/m8.mp3",
+      "durationMs": 13608,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 13438
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa fa la pinna in uno Swordfish?",
+      "choices": [
+        "è un candidato in più, fuori dalle colonne di copertura, nello stesso riquadro dei candidati da togliere",
+        "è un angolo",
+        "è un numero scritto"
+      ],
+      "correct": 0,
+      "why": "La pinna è l'eccezione che limita dove si toglie."
+    },
+    {
+      "q": "Dove si toglie il cinque?",
+      "choices": [
+        "in tutta la colonna",
+        "nelle caselle di una colonna di copertura che vedono la pinna",
+        "sulla pinna"
+      ],
+      "correct": 1,
+      "why": "Solo le caselle che vedono la pinna."
+    },
+    {
+      "q": "Il Jellyfish con pinna cambia la regola?",
+      "choices": [
+        "no, ha solo quattro righe e quattro colonne",
+        "è identico allo Swordfish",
+        "sì, è un'altra tecnica"
+      ],
+      "correct": 0,
+      "why": "Cambia solo la dimensione."
+    }
+  ]
+}

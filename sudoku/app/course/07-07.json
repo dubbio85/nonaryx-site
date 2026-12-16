@@ -1,0 +1,182 @@
+{
+  "id": "07-07",
+  "title": "Leggere e verificare una catena",
+  "grid": "908020000400000120210500600730000812002000000009208374320050000006009230090732000",
+  "steps": [
+    {
+      "text": "Una catena non va creduta: va controllata. Prima si legge, nodo per nodo. Poi si prova a rovesciarla. Prendiamo questa catena e leggiamola con attenzione.",
+      "audio": "course/audio/07-07/m1.mp3",
+      "durationMs": 10896,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 10796
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Partiamo dall'otto in riga otto, colonna due. Nella colonna due l'otto ha solo due posti: riga otto, colonna due e riga cinque, colonna due. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-07/m2.mp3",
+      "durationMs": 15576,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 15306
+        }
+      ],
+      "scene": [
+        "note r8c2: 4 5 7 8",
+        "colora candidato r8c2 8 blu",
+        "note r5c2: 4 5 6 8",
+        "colora candidato r5c2 8 arancio",
+        "link forte r8c2:8 - r5c2:8"
+      ]
+    },
+    {
+      "text": "Nella stessa casella, riga cinque, colonna due, non possono stare insieme l'otto e il quattro. Se è vero l'otto, il quattro è falso. Link debole.",
+      "audio": "course/audio/07-07/m3.mp3",
+      "durationMs": 10128,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9938
+        }
+      ],
+      "scene": [
+        "note r5c2: 4 5 6 8",
+        "colora candidato r5c2 4 blu",
+        "evidenzia cella r5c2"
+      ]
+    },
+    {
+      "text": "Nella colonna due il quattro ha solo due posti: riga cinque, colonna due e riga otto, colonna due. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-07/m4.mp3",
+      "durationMs": 11448,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 11178
+        }
+      ],
+      "scene": [
+        "note r8c2: 4 5 7 8",
+        "colora candidato r8c2 4 arancio",
+        "link forte r5c2:4 - r8c2:4"
+      ]
+    },
+    {
+      "text": "Nella stessa casella, riga otto, colonna due, non possono stare insieme il quattro e il sette. Se è vero il quattro, il sette è falso. Link debole.",
+      "audio": "course/audio/07-07/m5.mp3",
+      "durationMs": 11136,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10886
+        }
+      ],
+      "scene": [
+        "note r8c2: 4 5 7 8",
+        "colora candidato r8c2 7 blu",
+        "evidenzia cella r8c2"
+      ]
+    },
+    {
+      "text": "Nella riga otto il sette ha solo due posti: riga otto, colonna due e riga otto, colonna nove. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-07/m6.mp3",
+      "durationMs": 11544,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 11294
+        }
+      ],
+      "scene": [
+        "note r8c9: 1 5 7 8",
+        "colora candidato r8c9 7 arancio",
+        "link forte r8c2:7 - r8c9:7"
+      ]
+    },
+    {
+      "text": "Riassumiamo. Il primo estremo, l'otto in riga otto, colonna due, e l'ultimo, il sette in riga otto, colonna nove, sono uniti da una catena che parte e finisce con un link forte: almeno uno dei due è vero. Un candidato che non può convivere con nessuno dei due è falso. Togliamo l'otto in riga otto, colonna nove.",
+      "audio": "course/audio/07-07/m7.mp3",
+      "durationMs": 22344,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 22154
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r8c2 8 blu",
+        "colora candidato r8c9 7 blu",
+        "note r8c9: 1 5 7 8",
+        "togli r8c9: 8"
+      ]
+    },
+    {
+      "text": "Ora la prova. Immagina che l'otto in riga otto, colonna nove sia vero. Allora il primo estremo diventa falso, perché li unisce un link debole. La catena, partendo da un nodo falso, fa diventare vero l'ultimo estremo. Ma anche l'ultimo estremo vede quel candidato: contraddizione. Quindi non era vero.",
+      "audio": "course/audio/07-07/m8.mp3",
+      "durationMs": 24048,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 23838
+        }
+      ],
+      "scene": [
+        "colora candidato r8c9 8 rosso"
+      ]
+    },
+    {
+      "text": "Controllo in tre passi: i link a due a due sono davvero forti e deboli come dichiarato? i due link agli estremi sono forti? la casella da togliere vede davvero i due estremi? Se sì a tutte e tre, la catena regge.",
+      "audio": "course/audio/07-07/m9.mp3",
+      "durationMs": 14784,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 14524
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Prima di fidarti di una catena, cosa controlli?",
+      "choices": [
+        "che sia lunga",
+        "che ogni link sia davvero forte o debole come dichiarato",
+        "che usi più cifre possibili"
+      ],
+      "correct": 1,
+      "why": "Basta un link falso e tutta la catena non vale."
+    },
+    {
+      "q": "Come si prova che una eliminazione è giusta?",
+      "choices": [
+        "si suppone vero il candidato e si vede la contraddizione",
+        "non si può provare",
+        "si prova a scriverlo e si vede cosa succede dopo dieci mosse"
+      ],
+      "correct": 0,
+      "why": "Se il candidato fosse vero, la catena arriverebbe a una contraddizione."
+    },
+    {
+      "q": "Se un solo link forte non è davvero forte, la catena...",
+      "choices": [
+        "vale a metà",
+        "vale lo stesso",
+        "non vale"
+      ],
+      "correct": 2,
+      "why": "La deduzione dipende da ogni anello."
+    }
+  ]
+}

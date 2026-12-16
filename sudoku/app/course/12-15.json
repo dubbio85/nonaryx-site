@@ -1,0 +1,132 @@
+{
+  "id": "12-15",
+  "title": "Pari e dispari, e altre regole di colore",
+  "grid": "600000008000067902002000300500006000000000000000590403040100809800000001907000000",
+  "steps": [
+    {
+      "text": "Questa variante è la più semplice da imparare. Alcune caselle sono colorate o hanno una forma. Una forma ti dice se il numero è pari o dispari. In questo corso: quadrato pari, cerchio dispari. In altre gare può cambiare, leggi le regole.",
+      "audio": "course/audio/12-15/m1.mp3",
+      "durationMs": 17328,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 17088
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cella r7c1",
+        "evidenzia cella r2c4"
+      ]
+    },
+    {
+      "text": "Pari sono due, quattro, sei e otto. Dispari sono uno, tre, cinque, sette e nove. I dispari sono cinque e i pari quattro: ricordalo.",
+      "audio": "course/audio/12-15/m2.mp3",
+      "durationMs": 12936,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 12656
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Guarda la casella riga sette, colonna uno. Con le regole classiche può essere due o tre. È un cerchio, quindi dispari. Resta il tre.",
+      "audio": "course/audio/12-15/m3.mp3",
+      "durationMs": 10344,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 10064
+        }
+      ],
+      "scene": [
+        "evidenzia cella r7c1",
+        "note r7c1: 2 3",
+        "togli r7c1: 2",
+        "scrivi r7c1=3"
+      ]
+    },
+    {
+      "text": "Un'altra: riga due, colonna quattro. Candidati tre, quattro e otto. È dispari. Resta il tre.",
+      "audio": "course/audio/12-15/m4.mp3",
+      "durationMs": 7608,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 7238
+        }
+      ],
+      "scene": [
+        "evidenzia cella r2c4",
+        "note r2c4: 3 4 8",
+        "togli r2c4: 4",
+        "togli r2c4: 8",
+        "scrivi r2c4=3"
+      ]
+    },
+    {
+      "text": "Esistono altre regole di colore, per esempio cifre alte e basse, o caselle che devono avere cifre diverse dalle vicine. Il principio è sempre lo stesso: la casella colorata ha meno candidati.",
+      "audio": "course/audio/12-15/m5.mp3",
+      "durationMs": 12936,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 12666
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Con tante caselle marcate si può anche contare: in ogni riga, colonna e riquadro ci sono cinque dispari e quattro pari. Se il conto delle caselle marcate non torna, c'è un errore.",
+      "audio": "course/audio/12-15/m6.mp3",
+      "durationMs": 12144,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 11904
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quanti numeri dispari ci sono da uno a nove?",
+      "choices": [
+        "nove",
+        "quattro",
+        "cinque"
+      ],
+      "correct": 2,
+      "why": "Sono uno, tre, cinque, sette e nove."
+    },
+    {
+      "q": "Una casella è marcata come dispari e i candidati sono due e tre. Cosa scrivi?",
+      "choices": [
+        "due",
+        "niente",
+        "tre"
+      ],
+      "correct": 2,
+      "why": "Il due è pari, resta il tre."
+    },
+    {
+      "q": "Una casella marcata come pari: quali candidati restano di uno, due, tre, quattro?",
+      "choices": [
+        "tutti",
+        "uno e tre",
+        "due e quattro"
+      ],
+      "correct": 2,
+      "why": "Tra uno, due, tre e quattro i pari sono due e quattro."
+    }
+  ]
+}

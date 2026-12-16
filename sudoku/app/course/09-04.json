@@ -1,0 +1,166 @@
+{
+  "id": "09-04",
+  "title": "Templates e Bowman's Bingo — l'ultima risorsa",
+  "grid": "453921786091700500087050019946007051538000607712560890800000005300040000100370000",
+  "steps": [
+    {
+      "text": "Ci sono due metodi che i giocatori esperti conoscono ma usano di rado. Servono quando tutto il resto è finito, e per questo li chiamiamo ultime risorse. Il primo si chiama Template.",
+      "audio": "course/audio/09-04/m1.mp3",
+      "durationMs": 12168,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 11908
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 3"
+      ]
+    },
+    {
+      "text": "Un template è un modo possibile di mettere una cifra in tutta la griglia: nove caselle, una per riga, una per colonna, una per riquadro, usando solo caselle dove la cifra può stare. Per il tre, in questa griglia, i modi possibili sono soltanto due.",
+      "audio": "course/audio/09-04/m2.mp3",
+      "durationMs": 16728,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 16508
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c3",
+        "evidenzia cella r4c5",
+        "evidenzia cella r5c2",
+        "evidenzia cella r6c9",
+        "evidenzia cella r8c1",
+        "evidenzia cella r9c4"
+      ]
+    },
+    {
+      "text": "Nei due template sei caselle sono uguali: riga uno colonna tre, riga quattro colonna cinque, riga cinque colonna due, riga sei colonna nove, riga otto colonna uno, riga nove colonna quattro. Le altre tre cambiano da un template all'altro.",
+      "audio": "course/audio/09-04/m3.mp3",
+      "durationMs": 16776,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 16536
+        }
+      ],
+      "scene": [
+        "evidenzia cella r2c6",
+        "evidenzia cella r3c7",
+        "evidenzia cella r7c8",
+        "evidenzia cella r2c8",
+        "evidenzia cella r3c6",
+        "evidenzia cella r7c7"
+      ]
+    },
+    {
+      "text": "Ora la regola. Una casella che non sta in nessun template non può avere il tre: si toglie. Una casella che sta in tutti i template ha il tre: si scrive.",
+      "audio": "course/audio/09-04/m4.mp3",
+      "durationMs": 11184,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10984
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Il tre di riga quattro, colonna cinque, e quello di riga sei, colonna nove, sono in tutti e due i template. Li scriviamo.",
+      "audio": "course/audio/09-04/m5.mp3",
+      "durationMs": 8784,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 8534
+        }
+      ],
+      "scene": [
+        "scrivi r4c5=3",
+        "scrivi r6c9=3"
+      ]
+    },
+    {
+      "text": "Il tre in riga due colonna cinque, riga due colonna nove, riga quattro colonna sette e riga sei colonna sei non sta in nessun template: si toglie.",
+      "audio": "course/audio/09-04/m6.mp3",
+      "durationMs": 9816,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 9656
+        }
+      ],
+      "scene": [
+        "evidenzia cella r2c5",
+        "evidenzia cella r2c9",
+        "evidenzia cella r4c7",
+        "evidenzia cella r6c6"
+      ]
+    },
+    {
+      "text": "Il secondo metodo è il Bowman's Bingo: si sceglie un candidato, lo si scrive come ipotesi, e si seguono i singoli finché non si arriva a un assurdo. È la stessa idea della forzatura e del Nishio, ma senza guardare la forma: si prova e basta. Quando si trova l'assurdo, si toglie il candidato.",
+      "audio": "course/audio/09-04/m7.mp3",
+      "durationMs": 19848,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 19628
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Perché sono ultime risorse? Perché non danno un'idea, danno un risultato. I template sono lunghi da contare a mano. Il Bingo è un tentativo, e il tentativo si può sbagliare scrivendo o dimenticando. Prima si provano sempre le tecniche con una figura, che si spiega.",
+      "audio": "course/audio/09-04/m8.mp3",
+      "durationMs": 15288,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 15088
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cos'è un template per una cifra?",
+      "choices": [
+        "una griglia vuota",
+        "una cella con una sola cifra",
+        "una combinazione di nove caselle, una per riga, colonna e riquadro, dove la cifra può stare"
+      ],
+      "correct": 2,
+      "why": "È uno dei modi possibili di piazzare la cifra in tutta la griglia."
+    },
+    {
+      "q": "Che cosa si fa di una casella presente in tutti i template?",
+      "choices": [
+        "si ignora",
+        "si scrive la cifra",
+        "si toglie la cifra"
+      ],
+      "correct": 1,
+      "why": "Se tutti i modi possibili usano quella casella, la cifra va lì."
+    },
+    {
+      "q": "Cosa fa il Bowman's Bingo?",
+      "choices": [
+        "prova un candidato e segue i singoli fino a un assurdo",
+        "sceglie la cella con più candidati",
+        "conta i template"
+      ],
+      "correct": 0,
+      "why": "È il tentativo con prova per assurdo, applicato a un candidato."
+    }
+  ]
+}

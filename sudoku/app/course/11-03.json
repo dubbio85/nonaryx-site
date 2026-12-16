@@ -1,0 +1,125 @@
+{
+  "id": "11-03",
+  "title": "Calma sotto pressione — respirazione e routine prima di una gara",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Prima di una gara, o anche prima di una partita a tempo, il cuore batte e la mente si affolla. È normale. Non si elimina: si impara a gestirlo.",
+      "audio": "course/audio/11-03/m1.mp3",
+      "durationMs": 9456,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 9356
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Un esercizio semplice è questo. Respira dal naso contando quattro. Trattieni un attimo. Espira dalla bocca contando sei. Ripeti cinque volte. Se senti un giramento di testa, torna a respirare normale.",
+      "audio": "course/audio/11-03/m2.mp3",
+      "durationMs": 14424,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14214
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Poi la routine. Sempre uguale, prima di ogni gara. Sistema lo schermo, controlla le impostazioni, respira cinque volte. Fare le stesse cose nello stesso ordine dà sicurezza.",
+      "audio": "course/audio/11-03/m3.mp3",
+      "durationMs": 13344,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 13134
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Quando parte il tempo, comincia da una cosa sicura. Per esempio la scansione del cinque. Una prima mossa facile calma, perché ti dice che la griglia si lascia risolvere.",
+      "audio": "course/audio/11-03/m4.mp3",
+      "durationMs": 10704,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10694
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 5",
+        "evidenzia riquadro 3",
+        "evidenzia cella r3c7"
+      ]
+    },
+    {
+      "text": "Scrivi il numero e vai avanti. Non fermarti a controllare dieci volte.",
+      "audio": "course/audio/11-03/m5.mp3",
+      "durationMs": 4464,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 4184
+        }
+      ],
+      "scene": [
+        "scrivi r3c7=5"
+      ]
+    },
+    {
+      "text": "Se ti blocchi, non agitarti. Respira una volta, guarda tutta la griglia da lontano, e ricomincia da una cifra qualsiasi. Un minuto perso è poco. Un errore per fretta costa molto di più.",
+      "audio": "course/audio/11-03/m6.mp3",
+      "durationMs": 13248,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 12988
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa fai appena parte il tempo?",
+      "choices": [
+        "chiudi gli occhi",
+        "cominci da una mossa sicura",
+        "corri sulla cella più difficile"
+      ],
+      "correct": 1,
+      "why": "Una prima mossa facile dà fiducia e ritmo."
+    },
+    {
+      "q": "A cosa serve una routine prima della gara?",
+      "choices": [
+        "a studiare nuove tecniche",
+        "a perdere tempo",
+        "a dare sicurezza facendo sempre le stesse cose"
+      ],
+      "correct": 2,
+      "why": "La ripetizione toglie decisioni e agitazione."
+    },
+    {
+      "q": "Se ti viene un giramento di testa durante la respirazione, cosa fai?",
+      "choices": [
+        "respiri più forte",
+        "torni a respirare normale",
+        "continui lo stesso"
+      ],
+      "correct": 1,
+      "why": "L'esercizio deve essere comodo: se non lo è, si smette."
+    }
+  ]
+}

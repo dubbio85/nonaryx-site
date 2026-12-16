@@ -1,0 +1,99 @@
+{
+  "id": "08-01",
+  "title": "Almost Locked Set: cos'è",
+  "grid": "003501904490320006000049032000736005000982003300154298104293007030005001000410329",
+  "steps": [
+    {
+      "text": "Un insieme quasi bloccato, in inglese Almost Locked Set, è un gruppo di caselle in una stessa unità che hanno una cifra in più di quante sono le caselle. Se le cifre fossero tante quante le caselle, sarebbe un insieme bloccato: una coppia nuda, un tris nudo.",
+      "audio": "course/audio/08-01/m1.mp3",
+      "durationMs": 16968,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 16738
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Guarda questo esempio. Sono due caselle nel riquadro due: riga uno, colonna cinque e riga tre, colonna quattro. Insieme contengono tre cifre diverse: sei, sette e otto.",
+      "audio": "course/audio/08-01/m2.mp3",
+      "durationMs": 13584,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 13394
+        }
+      ],
+      "scene": [
+        "note r1c5: 6 7",
+        "colora r1c5 blu",
+        "note r3c4: 6 8",
+        "colora r3c4 blu"
+      ]
+    },
+    {
+      "text": "Perché è interessante? Se una qualunque di quelle cifre non entrasse in nessuna delle due caselle, le altre due riempirebbero esattamente le due caselle. Diventerebbe un insieme bloccato, con tutta la forza di un tris o di una coppia nuda. Ma finché non sappiamo quale cifra manca, non possiamo togliere niente.",
+      "audio": "course/audio/08-01/m3.mp3",
+      "durationMs": 20328,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 20118
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Per questo un ALS da solo non fa niente. Diventa utile quando lo metti in relazione con un altro ALS, o con una casella: è quello che faremo nelle prossime lezioni.",
+      "audio": "course/audio/08-01/m4.mp3",
+      "durationMs": 10536,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10316
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cos'è un ALS?",
+      "choices": [
+        "una casella con un solo candidato",
+        "N caselle con N candidati",
+        "N caselle di una stessa unità con N più uno candidati"
+      ],
+      "correct": 2,
+      "why": "Una cifra in più delle caselle: se ne togli una, resta un insieme bloccato."
+    },
+    {
+      "q": "Che differenza c'è tra un ALS e una coppia nuda?",
+      "choices": [
+        "nessuna",
+        "la coppia ha più caselle",
+        "nella coppia le cifre sono tante quante le caselle, nell'ALS una in più"
+      ],
+      "correct": 2,
+      "why": "La coppia nuda è già bloccata, l'ALS lo diventa se perde una cifra."
+    },
+    {
+      "q": "Perché un ALS da solo non elimina nulla?",
+      "choices": [
+        "è sempre sbagliato",
+        "ha troppe cifre",
+        "non sappiamo quale cifra manca"
+      ],
+      "correct": 2,
+      "why": "Serve un secondo elemento che dica quale cifra non può stare nell'insieme."
+    }
+  ]
+}

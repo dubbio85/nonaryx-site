@@ -1,0 +1,131 @@
+{
+  "id": "13-05",
+  "title": "Il risolutore a tentativi contro il risolutore logico",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Ci sono due modi di risolvere un Sudoku al computer. Il primo si chiama backtracking, cioè tentativi con marcia indietro. Prende la prima casella vuota, ci scrive un uno. Se non va, un due, e così via. Quando arriva in un vicolo cieco, torna indietro e cambia l'ultima scelta.",
+      "audio": "course/audio/13-05/m1.mp3",
+      "durationMs": 17304,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 17104
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cella r1c3"
+      ]
+    },
+    {
+      "text": "È un metodo sicuro: trova sempre la soluzione, e dice anche se ce n'è più di una. Per questo lo usiamo per controllare l'unicità. Ma è un metodo che prova tutto.",
+      "audio": "course/audio/13-05/m2.mp3",
+      "durationMs": 10488,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10328
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Su questa griglia, il mio programma ha scritto un numero di prova quattromiladuecento volte. Il secondo modo è quello che hai imparato in questo corso: la logica. Ogni passo è una deduzione, e non c'è nessun tentativo. Guarda: riga cinque, colonna cinque ha un solo candidato, il cinque.",
+      "audio": "course/audio/13-05/m3.mp3",
+      "durationMs": 20376,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 20136
+        }
+      ],
+      "scene": [
+        "scrivi r5c5=5"
+      ]
+    },
+    {
+      "text": "Poi riga cinque, colonna due, il due.",
+      "audio": "course/audio/13-05/m4.mp3",
+      "durationMs": 3936,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 3716
+        }
+      ],
+      "scene": [
+        "scrivi r5c2=2"
+      ]
+    },
+    {
+      "text": "Con soli singoli, nudi e nascosti, questa griglia si completa in cinquantuno passi, senza mai tirare a indovinare.",
+      "audio": "course/audio/13-05/m5.mp3",
+      "durationMs": 8088,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 7838
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ma attenzione: il backtracking può essere molto lento. Su alcune griglie fatte apposta, il mio programma ha fatto più di sessantanove milioni di tentativi. E non tutte le griglie si lasciano risolvere dai soli singoli: ne esistono dove si fermano, e allora servono le tecniche dei moduli avanzati.",
+      "audio": "course/audio/13-05/m6.mp3",
+      "durationMs": 19296,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 19066
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Il computer sceglie la forza, tu scegli la logica. E la logica, quando c'è, spiega sempre il perché.",
+      "audio": "course/audio/13-05/m7.mp3",
+      "durationMs": 5976,
+      "markers": [],
+      "scene": []
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cos'è il backtracking?",
+      "choices": [
+        "un tipo di griglia",
+        "una tecnica logica avanzata",
+        "provare un numero, e se si arriva a un vicolo cieco tornare indietro e cambiare scelta"
+      ],
+      "correct": 2,
+      "why": "È una ricerca per tentativi con marcia indietro."
+    },
+    {
+      "q": "Perché usiamo il backtracking per controllare un Sudoku costruito?",
+      "choices": [
+        "perché trova tutte le soluzioni e quindi dice se la soluzione è unica",
+        "perché è il metodo più veloce per giocare",
+        "perché non sbaglia mai le tecniche"
+      ],
+      "correct": 0,
+      "why": "Contando le soluzioni, anche fino a due, si sa se la griglia è ben fatta."
+    },
+    {
+      "q": "Cosa distingue il risolutore logico dal backtracking?",
+      "choices": [
+        "non risolve mai nulla",
+        "è sempre più lento",
+        "ogni passo è una deduzione sicura, senza tentativi"
+      ],
+      "correct": 2,
+      "why": "La logica non tira mai a indovinare, ogni mossa è giustificata."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "06-02",
+  "title": "Rettangolo unico tipo 1",
+  "grid": "256174983009523716371896542520017009007000201100200057715432698000700124002001375",
+  "steps": [
+    {
+      "text": "Cerchiamo quattro celle che formano un rettangolo, in due soli riquadri, e che hanno tutte e quattro il tre e il sei tra i candidati. Qui il rettangolo è fatto da riga quattro, colonna quattro, riga quattro, colonna otto, riga cinque, colonna quattro e riga cinque, colonna otto.",
+      "audio": "course/audio/06-02/m1.mp3",
+      "durationMs": 18336,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 18106
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "note r4c4: 3 6",
+        "note r4c8: 3 6",
+        "note r5c4: 3 6 9",
+        "note r5c8: 3 6",
+        "colora r4c4 giallo",
+        "colora r4c8 giallo",
+        "colora r5c4 giallo",
+        "colora r5c8 giallo"
+      ]
+    },
+    {
+      "text": "Tre angoli, riga quattro, colonna quattro, riga quattro, colonna otto e riga cinque, colonna otto, hanno solo il tre e il sei. Il quarto angolo, riga cinque, colonna quattro, ha anche altri candidati.",
+      "audio": "course/audio/06-02/m2.mp3",
+      "durationMs": 16104,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 15884
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r4c4 verde",
+        "colora r4c8 verde",
+        "colora r5c8 verde",
+        "colora r5c4 rosso"
+      ]
+    },
+    {
+      "text": "Pensa: se il quarto angolo fosse tre o sei, i quattro angoli avrebbero solo tre e sei. Allora potremmo scambiare le due cifre, e ci sarebbero due soluzioni. Questo vale perché una griglia ben fatta ha una sola soluzione: quindi questo non può succedere.",
+      "audio": "course/audio/06-02/m3.mp3",
+      "durationMs": 16968,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 16738
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c4"
+      ]
+    },
+    {
+      "text": "Dunque nel quarto angolo non ci sono né il tre né il sei. Restano i suoi altri candidati. Togliamo il tre e il sei da riga cinque, colonna quattro.",
+      "audio": "course/audio/06-02/m4.mp3",
+      "durationMs": 9768,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 9488
+        }
+      ],
+      "scene": [
+        "togli r5c4: 3",
+        "togli r5c4: 6"
+      ]
+    },
+    {
+      "text": "Questo è il tipo 1: tre angoli con la coppia secca e il quarto che si libera della coppia. Attenzione: serve che i quattro angoli siano vuoti e che stiano in due riquadri, non in quattro.",
+      "audio": "course/audio/06-02/m5.mp3",
+      "durationMs": 12096,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 11926
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quanti riquadri deve toccare il rettangolo?",
+      "choices": [
+        "uno",
+        "due",
+        "quattro"
+      ],
+      "correct": 1,
+      "why": "Con due riquadri lo scambio delle cifre non rompe nessun riquadro."
+    },
+    {
+      "q": "Perché possiamo togliere le due cifre dal quarto angolo?",
+      "choices": [
+        "altrimenti ci sarebbero due soluzioni",
+        "perché sono grandi",
+        "perché la griglia è facile"
+      ],
+      "correct": 0,
+      "why": "Una griglia ben fatta ha una sola soluzione."
+    },
+    {
+      "q": "Cosa serve al tipo 1?",
+      "choices": [
+        "tre angoli con solo la coppia",
+        "due angoli pieni",
+        "quattro angoli uguali"
+      ],
+      "correct": 0,
+      "why": "Gli altri tre angoli hanno solo la coppia e il quarto ha cifre in più."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "10-12",
+  "title": "Le griglie «tutto a un passo» — una sola casella da trovare",
+  "grid": "000702060007080000480003000200000100900005300045000079500010008000060000090000042",
+  "steps": [
+    {
+      "text": "Un modo diverso di allenarsi: griglie con una sola casella da trovare. In tutta la griglia, con i singoli, c'è un solo numero che si può scrivere. Tutto il resto si apre dopo, ma il primo passo è nascosto.",
+      "audio": "course/audio/10-12/m1.mp3",
+      "durationMs": 12936,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 12726
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "A cosa servono? Allenano la parte più difficile: vedere il passo che nessun altro vede. In una partita normale quel passo è un momento tra tanti. Qui è tutta la griglia.",
+      "audio": "course/audio/10-12/m2.mp3",
+      "durationMs": 10176,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10126
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Prova. Non ci sono singoli nudi. Il numero è un singolo nascosto, e si trova per cifra, non per casella. Guarda le cifre più presenti e cerca una casella che resta sola.",
+      "audio": "course/audio/10-12/m3.mp3",
+      "durationMs": 11784,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 11644
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "La risposta: riga uno, colonna sette, un otto. Nel riquadro in alto a destra l'otto ha un solo posto, perché il resto è scartato da altri otto della griglia.",
+      "audio": "course/audio/10-12/m4.mp3",
+      "durationMs": 9984,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 9734
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 8",
+        "evidenzia riquadro 3",
+        "evidenzia cella r1c7"
+      ]
+    },
+    {
+      "text": "Scrivilo. Da qui in poi la griglia si apre, ma ora sai quanto può essere nascosto un passo.",
+      "audio": "course/audio/10-12/m5.mp3",
+      "durationMs": 6624,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 6274
+        }
+      ],
+      "scene": [
+        "scrivi r1c7=8"
+      ]
+    },
+    {
+      "text": "Il metodo per allenarsi: cronometra quanto ci metti a trovare la casella, annota il tempo, e riprova su griglie diverse. Se il tempo scende, il tuo occhio sta imparando.",
+      "audio": "course/audio/10-12/m6.mp3",
+      "durationMs": 11424,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 11134
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cos'è una griglia con una sola casella da trovare?",
+      "choices": [
+        "una in cui con i singoli c'è un solo numero da scrivere",
+        "una con un solo numero dato",
+        "una senza soluzione"
+      ],
+      "correct": 0,
+      "why": "Il difficile è il primo passo."
+    },
+    {
+      "q": "Qual è la mossa in questa griglia?",
+      "choices": [
+        "r5c5=5",
+        "r9c9=9",
+        "r1c7=8"
+      ],
+      "correct": 2,
+      "why": "È un singolo nascosto per l'otto nel riquadro 3."
+    },
+    {
+      "q": "A cosa serve allenarsi così?",
+      "choices": [
+        "a non usare le note",
+        "all'occhio sul passo più difficile",
+        "a imparare le regole"
+      ],
+      "correct": 1,
+      "why": "Si ripete il momento più difficile molte volte."
+    },
+    {
+      "q": "ESERCIZIO: trova la casella in meno di quaranta secondi; poi prova con la stessa griglia rimescolata (come in 10-11).",
+      "choices": [
+        "Fatto entro il tempo",
+        "Fatto ma più lento",
+        "Non l'ho ancora provato"
+      ],
+      "correct": 0,
+      "why": "Ripeti l'esercizio finché il tempo scende: è l'allenamento della lezione."
+    }
+  ]
+}

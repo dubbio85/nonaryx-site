@@ -1,0 +1,172 @@
+{
+  "id": "08-05",
+  "title": "Death Blossom",
+  "grid": "516000927348927050000156438460892015000043090000700040039270564604009070020000089",
+  "steps": [
+    {
+      "text": "Il Death Blossom, fiore della morte, ha un gambo e dei petali. Il gambo è una casella con più candidati. Ogni petalo è un insieme quasi bloccato, collegato a una cifra del gambo. Tutti i petali hanno in comune un'altra cifra.",
+      "audio": "course/audio/08-05/m1.mp3",
+      "durationMs": 16848,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 16618
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Il gambo è la casella riga nove, colonna sei, con i candidati uno, quattro e cinque.",
+      "audio": "course/audio/08-05/m2.mp3",
+      "durationMs": 6216,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 5966
+        }
+      ],
+      "scene": [
+        "note r9c6: 1 4 5",
+        "colora r9c6 rosso"
+      ]
+    },
+    {
+      "text": "Petalo per l'uno: la casella riga nove, colonna sette, con soli due candidati: uno e tre. Le sue caselle con l'uno vedono tutte il gambo.",
+      "audio": "course/audio/08-05/m3.mp3",
+      "durationMs": 10224,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 10064
+        }
+      ],
+      "scene": [
+        "note r9c7: 1 3",
+        "colora r9c7 blu",
+        "colora candidato r9c7 1 viola",
+        "link debole r9c6:1 - r9c7:1"
+      ]
+    },
+    {
+      "text": "Petalo per il quattro: due caselle nella riga uno: riga uno, colonna cinque e riga uno, colonna sei. Insieme hanno tre cifre: tre, quattro e otto. Le sue caselle con il quattro vedono tutte il gambo.",
+      "audio": "course/audio/08-05/m4.mp3",
+      "durationMs": 15936,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 15796
+        }
+      ],
+      "scene": [
+        "note r1c5: 3 8",
+        "colora r1c5 verde",
+        "note r1c6: 4 8",
+        "colora r1c6 verde",
+        "colora candidato r1c6 4 viola",
+        "link debole r9c6:4 - r1c6:4"
+      ]
+    },
+    {
+      "text": "Petalo per il cinque: la casella riga otto, colonna quattro, con soli due candidati: tre e cinque. Le sue caselle con il cinque vedono tutte il gambo.",
+      "audio": "course/audio/08-05/m5.mp3",
+      "durationMs": 10896,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10576
+        }
+      ],
+      "scene": [
+        "note r8c4: 3 5",
+        "colora r8c4 giallo",
+        "colora candidato r8c4 5 viola",
+        "link debole r9c6:5 - r8c4:5"
+      ]
+    },
+    {
+      "text": "Il gambo deve prendere una delle sue cifre. Qualunque prenda, il petalo corrispondente perde quella cifra e resta con tante cifre quante caselle: quindi contiene il tre. Allora il tre è in almeno un petalo, qualunque sia la scelta.",
+      "audio": "course/audio/08-05/m6.mp3",
+      "durationMs": 15984,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 15774
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r9c7 3 arancio",
+        "colora candidato r1c5 3 arancio",
+        "colora candidato r8c4 3 arancio"
+      ]
+    },
+    {
+      "text": "Chi vede tutte le caselle con il tre di tutti i petali non può averlo. Togliamo il tre in riga nove, colonna cinque.",
+      "audio": "course/audio/08-05/m7.mp3",
+      "durationMs": 7584,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 7354
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r9c7 3 arancio",
+        "colora candidato r1c5 3 arancio",
+        "colora candidato r8c4 3 arancio",
+        "note r9c5: 1 3 6",
+        "togli r9c5: 3"
+      ]
+    },
+    {
+      "text": "È una tecnica da specialisti: la si trova partendo da una casella con tre candidati e chiedendosi, per ciascuno, dove sta l'insieme che lo gestisce.",
+      "audio": "course/audio/08-05/m8.mp3",
+      "durationMs": 8808,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 8428
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cosa sono i petali di un Death Blossom?",
+      "choices": [
+        "righe intere",
+        "caselle con una sola cifra",
+        "insiemi quasi bloccati legati alle cifre del gambo"
+      ],
+      "correct": 2,
+      "why": "Ogni cifra del gambo ha il suo petalo."
+    },
+    {
+      "q": "Che cosa hanno in comune i petali?",
+      "choices": [
+        "tutte le cifre del gambo",
+        "niente",
+        "una cifra, che non è tra quelle del gambo"
+      ],
+      "correct": 2,
+      "why": "È la cifra che si può eliminare."
+    },
+    {
+      "q": "Perché il fiore funziona qualunque cifra scelga il gambo?",
+      "choices": [
+        "il petalo di quella cifra resta bloccato e contiene la cifra comune",
+        "perché il gambo è già risolto",
+        "perché i petali sono uguali"
+      ],
+      "correct": 0,
+      "why": "Senza la cifra scelta, il petalo ha tante cifre quante caselle."
+    }
+  ]
+}

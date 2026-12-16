@@ -1,0 +1,146 @@
+{
+  "id": "05-04",
+  "title": "W-Wing: due coppie uguali e un ponte",
+  "grid": "432076105517200640869415327274159836358764912691382574746501200125040760983627451",
+  "steps": [
+    {
+      "text": "Il W-Wing usa due celle con la stessa coppia di candidati, che non si vedono tra loro. In più serve un ponte: due celle in cui una cifra può stare solo in quelle due.",
+      "audio": "course/audio/05-04/m1.mp3",
+      "durationMs": 10368,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 10188
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "note r1c4: 8 9",
+        "note r7c8: 8 9"
+      ]
+    },
+    {
+      "text": "Le due celle sono riga uno, colonna quattro e riga sette, colonna otto. Tutte e due hanno otto e nove.",
+      "audio": "course/audio/05-04/m2.mp3",
+      "durationMs": 9048,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 8808
+        }
+      ],
+      "scene": [
+        "colora r1c4 giallo",
+        "colora r7c8 giallo"
+      ]
+    },
+    {
+      "text": "Ora il ponte. Guarda la riga otto: il nove può stare solo in due celle, riga otto, colonna quattro e riga otto, colonna nove. Uno dei due è per forza nove.",
+      "audio": "course/audio/05-04/m3.mp3",
+      "durationMs": 12528,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 12288
+        }
+      ],
+      "scene": [
+        "evidenzia riga 8",
+        "colora candidato r8c4 9 blu",
+        "colora candidato r8c9 9 blu",
+        "link forte r8c4:9 - r8c9:9"
+      ]
+    },
+    {
+      "text": "Una cella del ponte vede la prima cella gialla, l'altra vede la seconda. Se la prima cella gialla fosse nove, la sua vicina del ponte non può esserlo, quindi l'altra del ponte è nove, e la seconda cella gialla resta con otto. Se la prima cella gialla non è nove, è otto. In ogni caso una delle due celle gialle è otto.",
+      "audio": "course/audio/05-04/m4.mp3",
+      "durationMs": 22104,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 21884
+        }
+      ],
+      "scene": [
+        "evidenzia cella r8c4",
+        "evidenzia cella r8c9"
+      ]
+    },
+    {
+      "text": "Allora una cella che le vede tutte e due non può essere otto. È riga uno, colonna otto.",
+      "audio": "course/audio/05-04/m5.mp3",
+      "durationMs": 6816,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 6646
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r1c8",
+        "note r1c8: 8 9"
+      ]
+    },
+    {
+      "text": "Togliamo l'otto da riga uno, colonna otto.",
+      "audio": "course/audio/05-04/m6.mp3",
+      "durationMs": 3024,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 2864
+        }
+      ],
+      "scene": [
+        "togli r1c8: 8"
+      ]
+    },
+    {
+      "text": "Ricorda: coppia uguale in due celle lontane, un ponte tra i loro vicini, e la seconda cifra della coppia va via dalle celle che le vedono entrambe.",
+      "audio": "course/audio/05-04/m7.mp3",
+      "durationMs": 10488,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 10018
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa serve al W-Wing oltre alle due celle uguali?",
+      "choices": [
+        "un triplo",
+        "un link forte che le collega con i vicini",
+        "una riga vuota"
+      ],
+      "correct": 1,
+      "why": "Il ponte è un link forte sulla cifra: due posti soli per quella cifra in una unità."
+    },
+    {
+      "q": "Le due celle con la coppia uguale si vedono tra loro?",
+      "choices": [
+        "sì",
+        "sempre",
+        "no"
+      ],
+      "correct": 2,
+      "why": "Se si vedessero, sarebbe una coppia nuda."
+    },
+    {
+      "q": "Quale cifra va tolta?",
+      "choices": [
+        "la cifra del ponte",
+        "tutte e due",
+        "la cifra della coppia che non è nel ponte"
+      ],
+      "correct": 2,
+      "why": "Una delle due celle è sempre quella cifra, quindi chi le vede entrambe la perde."
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": "03-05",
+  "title": "Tripla nuda",
+  "grid": "598602007364507000712804000135769824847123569629485003476258391981376000253941000",
+  "steps": [
+    {
+      "text": "Come la coppia nuda, ma con tre caselle e tre numeri. Nella coppia contavi due caselle e due numeri, qui si sale di uno. Guardiamo la colonna otto.",
+      "audio": "course/audio/03-05/m1.mp3",
+      "durationMs": 11256,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 11086
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia colonna 8",
+        "note r2c8: 1 8",
+        "note r6c8: 1 7",
+        "note r9c8: 7 8",
+        "note r1c8: 1 3 4"
+      ]
+    },
+    {
+      "text": "Riga due: uno oppure otto. Riga sei: uno oppure sette. Riga nove: sette oppure otto.",
+      "audio": "course/audio/03-05/m2.mp3",
+      "durationMs": 8448,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 8258
+        }
+      ],
+      "scene": [
+        "evidenzia cella r2c8",
+        "evidenzia cella r6c8",
+        "evidenzia cella r9c8"
+      ]
+    },
+    {
+      "text": "Tre caselle, e in tutto solo tre numeri: uno, sette e otto. Nessuna ne ha altri.",
+      "audio": "course/audio/03-05/m3.mp3",
+      "durationMs": 6696,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 6406
+        }
+      ],
+      "scene": [
+        "colora r2c8 giallo",
+        "colora r6c8 giallo",
+        "colora r9c8 giallo"
+      ]
+    },
+    {
+      "text": "Perché funziona? Tre numeri devono trovare posto, e le caselle che possono ospitarli sono solo queste tre. Quindi le tre caselle si riempiono proprio con uno, sette e otto, e per qualsiasi altro numero non resta posto.",
+      "audio": "course/audio/03-05/m4.mp3",
+      "durationMs": 12864,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 12634
+        }
+      ],
+      "scene": [
+        "evidenzia cella r2c8",
+        "evidenzia cella r6c8",
+        "evidenzia cella r9c8"
+      ]
+    },
+    {
+      "text": "Quei tre numeri sono tutti presi dalle tre caselle. Quindi non possono stare altrove nella colonna. Guarda riga uno: ha un uno tra i candidati.",
+      "audio": "course/audio/03-05/m5.mp3",
+      "durationMs": 9648,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 9368
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r1c8"
+      ]
+    },
+    {
+      "text": "Via l'uno.",
+      "audio": "course/audio/03-05/m6.mp3",
+      "durationMs": 1536,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 1046
+        }
+      ],
+      "scene": [
+        "togli r1c8: 1"
+      ]
+    },
+    {
+      "text": "Attenzione: non serve che ogni casella abbia tutti e tre i numeri. Qui sono uno e otto, uno e sette, sette e otto: nessuna li ha tutti e tre, eppure insieme ne usano solo tre. Si conta l'insieme dei numeri, non quello che c'è in ogni singola casella.",
+      "audio": "course/audio/03-05/m7.mp3",
+      "durationMs": 18264,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 17984
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ricorda: tre caselle, tre numeri in tutto, e la tripla c'è. Poi si tolgono quei numeri dalle altre caselle della stessa colonna.",
+      "audio": "course/audio/03-05/m8.mp3",
+      "durationMs": 9096,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 8636
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quando tre caselle formano una tripla nuda?",
+      "choices": [
+        "insieme hanno solo tre candidati diversi",
+        "sono vicine",
+        "hanno tutte gli stessi tre numeri"
+      ],
+      "correct": 0,
+      "why": "Contano i numeri che usano in tutto: tre."
+    },
+    {
+      "q": "Le tre caselle devono avere ciascuna tutti e tre i numeri?",
+      "choices": [
+        "no, basta che l'unione sia di tre",
+        "sì sempre",
+        "solo due"
+      ],
+      "correct": 0,
+      "why": "Come 1-8, 1-7, 7-8."
+    },
+    {
+      "q": "Dove si tolgono i tre numeri?",
+      "choices": [
+        "nelle tre caselle",
+        "nella griglia",
+        "nelle altre caselle della stessa unità"
+      ],
+      "correct": 2,
+      "why": "Le altre caselle della colonna non possono averli."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": "03-09",
+  "title": "Sottoinsiemi e intersezioni insieme — un esempio completo",
+  "grid": "634579812010846000890213004001958047080624100040137008000490781109780436478361925",
+  "steps": [
+    {
+      "text": "Qui usiamo due tecniche una dopo l'altra. Guarda la colonna due, in basso.",
+      "audio": "course/audio/03-09/m1.mp3",
+      "durationMs": 4848,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 4578
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia colonna 2",
+        "note r7c2: 2 5 6",
+        "note r8c2: 2 5"
+      ]
+    },
+    {
+      "text": "In colonna due il cinque ha solo due posti: riga sette e riga otto. Sono tutte e due nel riquadro sette.",
+      "audio": "course/audio/03-09/m2.mp3",
+      "durationMs": 7584,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 7214
+        }
+      ],
+      "scene": [
+        "evidenzia cella r7c2",
+        "evidenzia cella r8c2",
+        "evidenzia riquadro 7"
+      ]
+    },
+    {
+      "text": "Il cinque del riquadro è lì. Quindi si toglie dal resto del riquadro: dalla riga sette, colonna uno, e dalla riga sette, colonna tre.",
+      "audio": "course/audio/03-09/m3.mp3",
+      "durationMs": 10176,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9886
+        }
+      ],
+      "scene": [
+        "note r7c1: 2 3 5",
+        "note r7c3: 2 3 5 6",
+        "togli r7c1: 5",
+        "togli r7c3: 5"
+      ]
+    },
+    {
+      "text": "Ora la riga sette, colonna uno, ha solo due e tre.",
+      "audio": "course/audio/03-09/m4.mp3",
+      "durationMs": 3864,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 3784
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r7c1: 2 3",
+        "evidenzia cella r7c1"
+      ]
+    },
+    {
+      "text": "Guarda più su, nella stessa colonna: riga quattro, colonna uno, ha solo due e tre.",
+      "audio": "course/audio/03-09/m5.mp3",
+      "durationMs": 6696,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 6376
+        }
+      ],
+      "scene": [
+        "note r4c1: 2 3",
+        "evidenzia cella r4c1"
+      ]
+    },
+    {
+      "text": "Ecco una coppia nuda, nata dalla mossa di prima. Nella colonna uno, due e tre sono presi.",
+      "audio": "course/audio/03-09/m6.mp3",
+      "durationMs": 6696,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 6406
+        }
+      ],
+      "scene": [
+        "colora r4c1 giallo",
+        "colora r7c1 giallo"
+      ]
+    },
+    {
+      "text": "Riga due: via il due. Riga cinque: via il tre. Riga sei: via il due.",
+      "audio": "course/audio/03-09/m7.mp3",
+      "durationMs": 5976,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 5636
+        }
+      ],
+      "scene": [
+        "note r2c1: 2 5 7",
+        "note r5c1: 3 5 7 9",
+        "note r6c1: 2 5 9",
+        "togli r2c1: 2",
+        "togli r5c1: 3",
+        "togli r6c1: 2"
+      ]
+    },
+    {
+      "text": "Una tecnica apre la strada all'altra. Per questo si ricomincia dall'inizio, ogni volta.",
+      "audio": "course/audio/03-09/m8.mp3",
+      "durationMs": 6456,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 6186
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa fa nascere la coppia nuda in colonna uno?",
+      "choices": [
+        "il numero due scritto",
+        "il cinque tolto dalla riga sette",
+        "una cifra già scritta"
+      ],
+      "correct": 1,
+      "why": "Il claiming ha tolto il cinque e lasciato solo due e tre."
+    },
+    {
+      "q": "Qual è la prima tecnica usata?",
+      "choices": [
+        "claiming",
+        "X-Wing",
+        "coppia nascosta"
+      ],
+      "correct": 0,
+      "why": "Il cinque di una colonna è tutto nello stesso riquadro."
+    },
+    {
+      "q": "Dopo una mossa, cosa conviene fare?",
+      "choices": [
+        "ricominciare a cercare dalle tecniche semplici",
+        "passare alle più difficili",
+        "fermarsi"
+      ],
+      "correct": 0,
+      "why": "Una mossa può aprire una tecnica più facile."
+    }
+  ]
+}

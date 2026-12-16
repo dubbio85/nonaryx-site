@@ -1,0 +1,153 @@
+{
+  "id": "01-02",
+  "title": "Righe, colonne, riquadri: leggere la griglia",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Per parlare di una casella senza confusione, le diamo un nome. Si dice prima la riga, contando dall'alto, e poi la colonna, contando da sinistra.",
+      "audio": "course/audio/01-02/m1.mp3",
+      "durationMs": 11184,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 10904
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "La casella in alto a sinistra è riga uno, colonna uno. In breve: erre uno, ci uno.",
+      "audio": "course/audio/01-02/m2.mp3",
+      "durationMs": 6696,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 6296
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c1"
+      ]
+    },
+    {
+      "text": "Qui c'è un cinque.",
+      "audio": "course/audio/01-02/m3.mp3",
+      "durationMs": 2184,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 1854
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c1"
+      ]
+    },
+    {
+      "text": "La casella al centro della griglia è riga cinque, colonna cinque.",
+      "audio": "course/audio/01-02/m4.mp3",
+      "durationMs": 5136,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 4866
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c5"
+      ]
+    },
+    {
+      "text": "È vuota. In questa lezione non dobbiamo ancora riempirla.",
+      "audio": "course/audio/01-02/m5.mp3",
+      "durationMs": 4488,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 4228
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c5"
+      ]
+    },
+    {
+      "text": "I riquadri si numerano come si legge: da uno a tre in alto, da quattro a sei in mezzo, da sette a nove in basso.",
+      "audio": "course/audio/01-02/m6.mp3",
+      "durationMs": 7488,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 6998
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 1",
+        "evidenzia riquadro 5",
+        "evidenzia riquadro 9"
+      ]
+    },
+    {
+      "text": "Il riquadro cinque è quello al centro, e contiene la casella riga cinque, colonna cinque.",
+      "audio": "course/audio/01-02/m7.mp3",
+      "durationMs": 6096,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 5846
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 5"
+      ]
+    },
+    {
+      "text": "Ricorda questo trucco: i riquadri sono come tre fasce di righe e tre fasce di colonne messe insieme. Ti servirà moltissimo.",
+      "audio": "course/audio/01-02/m8.mp3",
+      "durationMs": 8448,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 8158
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dov'è la casella riga tre, colonna sette?",
+      "choices": [
+        "terzo riquadro",
+        "terza riga, settima colonna",
+        "settima riga, terza colonna"
+      ],
+      "correct": 1,
+      "why": "Si dice prima la riga e poi la colonna."
+    },
+    {
+      "q": "In quale riquadro è la casella riga cinque, colonna cinque?",
+      "choices": [
+        "il quinto",
+        "il nono",
+        "il quarto"
+      ],
+      "correct": 0,
+      "why": "È la casella centrale, nel riquadro cinque."
+    },
+    {
+      "q": "Quanti numeri dati ha la riga uno?",
+      "choices": [
+        "quattro",
+        "tre",
+        "due"
+      ],
+      "correct": 1,
+      "why": "Nella riga uno ci sono 5, 3 e 7: tre numeri dati."
+    }
+  ]
+}

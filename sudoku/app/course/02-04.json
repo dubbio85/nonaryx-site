@@ -1,0 +1,141 @@
+{
+  "id": "02-04",
+  "title": "Quando scrivere le note e quando no",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Le note sono potenti, ma costano tempo. Scriverle sempre, tutte, è un errore. Vediamo quando servono.",
+      "audio": "course/audio/02-04/m1.mp3",
+      "durationMs": 8928,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8728
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Prima regola: finché la scansione trova mosse, non scrivere note. Scrivere note in questa griglia vorrebbe dire centocinquantatré piccoli numeri, per riempire cinquantuno caselle.",
+      "audio": "course/audio/02-04/m2.mp3",
+      "durationMs": 11736,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 11476
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Seconda regola: quando la scansione si ferma, scrivi le note. Ecco perché. Cerchiamo il cinque nel riquadro cinque.",
+      "audio": "course/audio/02-04/m3.mp3",
+      "durationMs": 7488,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 7288
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 5",
+        "evidenzia cifra 5"
+      ]
+    },
+    {
+      "text": "Può andare in tre caselle. La scansione qui non decide.",
+      "audio": "course/audio/02-04/m4.mp3",
+      "durationMs": 4296,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 3616
+        }
+      ],
+      "scene": [
+        "evidenzia cella r4c4",
+        "evidenzia cella r5c5",
+        "evidenzia cella r6c4"
+      ]
+    },
+    {
+      "text": "Ma guarda la casella centrale con le note. Ha un solo candidato: il cinque.",
+      "audio": "course/audio/02-04/m5.mp3",
+      "durationMs": 5688,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 5428
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r5c5: 5"
+      ]
+    },
+    {
+      "text": "È un singolo nudo. Si vede soltanto con le note.",
+      "audio": "course/audio/02-04/m6.mp3",
+      "durationMs": 4008,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 3808
+        }
+      ],
+      "scene": [
+        "scrivi r5c5=5"
+      ]
+    },
+    {
+      "text": "Ci sono tre modi di usarle. Note complete, in tutta la griglia, per le partite difficili. Note parziali, solo in un riquadro o in una riga, quando ti serve capire un punto. E note solo sulle coppie: le caselle con due candidati, che sono le più utili per le tecniche che vedremo. In questa griglia sono tredici.",
+      "audio": "course/audio/02-04/m7.mp3",
+      "durationMs": 19776,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 19576
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quando conviene scrivere le note?",
+      "choices": [
+        "mai",
+        "quando la scansione non trova più mosse",
+        "sempre, prima di tutto"
+      ],
+      "correct": 1,
+      "why": "Le note servono a trovare ciò che la scansione non vede."
+    },
+    {
+      "q": "Che tipo di mossa si vede solo con le note?",
+      "choices": [
+        "il singolo nascosto in un riquadro",
+        "il singolo nudo",
+        "l'ultima cella di una riga"
+      ],
+      "correct": 1,
+      "why": "Il singolo nudo guarda una casella con un solo candidato, e per saperlo bisogna averli scritti."
+    },
+    {
+      "q": "Le note parziali sono...",
+      "choices": [
+        "note scritte a metà",
+        "note scritte solo dove servono",
+        "note sbagliate"
+      ],
+      "correct": 1,
+      "why": "Si scrivono in un riquadro o in una riga, per risparmiare tempo."
+    }
+  ]
+}

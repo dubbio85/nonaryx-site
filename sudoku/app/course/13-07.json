@@ -1,0 +1,132 @@
+{
+  "id": "13-07",
+  "title": "Costruire un Sudoku tuo e farlo provare a un amico",
+  "grid": "003690427050000003000300000006700000000060200420000960004083600000072080080000000",
+  "steps": [
+    {
+      "text": "Adesso tocca a te. Costruire un Sudoku è il modo più veloce per capire come è fatto. Ti dico una ricetta in quattro passi.",
+      "audio": "course/audio/13-07/m1.mp3",
+      "durationMs": 8736,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8326
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Primo: scegli un seme, cioè un'idea. Per esempio, una cifra che non comparirà fra i numeri dati. In questa griglia manca l'uno. Provo a evidenziarlo, e infatti non si accende nessuna casella.",
+      "audio": "course/audio/13-07/m2.mp3",
+      "durationMs": 14448,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14258
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 1"
+      ]
+    },
+    {
+      "text": "Chi la risolve sa subito che c'è qualcosa da cercare. Da dove comincio? Il primo passo c'è, ed è proprio un uno: riga uno, colonna due.",
+      "audio": "course/audio/13-07/m3.mp3",
+      "durationMs": 10488,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 10258
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r1c2",
+        "scrivi r1c2=1"
+      ]
+    },
+    {
+      "text": "Secondo: costruisci la griglia completa e togli i numeri a coppie opposte, o uno alla volta, controllando sempre l'unicità. Una griglia come questa ha venticinque numeri dati e una sola soluzione.",
+      "audio": "course/audio/13-07/m4.mp3",
+      "durationMs": 13608,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 13368
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Terzo: valuta. Fai fare al tuo risolutore solo singoli. Questa si completa in cinquantasei passi senza tecniche difficili, quindi è adatta a chi comincia. Se i singoli non bastano, la griglia è più difficile, e decidi tu se ti va bene.",
+      "audio": "course/audio/13-07/m5.mp3",
+      "durationMs": 14136,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 13926
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Quarto: falla provare a un amico. Non dirgli niente. Guarda dove si ferma, quanto tempo ci mette, e dove sbaglia. Lì c'è la parte da correggere: togli o aggiungi un numero, ricontrolla l'unicità, e prova di nuovo.",
+      "audio": "course/audio/13-07/m6.mp3",
+      "durationMs": 15936,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 15686
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Costruire insegna una cosa in più: quando in gara sbagli e la griglia si rompe, sai riparare. Perché sai come si rompe una griglia.",
+      "audio": "course/audio/13-07/m7.mp3",
+      "durationMs": 7968,
+      "markers": [],
+      "scene": []
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa vuol dire usare una cifra assente come seme?",
+      "choices": [
+        "scrivere la stessa cifra ovunque",
+        "scegliere una cifra che non compare fra i numeri dati, così chi risolve sa che dovrà cercarla",
+        "togliere tutte le cifre"
+      ],
+      "correct": 1,
+      "why": "È un'idea di costruzione: la cifra mancante dà al solutore una cosa precisa da cercare."
+    },
+    {
+      "q": "Dopo aver tolto un numero da una griglia costruita, cosa devi controllare?",
+      "choices": [
+        "che la soluzione sia ancora una sola",
+        "che la griglia sia simmetrica",
+        "che sia più colorata"
+      ],
+      "correct": 0,
+      "why": "L'unicità è la regola fondamentale."
+    },
+    {
+      "q": "Perché far provare la tua griglia a un amico?",
+      "choices": [
+        "per vedere dove si blocca e correggere i punti deboli",
+        "per fargli vincere un premio",
+        "per non doverla controllare tu"
+      ],
+      "correct": 0,
+      "why": "Chi risolve mostra i passaggi che il costruttore non vede."
+    }
+  ]
+}

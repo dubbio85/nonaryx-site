@@ -1,0 +1,167 @@
+{
+  "id": "07-10",
+  "title": "Esercizio guidato: tre catene in una griglia",
+  "grid": "000961000003284000009357084005009070006540000198673542000490000904036725360705498",
+  "steps": [
+    {
+      "text": "Allenamento guidato: una sola griglia, tre catene diverse, tre eliminazioni. Prima una X-Chain, poi una XY-Chain, infine una AIC. Ogni volta: cerca gli estremi, controlla i link, togli.",
+      "audio": "course/audio/07-10/m1.mp3",
+      "durationMs": 14304,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 14044
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "La X-Chain. Parte dall'uno in riga otto, colonna quattro e arriva all'uno in riga quattro, colonna cinque, con tre link forti e due deboli alternati. I due estremi non possono essere falsi insieme. L'uno in riga quattro, colonna quattro li vede entrambi: via.",
+      "audio": "course/audio/07-10/m2.mp3",
+      "durationMs": 18936,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 18686
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r8c4: 1 8",
+        "colora candidato r8c4 1 blu",
+        "note r8c2: 1 8",
+        "colora candidato r8c2 1 arancio",
+        "note r7c3: 1 2 7",
+        "colora candidato r7c3 1 blu",
+        "note r9c3: 1 2",
+        "colora candidato r9c3 1 arancio",
+        "note r9c5: 1 2",
+        "colora candidato r9c5 1 blu",
+        "note r4c5: 1 2",
+        "colora candidato r4c5 1 arancio",
+        "link forte r8c4:1 - r8c2:1",
+        "link debole r8c2:1 - r7c3:1",
+        "link forte r7c3:1 - r9c3:1",
+        "link debole r9c3:1 - r9c5:1",
+        "link forte r9c5:1 - r4c5:1",
+        "note r4c4: 1 8",
+        "togli r4c4: 1"
+      ]
+    },
+    {
+      "text": "La XY-Chain. Parte dal tre in riga uno, colonna nove e arriva al tre in riga uno, colonna sette, con tre link forti e due deboli alternati. I due estremi non possono essere falsi insieme. Il tre in riga uno, colonna otto li vede entrambi: via.",
+      "audio": "course/audio/07-10/m3.mp3",
+      "durationMs": 17688,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 17478
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r1c9: 3 7",
+        "colora candidato r1c9 3 blu",
+        "note r1c9: 3 7",
+        "colora candidato r1c9 7 arancio",
+        "note r1c3: 2 7",
+        "colora candidato r1c3 7 blu",
+        "note r1c3: 2 7",
+        "colora candidato r1c3 2 arancio",
+        "note r1c7: 2 3",
+        "colora candidato r1c7 2 blu",
+        "note r1c7: 2 3",
+        "colora candidato r1c7 3 arancio",
+        "evidenzia cella r1c9",
+        "link debole r1c9:7 - r1c3:7",
+        "evidenzia cella r1c3",
+        "link debole r1c3:2 - r1c7:2",
+        "evidenzia cella r1c7",
+        "note r1c8: 3 5",
+        "togli r1c8: 3"
+      ]
+    },
+    {
+      "text": "La AIC. Parte dall'otto in riga quattro, colonna sette e arriva all'uno in riga quattro, colonna cinque, con tre link forti e due deboli alternati. I due estremi non possono essere falsi insieme. L'uno in riga quattro, colonna sette li vede entrambi: via.",
+      "audio": "course/audio/07-10/m4.mp3",
+      "durationMs": 18288,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 18068
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r4c7: 1 3 6 8",
+        "colora candidato r4c7 8 blu",
+        "note r4c4: 1 8",
+        "colora candidato r4c4 8 arancio",
+        "note r5c6: 2 8",
+        "colora candidato r5c6 8 blu",
+        "note r5c6: 2 8",
+        "colora candidato r5c6 2 arancio",
+        "note r4c5: 1 2",
+        "colora candidato r4c5 2 blu",
+        "note r4c5: 1 2",
+        "colora candidato r4c5 1 arancio",
+        "link forte r4c7:8 - r4c4:8",
+        "link debole r4c4:8 - r5c6:8",
+        "evidenzia cella r5c6",
+        "link debole r5c6:2 - r4c5:2",
+        "evidenzia cella r4c5",
+        "note r4c7: 1 3 6 8",
+        "togli r4c7: 1"
+      ]
+    },
+    {
+      "text": "Tre catene, tre tecniche, una griglia sola. Ripassa il metodo: estremi, link, verifica, eliminazione.",
+      "audio": "course/audio/07-10/m5.mp3",
+      "durationMs": 8664,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 8394
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In che ordine si controlla una catena?",
+      "choices": [
+        "eliminazione, estremi, link",
+        "a caso",
+        "estremi, link, eliminazione"
+      ],
+      "correct": 2,
+      "why": "Si controllano prima gli estremi forti, poi i link, infine la casella da togliere."
+    },
+    {
+      "q": "Quale tipo di catena usa solo caselle con due candidati?",
+      "choices": [
+        "X-Chain",
+        "nessuna",
+        "XY-Chain"
+      ],
+      "correct": 2,
+      "why": "L'XY-Chain usa caselle bivalenti."
+    },
+    {
+      "q": "Quale catena lavora su una cifra sola?",
+      "choices": [
+        "X-Chain",
+        "XY-Chain",
+        "AIC con gruppi"
+      ],
+      "correct": 0,
+      "why": "Tutti i nodi hanno la stessa cifra."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": "08-04",
+  "title": "ALS Chain",
+  "grid": "007615423165432879342090001450280016020061004671543298700154082200070145514020907",
+  "steps": [
+    {
+      "text": "La catena di ALS è la sorella lunga dell'ALS-XY-Wing. Invece di tre insiemi, ne mettiamo in fila quattro o più. Ogni coppia vicina ha una cifra collegante, e due vicini consecutivi usano cifre collegante diverse. Alla fine, il primo e l'ultimo hanno una cifra comune.",
+      "audio": "course/audio/08-04/m1.mp3",
+      "durationMs": 21408,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 21178
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Insieme A: la casella riga tre, colonna quattro, con soli due candidati: sette e otto.",
+      "audio": "course/audio/08-04/m2.mp3",
+      "durationMs": 6384,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 6084
+        }
+      ],
+      "scene": [
+        "note r3c4: 7 8",
+        "colora r3c4 blu"
+      ]
+    },
+    {
+      "text": "Insieme B: la casella riga tre, colonna sei, con soli due candidati: sette e otto.",
+      "audio": "course/audio/08-04/m3.mp3",
+      "durationMs": 6624,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 6294
+        }
+      ],
+      "scene": [
+        "note r3c6: 7 8",
+        "colora r3c6 verde"
+      ]
+    },
+    {
+      "text": "Insieme C: la casella riga nove, colonna sei, con soli due candidati: sei e otto.",
+      "audio": "course/audio/08-04/m4.mp3",
+      "durationMs": 6336,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 6046
+        }
+      ],
+      "scene": [
+        "note r9c6: 6 8",
+        "colora r9c6 giallo"
+      ]
+    },
+    {
+      "text": "Insieme D: due caselle nella riga nove: riga nove, colonna quattro e riga nove, colonna otto. Insieme hanno tre cifre: tre, sei e otto.",
+      "audio": "course/audio/08-04/m5.mp3",
+      "durationMs": 11256,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 11006
+        }
+      ],
+      "scene": [
+        "note r9c4: 3 8",
+        "colora r9c4 viola",
+        "note r9c8: 3 6",
+        "colora r9c8 viola"
+      ]
+    },
+    {
+      "text": "Le cifre collegante sono il sette tra A e B, l'otto tra B e C, il sei tra C e D. Sono tre cifre una dopo l'altra, mai due uguali di fila.",
+      "audio": "course/audio/08-04/m6.mp3",
+      "durationMs": 10704,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 10444
+        }
+      ],
+      "scene": [
+        "colora candidato r3c4 7 viola",
+        "colora candidato r3c6 7 viola",
+        "colora candidato r3c6 8 arancio",
+        "colora candidato r9c6 8 arancio",
+        "colora candidato r9c6 6 viola",
+        "colora candidato r9c8 6 viola"
+      ]
+    },
+    {
+      "text": "Se A non contiene l'otto, contiene il sette. Allora B perde il sette e contiene l'otto. Allora C perde l'otto e contiene il sei. Allora D perde il sei e contiene l'otto. Quindi l'otto sta in A o in D.",
+      "audio": "course/audio/08-04/m7.mp3",
+      "durationMs": 13848,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 13638
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r3c4 8 rosso",
+        "colora candidato r9c4 8 rosso"
+      ]
+    },
+    {
+      "text": "Chi vede tutte le caselle con l'otto di A e di D non può averlo. Togliamo l'otto in riga otto, colonna quattro.",
+      "audio": "course/audio/08-04/m8.mp3",
+      "durationMs": 6864,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 6664
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r3c4 8 rosso",
+        "colora candidato r9c4 8 rosso",
+        "note r8c4: 3 8 9",
+        "togli r8c4: 8"
+      ]
+    },
+    {
+      "text": "Con gli ALS le catene diventano lunghissime. Per questo sono un'arma da gara, ma si usano solo quando le tecniche più corte sono finite.",
+      "audio": "course/audio/08-04/m9.mp3",
+      "durationMs": 9048,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 8728
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cosa cambia tra l'ALS-XY-Wing e la catena di ALS?",
+      "choices": [
+        "la catena ha più insiemi in fila",
+        "si usano solo caselle",
+        "non c'è la cifra comune"
+      ],
+      "correct": 0,
+      "why": "La regola è la stessa, con più anelli."
+    },
+    {
+      "q": "Due cifre collegante vicine nella catena...",
+      "choices": [
+        "non esistono",
+        "devono essere diverse",
+        "devono essere uguali"
+      ],
+      "correct": 1,
+      "why": "Se fossero uguali, l'insieme in mezzo non potrebbe passare il testimone."
+    },
+    {
+      "q": "Che cosa hanno in comune il primo e l'ultimo insieme?",
+      "choices": [
+        "una cifra, che sta in uno dei due",
+        "nessuna cifra",
+        "tutte le cifre"
+      ],
+      "correct": 0,
+      "why": "Quella cifra è il bersaglio dell'eliminazione."
+    }
+  ]
+}

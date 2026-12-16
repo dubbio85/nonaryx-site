@@ -1,0 +1,148 @@
+{
+  "id": "05-05",
+  "title": "Remote Pairs: la catena di coppie uguali",
+  "grid": "018934720372856491409217083107498030986370014043160879794621358835749162001583947",
+  "steps": [
+    {
+      "text": "Nei Remote Pairs ci sono più celle con la stessa identica coppia, cinque e sei, messe in fila. Ogni cella vede la successiva. Guarda la catena.",
+      "audio": "course/audio/05-05/m1.mp3",
+      "durationMs": 9624,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 9384
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "note r3c2: 5 6",
+        "note r1c1: 5 6",
+        "note r1c9: 5 6",
+        "note r4c9: 5 6"
+      ]
+    },
+    {
+      "text": "La catena è: riga tre, colonna due, riga uno, colonna uno, riga uno, colonna nove, riga quattro, colonna nove.",
+      "audio": "course/audio/05-05/m2.mp3",
+      "durationMs": 9984,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 9594
+        }
+      ],
+      "scene": [
+        "colora r3c2 blu",
+        "colora r1c1 verde",
+        "colora r1c9 blu",
+        "colora r4c9 verde"
+      ]
+    },
+    {
+      "text": "Le celle vicine si vedono, quindi non possono avere la stessa cifra. Se la prima è cinque, la seconda è sei, la terza di nuovo cinque, e così via. Le cifre si alternano.",
+      "audio": "course/audio/05-05/m3.mp3",
+      "durationMs": 11544,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 11324
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c2",
+        "evidenzia cella r1c1"
+      ]
+    },
+    {
+      "text": "Prendi la prima e l'ultima: sono a distanza dispari, quindi una è cinque e l'altra sei. Qualunque cella le veda tutte e due non può avere né l'una né l'altra cifra.",
+      "audio": "course/audio/05-05/m4.mp3",
+      "durationMs": 10344,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10074
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r3c2",
+        "evidenzia cella r4c9"
+      ]
+    },
+    {
+      "text": "Qui la cella è riga quattro, colonna due. Ha il candidato cinque.",
+      "audio": "course/audio/05-05/m5.mp3",
+      "durationMs": 6744,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 6084
+        }
+      ],
+      "scene": [
+        "evidenzia cella r4c2",
+        "note r4c2: 2 5"
+      ]
+    },
+    {
+      "text": "Togliamo il cinque da riga quattro, colonna due.",
+      "audio": "course/audio/05-05/m6.mp3",
+      "durationMs": 3888,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 3498
+        }
+      ],
+      "scene": [
+        "togli r4c2: 5"
+      ]
+    },
+    {
+      "text": "Una catena lunga di coppie uguali fa sempre così: le due cifre si scambiano a ogni passo.",
+      "audio": "course/audio/05-05/m7.mp3",
+      "durationMs": 5784,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 5544
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa hanno in comune le celle della catena?",
+      "choices": [
+        "lo stesso riquadro",
+        "la stessa coppia di candidati",
+        "la stessa riga"
+      ],
+      "correct": 1,
+      "why": "Sono tutte celle con la stessa coppia, che si vedono a catena."
+    },
+    {
+      "q": "Cosa fanno le cifre lungo la catena?",
+      "choices": [
+        "restano uguali",
+        "spariscono",
+        "si alternano"
+      ],
+      "correct": 2,
+      "why": "Due celle vicine si vedono e hanno cifre diverse."
+    },
+    {
+      "q": "Cosa perde una cella che vede la prima e l'ultima cella a distanza dispari?",
+      "choices": [
+        "nessuna",
+        "solo una",
+        "entrambe le cifre della coppia"
+      ],
+      "correct": 2,
+      "why": "Una delle due celle è la prima cifra e l'altra la seconda."
+    }
+  ]
+}

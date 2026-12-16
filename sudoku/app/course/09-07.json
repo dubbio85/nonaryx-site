@@ -1,0 +1,140 @@
+{
+  "id": "09-07",
+  "title": "Analisi di una partita — leggere cosa ha fatto il risolutore",
+  "grid": "009260005805000091041905000050700028000500900423000000007100640082340510090650000",
+  "steps": [
+    {
+      "text": "Dopo una partita difficile vale la pena fare una cosa che quasi nessuno fa: analizzarla. Si prende il percorso del risolutore e lo si confronta con il proprio.",
+      "audio": "course/audio/09-07/m1.mp3",
+      "durationMs": 8976,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8926
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Prendiamo questa griglia. Il risolutore parte dai singoli e ne scrive ventotto di fila. Non c'è nessun trucco: sono tutti singoli nudi o nascosti. Ma la partita non è finita: restano diciannove caselle vuote.",
+      "audio": "course/audio/09-07/m2.mp3",
+      "durationMs": 14136,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 13876
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "A questo punto il risolutore si ferma. Nessun candidato bloccato, nessuna coppia, nessun pesce. L'unica mossa che resta è una forzatura. Dove? In riga tre, colonna sette, che ha il tre e il sette.",
+      "audio": "course/audio/09-07/m3.mp3",
+      "durationMs": 15984,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 15764
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c7",
+        "note r3c7: 3 7"
+      ]
+    },
+    {
+      "text": "Con il sette, i singoli scrivono una catena lunga, fino a lasciare la casella riga otto, colonna nove, senza candidati. Assurdo. Quindi in riga tre, colonna sette, va il tre.",
+      "audio": "course/audio/09-07/m4.mp3",
+      "durationMs": 13416,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 13186
+        }
+      ],
+      "scene": [
+        "colora candidato r3c7 7 rosso",
+        "colora candidato r3c7 3 verde",
+        "evidenzia cella r8c9"
+      ]
+    },
+    {
+      "text": "E ora viene la parte bella. Dopo il tre, i diciannove singoli finiscono la griglia da soli, uno dopo l'altro. Tutta la difficoltà era in quella mossa.",
+      "audio": "course/audio/09-07/m5.mp3",
+      "durationMs": 10608,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10448
+        }
+      ],
+      "scene": [
+        "scrivi r3c7=3"
+      ]
+    },
+    {
+      "text": "Come si usa questo? Tu giochi la tua partita, poi guardi il percorso del risolutore e ti fai tre domande. Dove mi sono fermato io? Dove si è fermato lui? Quando ho trovato qualcosa che lui non ha trovato, o viceversa?",
+      "audio": "course/audio/09-07/m6.mp3",
+      "durationMs": 12888,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 12708
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Quasi sempre scopri che ti fermi nello stesso punto, ma lì il risolutore sa dove provare, e tu no. Quel punto è il tuo lavoro: è la mossa che devi allenare. Annotala, e la prossima volta cercala per prima.",
+      "audio": "course/audio/09-07/m7.mp3",
+      "durationMs": 14904,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 14684
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dove sta la difficoltà di questa partita?",
+      "choices": [
+        "nell'ultima casella",
+        "in una sola forzatura a metà percorso",
+        "in tutti i singoli"
+      ],
+      "correct": 1,
+      "why": "Dopo 28 singoli serve una forzatura; poi 19 singoli la finiscono."
+    },
+    {
+      "q": "Con il sette in riga tre, colonna sette, cosa succede?",
+      "choices": [
+        "non succede niente",
+        "porta a una casella senza candidati",
+        "riempie la griglia"
+      ],
+      "correct": 1,
+      "why": "La catena di singoli lascia riga otto, colonna nove, senza candidati: l'ipotesi è falsa."
+    },
+    {
+      "q": "A cosa serve confrontare il proprio percorso con quello del risolutore?",
+      "choices": [
+        "a battere il risolutore",
+        "a copiare le mosse",
+        "a trovare il punto in cui ci si ferma e a capire cosa manca"
+      ],
+      "correct": 2,
+      "why": "Il confronto mostra la mossa da allenare."
+    }
+  ]
+}

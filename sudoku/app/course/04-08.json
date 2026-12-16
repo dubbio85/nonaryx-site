@@ -1,0 +1,181 @@
+{
+  "id": "04-08",
+  "title": "Swordfish",
+  "grid": "219456387008319004403782901984260103620143098301890642836501409040938016190604835",
+  "steps": [
+    {
+      "text": "Lo Swordfish, pesce spada. È un X-Wing con tre righe e tre colonne. Guardiamo il cinque.",
+      "audio": "course/audio/04-08/m1.mp3",
+      "durationMs": 7584,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 7294
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 5"
+      ]
+    },
+    {
+      "text": "Riga tre: il cinque ha due posti, colonna due e colonna otto.",
+      "audio": "course/audio/04-08/m2.mp3",
+      "durationMs": 5016,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 4776
+        }
+      ],
+      "scene": [
+        "evidenzia riga 3",
+        "note r3c2: 5 6",
+        "note r3c8: 5 6",
+        "colora candidato r3c2 5 verde",
+        "colora candidato r3c8 5 verde"
+      ]
+    },
+    {
+      "text": "Riga quattro: colonna sei e colonna otto.",
+      "audio": "course/audio/04-08/m3.mp3",
+      "durationMs": 4176,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 3786
+        }
+      ],
+      "scene": [
+        "evidenzia riga 4",
+        "note r4c6: 5 7",
+        "note r4c8: 5 7",
+        "colora candidato r4c6 5 verde",
+        "colora candidato r4c8 5 verde"
+      ]
+    },
+    {
+      "text": "Riga sei: colonna due e colonna sei.",
+      "audio": "course/audio/04-08/m4.mp3",
+      "durationMs": 3624,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 3354
+        }
+      ],
+      "scene": [
+        "evidenzia riga 6",
+        "note r6c2: 5 7",
+        "note r6c6: 5 7",
+        "colora candidato r6c2 5 verde",
+        "colora candidato r6c6 5 verde"
+      ]
+    },
+    {
+      "text": "Tre righe. In tutto usano solo tre colonne: la due, la sei e la otto. Ogni riga ha due posti, ma non sempre le stesse due. Per questo non è un X-Wing.",
+      "audio": "course/audio/04-08/m5.mp3",
+      "durationMs": 11016,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10966
+        }
+      ],
+      "scene": [
+        "schema swordfish"
+      ]
+    },
+    {
+      "text": "Ragiona. Le tre righe hanno bisogno di tre cinque. Possono metterli solo in queste tre colonne. Quindi ogni colonna ne prende uno, e uno solo. Il cinque di ogni colonna è dentro lo schema.",
+      "audio": "course/audio/04-08/m6.mp3",
+      "durationMs": 13296,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 13056
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "schema swordfish"
+      ]
+    },
+    {
+      "text": "Allora nelle colonne due e otto, fuori dalle tre righe, non servono altri cinque. Riga due, colonna due: via.",
+      "audio": "course/audio/04-08/m7.mp3",
+      "durationMs": 7848,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 7598
+        }
+      ],
+      "scene": [
+        "note r2c2: 5 6 7",
+        "togli r2c2: 5"
+      ]
+    },
+    {
+      "text": "Riga due, colonna otto: via.",
+      "audio": "course/audio/04-08/m8.mp3",
+      "durationMs": 2976,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 2796
+        }
+      ],
+      "scene": [
+        "note r2c8: 2 5 6",
+        "togli r2c8: 5"
+      ]
+    },
+    {
+      "text": "Riassunto: tre righe, tre colonne in tutto, ogni riga con due o tre posti. Si toglie dal resto delle colonne.",
+      "audio": "course/audio/04-08/m9.mp3",
+      "durationMs": 6768,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 6528
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quante righe e colonne ha uno Swordfish?",
+      "choices": [
+        "quattro",
+        "tre righe che usano in tutto tre colonne",
+        "due righe e due colonne"
+      ],
+      "correct": 1,
+      "why": "È l'X-Wing allargato."
+    },
+    {
+      "q": "Ogni riga deve avere gli stessi due posti?",
+      "choices": [
+        "solo la prima",
+        "sì",
+        "no, basta che in tutto siano tre colonne"
+      ],
+      "correct": 2,
+      "why": "I posti possono variare."
+    },
+    {
+      "q": "Dove si toglie il cinque?",
+      "choices": [
+        "dal resto delle tre colonne",
+        "dai nove angoli",
+        "dalle tre righe"
+      ],
+      "correct": 0,
+      "why": "Le tre righe usano già un cinque per colonna."
+    }
+  ]
+}

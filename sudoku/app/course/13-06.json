@@ -1,0 +1,116 @@
+{
+  "id": "13-06",
+  "title": "Come il nostro gioco sceglie e valuta le partite",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Come fa il gioco a dare una partita facile o difficile? Con le stesse due idee che hai appena visto. Prima costruisce, poi misura.",
+      "audio": "course/audio/13-06/m1.mp3",
+      "durationMs": 8184,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8094
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Costruisce così. Parte da una griglia completa generata a caso. Poi toglie numeri in ordine casuale, uno alla volta, e ogni volta controlla con il backtracking che la soluzione resti una sola. Si ferma quando ha tolto abbastanza caselle e il livello è quello richiesto. Il livello facile ha almeno trenta caselle vuote, l'estremo almeno cinquantadue.",
+      "audio": "course/audio/13-06/m2.mp3",
+      "durationMs": 23088,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 22878
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "E il seme? Ogni partita nasce da un numero, il seme. Con lo stesso seme e lo stesso livello esce sempre la stessa griglia. Per questo una sfida può essere mandata a un amico: basta scambiarsi il numero.",
+      "audio": "course/audio/13-06/m3.mp3",
+      "durationMs": 14688,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 14488
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Poi misura. Un risolutore logico risolve la griglia usando sempre la tecnica più semplice che trova. Prima i singoli, poi i candidati bloccati, le coppie, le triple, e solo alla fine l'X-Wing. Ogni passo ha un peso: un singolo nudo uno, un singolo nascosto due, un X-Wing trenta. Si sommano i pesi, con un piccolo extra per i candidati tolti.",
+      "audio": "course/audio/13-06/m4.mp3",
+      "durationMs": 26736,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 26526
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Se il totale è basso la griglia è facile, poi media, poi difficile. Se serve un X-Wing, o se questo risolutore si ferma prima della fine, la griglia è esperta o estrema. Capisci il limite: il gioco conosce otto tecniche per valutare. Questo corso ne insegna molte di più.",
+      "audio": "course/audio/13-06/m5.mp3",
+      "durationMs": 17448,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 17248
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Quindi estremo, nel gioco, può voler dire solo che il giudice non conosce la tecnica giusta. Quando la conosci tu, quella griglia diventa semplice.",
+      "audio": "course/audio/13-06/m6.mp3",
+      "durationMs": 9648,
+      "markers": [],
+      "scene": []
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Con lo stesso seme e lo stesso livello, cosa succede?",
+      "choices": [
+        "esce una griglia sempre diversa",
+        "esce sempre la stessa griglia",
+        "il gioco si blocca"
+      ],
+      "correct": 1,
+      "why": "Il seme determina tutto, per questo si può condividere una sfida."
+    },
+    {
+      "q": "Come valuta il gioco la difficoltà di una griglia?",
+      "choices": [
+        "chiede ai giocatori",
+        "un risolutore logico somma un peso per ogni passo, più semplici i singoli e più pesante l'X-Wing",
+        "conta solo i numeri dati"
+      ],
+      "correct": 1,
+      "why": "È il totale dei pesi dei passi logici a decidere il livello."
+    },
+    {
+      "q": "Perché una griglia classificata come estrema può diventare facile per te?",
+      "choices": [
+        "perché il gioco valuta con poche tecniche, e tu ne conosci altre",
+        "perché la griglia è sbagliata",
+        "perché i numeri cambiano"
+      ],
+      "correct": 0,
+      "why": "Il giudizio dipende dalle tecniche note al risolutore: se tu ne conosci di più, il passo difficile può sparire."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "13-02",
+  "title": "Il minimo di numeri dati",
+  "grid": "000000010400000000020000000000050407008000300001090000300400200050100000000806000",
+  "steps": [
+    {
+      "text": "Qual è il numero minimo di numeri dati con cui un Sudoku può avere una sola soluzione? Per anni nessuno lo sapeva. Oggi si sa: diciassette.",
+      "audio": "course/audio/13-02/m1.mp3",
+      "durationMs": 7728,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 7628
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Questa griglia ne ha esattamente diciassette. Ho controllato con un programma: ha una sola soluzione. E ho controllato anche un'altra cosa. Prendiamo il primo numero dato, l'uno in alto, riga uno, colonna otto.",
+      "audio": "course/audio/13-02/m2.mp3",
+      "durationMs": 14088,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 13838
+        }
+      ],
+      "scene": [
+        "evidenzia cella r1c8"
+      ]
+    },
+    {
+      "text": "Se lo togliamo, le soluzioni diventano più di una. Lo stesso succede con ognuno degli altri sedici. Ogni numero è indispensabile. Una griglia così si dice minimale.",
+      "audio": "course/audio/13-02/m3.mp3",
+      "durationMs": 11448,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 11438
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Con sedici numeri, invece, nessuno è mai riuscito a trovarne una a soluzione unica. Nel dodici due gruppi di ricercatori hanno dimostrato, con una ricerca enorme fatta al computer, che non esiste. Questo però non lo abbiamo ricontrollato noi: lo riportiamo dalla ricerca.",
+      "audio": "course/audio/13-02/m4.mp3",
+      "durationMs": 18288,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 18088
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "C'è anche una regola che puoi capire da solo. Servono almeno otto cifre diverse fra i dati. Perché? Se due cifre mancano del tutto, per esempio l'otto e il nove, in ogni soluzione puoi scambiarli dappertutto e ottieni un'altra soluzione valida. Con una sola cifra assente, invece, una griglia a soluzione unica esiste.",
+      "audio": "course/audio/13-02/m5.mp3",
+      "durationMs": 20688,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 20468
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 8"
+      ]
+    },
+    {
+      "text": "Ricorda però che diciassette è un minimo teorico. I Sudoku che giochi hanno molti più numeri, di solito fra venti e trenta, perché devono poter essere risolti da una persona.",
+      "audio": "course/audio/13-02/m6.mp3",
+      "durationMs": 11784,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 11534
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Qual è il minimo di numeri dati noto per un Sudoku con una sola soluzione?",
+      "choices": [
+        "17",
+        "30",
+        "9"
+      ],
+      "correct": 0,
+      "why": "Diciassette: con sedici nessuno ne ha trovato uno, e una ricerca al computer ha mostrato che non esiste."
+    },
+    {
+      "q": "Perché non può mancare più di una cifra fra i numeri dati?",
+      "choices": [
+        "perché la griglia sarebbe troppo facile",
+        "perché le regole lo vietano",
+        "perché scambiando le due cifre mancanti in una soluzione si ottiene un'altra soluzione"
+      ],
+      "correct": 2,
+      "why": "Le due cifre assenti non sono distinguibili fra loro dai dati, quindi scambiandole la griglia resta corretta."
+    },
+    {
+      "q": "Cosa vuol dire che una griglia è minimale?",
+      "choices": [
+        "che ha pochissimi numeri",
+        "che ha solo singoli",
+        "che togliendo qualsiasi numero dato la soluzione non è più unica"
+      ],
+      "correct": 2,
+      "why": "Ogni numero dato è necessario: nessuno si può togliere senza perdere l'unicità."
+    }
+  ]
+}

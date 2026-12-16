@@ -1,0 +1,124 @@
+{
+  "id": "06-06",
+  "title": "Rettangoli unici e candidati mancanti",
+  "grid": "164358792985427163372961458237049810659812300418730029503070981801093000796180230",
+  "steps": [
+    {
+      "text": "I rettangoli unici hanno una condizione che spesso si dimentica: tutti e quattro gli angoli devono avere tutte e due le cifre della coppia tra i candidati. Se un angolo ne ha una sola, il rettangolo mortale non può formarsi, e la tecnica non vale.",
+      "audio": "course/audio/06-06/m1.mp3",
+      "durationMs": 14616,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 14406
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Guarda un caso giusto. Rettangolo riga cinque, colonna otto, riga cinque, colonna nove, riga otto, colonna otto e riga otto, colonna nove, coppia quattro e sette. Controlliamo i quattro angoli: ognuno ha il quattro e il sette.",
+      "audio": "course/audio/06-06/m2.mp3",
+      "durationMs": 17976,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 17736
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r5c8: 4 7",
+        "note r5c9: 4 7",
+        "note r8c8: 4 7",
+        "note r8c9: 4 5 6 7",
+        "colora r5c8 giallo",
+        "colora r5c9 giallo",
+        "colora r8c8 giallo",
+        "colora r8c9 giallo"
+      ]
+    },
+    {
+      "text": "Tre angoli hanno solo la coppia, riga otto, colonna nove ha cifre in più. Il tipo 1 è valido, e togliamo il quattro e il sette da riga otto, colonna nove. Questo vale perché una griglia ben fatta ha una sola soluzione.",
+      "audio": "course/audio/06-06/m3.mp3",
+      "durationMs": 14496,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 14236
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r5c8 verde",
+        "colora r5c9 verde",
+        "colora r8c8 verde",
+        "colora r8c9 rosso",
+        "togli r8c9: 4",
+        "togli r8c9: 7"
+      ]
+    },
+    {
+      "text": "Ora immagina che in uno degli angoli verdi mancasse il sette. Allora quella cella potrebbe essere solo quattro o qualche altra cifra, e non ci sarebbe modo di scambiare quattro e sette nei quattro angoli. Il rettangolo mortale non esisterebbe, e non potremmo togliere niente.",
+      "audio": "course/audio/06-06/m4.mp3",
+      "durationMs": 17184,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 16934
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia cella r5c8"
+      ]
+    },
+    {
+      "text": "Per questo le note devono essere complete e aggiornate. Una nota mancante per errore può farti vedere un rettangolo che non c'è, o non farti vedere uno che c'è. Prima di usare un rettangolo, controlla sempre le note dei quattro angoli.",
+      "audio": "course/audio/06-06/m5.mp3",
+      "durationMs": 14448,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 14258
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quali cifre devono avere i quattro angoli?",
+      "choices": [
+        "nessuna",
+        "almeno una",
+        "tutte e due le cifre della coppia"
+      ],
+      "correct": 2,
+      "why": "Serve che tutti possano essere sia l'una che l'altra."
+    },
+    {
+      "q": "Se un angolo non ha una delle due cifre cosa succede?",
+      "choices": [
+        "il rettangolo mortale non c'è e non si toglie nulla",
+        "la griglia è sbagliata",
+        "si toglie lo stesso"
+      ],
+      "correct": 0,
+      "why": "Senza lo scambio possibile, non ci sono due soluzioni."
+    },
+    {
+      "q": "Perché le note devono essere complete?",
+      "choices": [
+        "per non sbagliare il controllo del rettangolo",
+        "non serve",
+        "per scrivere più cifre"
+      ],
+      "correct": 0,
+      "why": "Una nota mancante può nascondere o inventare un rettangolo."
+    }
+  ]
+}

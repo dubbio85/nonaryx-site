@@ -1,0 +1,168 @@
+{
+  "id": "07-02",
+  "title": "X-Chain: una cifra sola",
+  "grid": "007615423165432879342090001450280016020061004671543298700154082200070145514020907",
+  "steps": [
+    {
+      "text": "L'X-Chain è la catena più semplice: tutti i nodi hanno la stessa cifra. I link forti sono le unità dove quella cifra ha solo due posti. I link deboli collegano due caselle che si vedono. Seguiamo una catena lunga con sei candidati.",
+      "audio": "course/audio/07-02/m1.mp3",
+      "durationMs": 16248,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 16028
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Partiamo dal tre in riga otto, colonna due. Nella colonna due il tre ha solo due posti: riga otto, colonna due e riga sette, colonna due. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-02/m2.mp3",
+      "durationMs": 14568,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14288
+        }
+      ],
+      "scene": [
+        "note r8c2: 3 8 9",
+        "colora candidato r8c2 3 blu",
+        "note r7c2: 3 9",
+        "colora candidato r7c2 3 arancio",
+        "link forte r8c2:3 - r7c2:3"
+      ]
+    },
+    {
+      "text": "Il tre in riga sette, colonna sette guarda il tre in riga sette, colonna due nella riga sette: non possono essere veri insieme. Link debole.",
+      "audio": "course/audio/07-02/m3.mp3",
+      "durationMs": 10128,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9858
+        }
+      ],
+      "scene": [
+        "note r7c7: 3 6",
+        "colora candidato r7c7 3 blu",
+        "link debole r7c2:3 - r7c7:3"
+      ]
+    },
+    {
+      "text": "Nel riquadro nove il tre ha solo due posti: riga sette, colonna sette e riga nove, colonna otto. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-02/m4.mp3",
+      "durationMs": 10896,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10606
+        }
+      ],
+      "scene": [
+        "note r9c8: 3 6",
+        "colora candidato r9c8 3 arancio",
+        "link forte r7c7:3 - r9c8:3"
+      ]
+    },
+    {
+      "text": "Il tre in riga nove, colonna quattro guarda il tre in riga nove, colonna otto nella riga nove: non possono essere veri insieme. Link debole.",
+      "audio": "course/audio/07-02/m5.mp3",
+      "durationMs": 9528,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 9288
+        }
+      ],
+      "scene": [
+        "note r9c4: 3 8",
+        "colora candidato r9c4 3 blu",
+        "link debole r9c8:3 - r9c4:3"
+      ]
+    },
+    {
+      "text": "Nella colonna quattro il tre ha solo due posti: riga nove, colonna quattro e riga otto, colonna quattro. Se non sta nel primo, sta nel secondo. Link forte.",
+      "audio": "course/audio/07-02/m6.mp3",
+      "durationMs": 11136,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 10886
+        }
+      ],
+      "scene": [
+        "note r8c4: 3 8 9",
+        "colora candidato r8c4 3 arancio",
+        "link forte r9c4:3 - r8c4:3"
+      ]
+    },
+    {
+      "text": "Riassumiamo. Il primo estremo, il tre in riga otto, colonna due, e l'ultimo, il tre in riga otto, colonna quattro, sono uniti da una catena che parte e finisce con un link forte: almeno uno dei due è vero. Un candidato che non può convivere con nessuno dei due è falso. Togliamo il tre in riga otto, colonna tre.",
+      "audio": "course/audio/07-02/m7.mp3",
+      "durationMs": 22536,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 22326
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r8c2 3 blu",
+        "colora candidato r8c4 3 blu",
+        "note r8c3: 3 6 8 9",
+        "togli r8c3: 3"
+      ]
+    },
+    {
+      "text": "Nota che non serve nessuna regola nuova: è lo stesso ragionamento dello skyscraper, con un anello in più. Per cercarla, scegli una cifra e segna dove ha solo due posti. Poi prova a collegare quelle coppie con link deboli.",
+      "audio": "course/audio/07-02/m8.mp3",
+      "durationMs": 13536,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 13306
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cosa hanno in comune tutti i nodi di una X-Chain?",
+      "choices": [
+        "la stessa cifra",
+        "la stessa riga",
+        "la stessa casella"
+      ],
+      "correct": 0,
+      "why": "In una X-Chain si lavora con una cifra sola, in caselle diverse."
+    },
+    {
+      "q": "Da dove vengono i link forti di una X-Chain?",
+      "choices": [
+        "da caselle con tre candidati",
+        "da unità dove la cifra ha solo due posti",
+        "da cifre già scritte"
+      ],
+      "correct": 1,
+      "why": "Il link forte nasce quando la cifra ha esattamente due posti in una riga, colonna o riquadro."
+    },
+    {
+      "q": "Una X-Chain di sei nodi ha quanti link forti?",
+      "choices": [
+        "due",
+        "sei",
+        "tre"
+      ],
+      "correct": 2,
+      "why": "Sei nodi, cinque link: forte, debole, forte, debole, forte. I forti sono tre."
+    }
+  ]
+}

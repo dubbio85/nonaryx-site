@@ -1,0 +1,154 @@
+{
+  "id": "05-09",
+  "title": "3D Medusa: colorare tutte le cifre insieme",
+  "grid": "423006517618357429597241368369502084054009032201403095006024850002605900005108206",
+  "steps": [
+    {
+      "text": "La 3D Medusa è la colorazione semplice, ma con tutte le cifre insieme. I colori passano da una cifra all'altra. Ci sono due tipi di link forti. Il primo: una cella con solo due candidati. Il secondo: una cifra che in una unità ha solo due posti.",
+      "audio": "course/audio/05-09/m1.mp3",
+      "durationMs": 18936,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 18736
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "note r1c4: 8 9",
+        "note r1c5: 8 9",
+        "note r5c4: 7 8",
+        "note r7c1: 1 7 9",
+        "note r7c4: 7 9",
+        "note r9c1: 7 9",
+        "note r9c5: 3 7 9"
+      ]
+    },
+    {
+      "text": "Partiamo da un candidato e coloriamo, alternando verde e rosso lungo i link. Ecco la catena completa.",
+      "audio": "course/audio/05-09/m2.mp3",
+      "durationMs": 6888,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 6688
+        }
+      ],
+      "scene": [
+        "colora candidato r1c4 8 verde",
+        "colora candidato r5c4 7 verde",
+        "colora candidato r1c5 9 verde",
+        "colora candidato r7c4 9 verde",
+        "colora candidato r9c1 9 verde",
+        "colora candidato r5c4 8 rosso",
+        "colora candidato r1c4 9 rosso",
+        "colora candidato r1c5 8 rosso",
+        "colora candidato r7c4 7 rosso",
+        "colora candidato r9c5 9 rosso",
+        "colora candidato r7c1 9 rosso",
+        "colora candidato r9c1 7 rosso"
+      ]
+    },
+    {
+      "text": "Come prima, un colore è tutto vero e l'altro tutto falso. Non sappiamo quale.",
+      "audio": "course/audio/05-09/m3.mp3",
+      "durationMs": 5976,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 5766
+        }
+      ],
+      "scene": [
+        "colora candidato r1c4 8 verde",
+        "colora candidato r5c4 7 verde",
+        "colora candidato r1c5 9 verde",
+        "colora candidato r7c4 9 verde",
+        "colora candidato r9c1 9 verde",
+        "colora candidato r5c4 8 rosso",
+        "colora candidato r1c4 9 rosso",
+        "colora candidato r1c5 8 rosso",
+        "colora candidato r7c4 7 rosso",
+        "colora candidato r9c5 9 rosso",
+        "colora candidato r7c1 9 rosso",
+        "colora candidato r9c1 7 rosso"
+      ]
+    },
+    {
+      "text": "Guarda il sette nella cella riga cinque, colonna uno. Vede il sette verde in riga cinque, colonna quattro e il sette rosso in riga nove, colonna uno.",
+      "audio": "course/audio/05-09/m4.mp3",
+      "durationMs": 10056,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 9786
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c1",
+        "evidenzia cella r5c4",
+        "evidenzia cella r9c1"
+      ]
+    },
+    {
+      "text": "Uno dei due colori è vero, quindi un sette sta in una di quelle due celle. La cella riga cinque, colonna uno le vede entrambe e non può essere sette. Lo togliamo.",
+      "audio": "course/audio/05-09/m5.mp3",
+      "durationMs": 10728,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10518
+        }
+      ],
+      "scene": [
+        "togli r5c1: 7"
+      ]
+    },
+    {
+      "text": "La Medusa ha altre regole, ma questa è la più semplice: chi vede la stessa cifra in tutti e due i colori perde quella cifra.",
+      "audio": "course/audio/05-09/m6.mp3",
+      "durationMs": 7848,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 7608
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In cosa è diversa la Medusa dalla colorazione semplice?",
+      "choices": [
+        "usa tre colori",
+        "usa una cifra sola",
+        "colora candidati di cifre diverse"
+      ],
+      "correct": 2,
+      "why": "I colori attraversano tutte le cifre, passando dalle celle con due candidati."
+    },
+    {
+      "q": "Quali sono i due tipi di link forti?",
+      "choices": [
+        "cella con due candidati, cifra con due posti in una unità",
+        "riquadro vuoto",
+        "riga piena, colonna piena"
+      ],
+      "correct": 0,
+      "why": "Sono i due modi in cui un candidato obbliga l'altro."
+    },
+    {
+      "q": "Chi perde una cifra?",
+      "choices": [
+        "chi vede quella cifra in tutti e due i colori",
+        "chi sta sul bordo",
+        "chi sta fuori dalla catena"
+      ],
+      "correct": 0,
+      "why": "Uno dei due colori è vero: quella cifra c'è sicuramente in una delle due celle."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "11-01",
+  "title": "Costanza — una piccola sessione ogni giorno",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "In questo modulo non si parla di griglie difficili, ma di te. Per diventare bravo conta più la costanza che la fatica. Meglio dieci minuti ogni giorno che due ore una volta al mese.",
+      "audio": "course/audio/11-01/m1.mp3",
+      "durationMs": 12336,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 12116
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Perché funziona? Perché il cervello impara a riconoscere le figure guardandole spesso. Se passano molti giorni, si perde il filo e si ricomincia quasi da capo. Questa è la regola del corso, non una legge della scienza: provala e guarda se per te è vero.",
+      "audio": "course/audio/11-01/m2.mp3",
+      "durationMs": 15264,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14984
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ecco una sessione piccola, di dieci minuti. Primo: due minuti per ripassare una tecnica già vista. Per esempio la scansione di una cifra.",
+      "audio": "course/audio/11-01/m3.mp3",
+      "durationMs": 9576,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9356
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 5"
+      ]
+    },
+    {
+      "text": "Secondo: sei minuti su una griglia vera, senza fretta. Terzo: due minuti per scrivere una sola frase su quello che hai imparato oggi. Basta questo.",
+      "audio": "course/audio/11-01/m4.mp3",
+      "durationMs": 10488,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10298
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 3",
+        "evidenzia cella r3c7",
+        "scrivi r3c7=5"
+      ]
+    },
+    {
+      "text": "Scegli un momento fisso: dopo il caffè, o prima di dormire. Un'abitudine si costruisce legandola a qualcosa che fai già.",
+      "audio": "course/audio/11-01/m5.mp3",
+      "durationMs": 8736,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 8506
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "E se salti un giorno? Non è un dramma. Il giorno dopo si riparte, senza recuperare e senza sensi di colpa. L'importante è non saltarne due di seguito.",
+      "audio": "course/audio/11-01/m6.mp3",
+      "durationMs": 9744,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 9624
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cosa conta di più per migliorare?",
+      "choices": [
+        "allenarsi poco ma spesso",
+        "solo leggere la teoria",
+        "una maratona al mese"
+      ],
+      "correct": 0,
+      "why": "Poco e spesso aiuta a riconoscere le figure: è la regola di metodo del corso."
+    },
+    {
+      "q": "Come si costruisce un'abitudine?",
+      "choices": [
+        "aspettando la voglia",
+        "legandola a un momento che hai già nella giornata",
+        "cambiando orario ogni giorno"
+      ],
+      "correct": 1,
+      "why": "Un momento fisso è un promemoria che non richiede forza di volontà."
+    },
+    {
+      "q": "Hai saltato un giorno. Cosa fai?",
+      "choices": [
+        "riparti il giorno dopo senza recuperare",
+        "abbandoni",
+        "fai quattro ore domani"
+      ],
+      "correct": 0,
+      "why": "Il piano regge a un giorno saltato; meglio non saltarne due di fila."
+    }
+  ]
+}

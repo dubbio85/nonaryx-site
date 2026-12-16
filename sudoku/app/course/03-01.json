@@ -1,0 +1,170 @@
+{
+  "id": "03-01",
+  "title": "Candidati bloccati, tipo 1 — quando un numero punta fuori dal riquadro",
+  "grid": "000325976259671834763948125620054319315269748090100562002590680506012490900406250",
+  "steps": [
+    {
+      "text": "Oggi una tecnica nuova. Si chiama candidato bloccato, o in inglese pointing, cioè puntare. Guardiamo il sette.",
+      "audio": "course/audio/03-01/m1.mp3",
+      "durationMs": 8664,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8434
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 7"
+      ]
+    },
+    {
+      "text": "Prendiamo il riquadro a sinistra, al centro: il riquadro quattro. Dove può andare il sette qui dentro?",
+      "audio": "course/audio/03-01/m2.mp3",
+      "durationMs": 7488,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 7238
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 4"
+      ]
+    },
+    {
+      "text": "Nella riga cinque c'è già un sette, quindi quella riga è fuori.",
+      "audio": "course/audio/03-01/m3.mp3",
+      "durationMs": 4704,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 4044
+        }
+      ],
+      "scene": [
+        "barra riga 5 nel riquadro 4"
+      ]
+    },
+    {
+      "text": "Nella colonna uno c'è già un sette, quindi anche quella è fuori.",
+      "audio": "course/audio/03-01/m4.mp3",
+      "durationMs": 3624,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 3414
+        }
+      ],
+      "scene": [
+        "barra colonna 1 nel riquadro 4"
+      ]
+    },
+    {
+      "text": "Restano due caselle: riga quattro, colonna tre, e riga sei, colonna tre. Sono nella stessa colonna.",
+      "audio": "course/audio/03-01/m5.mp3",
+      "durationMs": 8328,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 7448
+        }
+      ],
+      "scene": [
+        "note r4c3: 7 8",
+        "note r6c3: 4 7 8",
+        "evidenzia colonna 3"
+      ]
+    },
+    {
+      "text": "Non sappiamo quale delle due sia giusta. Ma il sette del riquadro sarà di sicuro in colonna tre.",
+      "audio": "course/audio/03-01/m6.mp3",
+      "durationMs": 6696,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 6446
+        }
+      ],
+      "scene": [
+        "evidenzia cella r4c3",
+        "evidenzia cella r6c3"
+      ]
+    },
+    {
+      "text": "Quindi nel resto della colonna tre il sette non può stare. Guarda in basso: riga nove, colonna tre.",
+      "audio": "course/audio/03-01/m7.mp3",
+      "durationMs": 6048,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 5858
+        }
+      ],
+      "scene": [
+        "note r9c3: 1 7 8",
+        "evidenzia cella r9c3"
+      ]
+    },
+    {
+      "text": "Il sette lì si può togliere.",
+      "audio": "course/audio/03-01/m8.mp3",
+      "durationMs": 2016,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 1796
+        }
+      ],
+      "scene": [
+        "togli r9c3: 7"
+      ]
+    },
+    {
+      "text": "Riassunto: se in un riquadro un numero resta solo su una riga o una colonna, lo togli dal resto di quella linea.",
+      "audio": "course/audio/03-01/m9.mp3",
+      "durationMs": 7296,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 6966
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa significa che il sette «punta» sulla colonna tre?",
+      "choices": [
+        "il sette è già scritto in colonna tre",
+        "in questo riquadro il sette può stare solo in colonna tre",
+        "il sette va in tutte le caselle della colonna"
+      ],
+      "correct": 1,
+      "why": "Le sole caselle possibili per il sette nel riquadro sono nella stessa colonna."
+    },
+    {
+      "q": "Dove si toglie il sette?",
+      "choices": [
+        "dentro il riquadro, nelle altre righe",
+        "in tutta la griglia",
+        "nel resto della colonna tre, fuori dal riquadro"
+      ],
+      "correct": 2,
+      "why": "Il sette del riquadro sta in colonna tre, quindi il resto della colonna non lo può avere."
+    },
+    {
+      "q": "Prima di togliere, bisogna sapere quale delle due caselle è giusta?",
+      "choices": [
+        "solo se ci sono tre caselle",
+        "sì, sempre",
+        "no, basta che siano sulla stessa linea"
+      ],
+      "correct": 2,
+      "why": "La certezza viene dal fatto che entrambe stanno sulla stessa linea."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "12-08",
+  "title": "Killer: le gabbie e la somma",
+  "grid": "000000000070000000000000000000000000000000000000000000000002800000000000000000000",
+  "steps": [
+    {
+      "text": "Il Killer è un Sudoku con le gabbie. La griglia è divisa in gruppetti di caselle, disegnati con un bordo tratteggiato. In un angolo di ogni gabbia c'è un numero piccolo: la somma delle cifre della gabbia.",
+      "audio": "course/audio/12-08/m1.mp3",
+      "durationMs": 14184,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 13944
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "colora r6c8 giallo",
+        "colora r6c7 giallo"
+      ]
+    },
+    {
+      "text": "Dentro una gabbia non si può ripetere una cifra. Questa è la regola che rende le somme potenti. E valgono ancora righe, colonne e riquadri.",
+      "audio": "course/audio/12-08/m2.mp3",
+      "durationMs": 10776,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10416
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r6c8 giallo",
+        "colora r6c7 giallo"
+      ]
+    },
+    {
+      "text": "Prendi la gabbia di due caselle con somma sedici, in riga sei, colonne sette e otto. Quali coppie di cifre diverse fanno sedici? Sette e nove. Otto e otto no, perché non si può ripetere. Quindi sono per forza sette e nove.",
+      "audio": "course/audio/12-08/m3.mp3",
+      "durationMs": 16296,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 16086
+        }
+      ],
+      "scene": [
+        "evidenzia cella r6c7",
+        "evidenzia cella r6c8",
+        "note r6c7: 7 9",
+        "note r6c8: 7 9"
+      ]
+    },
+    {
+      "text": "Un'altra gabbia: riga quattro e cinque, colonna nove, somma cinque. Cinque si fa con uno e quattro, oppure con due e tre. Due coppie: ancora non basta, ma sai già che non ci sono cifre grandi.",
+      "audio": "course/audio/12-08/m4.mp3",
+      "durationMs": 14928,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 14708
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora r4c9 viola",
+        "colora r5c9 viola",
+        "note r4c9: 1 2 3 4",
+        "note r5c9: 1 2 3 4"
+      ]
+    },
+    {
+      "text": "Ricorda anche i totali. Ogni riga, colonna e riquadro somma quarantacinque. Tutta la griglia somma quattrocentocinque. Questi totali sono la base di quello che vedremo nelle prossime lezioni.",
+      "audio": "course/audio/12-08/m5.mp3",
+      "durationMs": 13104,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 12864
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "In un Killer ci sono pochi numeri dati, a volte nessuno. La strada è: prima le gabbie piccole e le somme estreme, poi le somme dei totali, poi le tecniche classiche.",
+      "audio": "course/audio/12-08/m6.mp3",
+      "durationMs": 10536,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 10486
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa indica il numero piccolo in una gabbia?",
+      "choices": [
+        "la somma delle cifre della gabbia",
+        "la cifra della prima casella",
+        "quante caselle ha"
+      ],
+      "correct": 0,
+      "why": "È la somma di tutte le cifre della gabbia."
+    },
+    {
+      "q": "In una gabbia si può ripetere una cifra?",
+      "choices": [
+        "sì, se non sono vicine",
+        "no, mai",
+        "sì, una volta"
+      ],
+      "correct": 1,
+      "why": "Dentro la gabbia le cifre sono tutte diverse."
+    },
+    {
+      "q": "Una gabbia di due caselle con somma sedici: quali cifre?",
+      "choices": [
+        "sei e dieci",
+        "otto e otto",
+        "sette e nove"
+      ],
+      "correct": 2,
+      "why": "Otto e otto è escluso perché non si ripete; dieci non esiste."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "08-07",
+  "title": "Aligned Pair Exclusion",
+  "grid": "608030100215060403009021080090040861452000937186379004000090010024000308061703040",
+  "steps": [
+    {
+      "text": "L'Aligned Pair Exclusion, esclusione della coppia allineata, è una tecnica di forza bruta ragionata. Prendi due caselle, anche lontane, e provi tutte le coppie di cifre che potrebbero contenere. Alcune coppie non possono esistere. Se una cifra di una casella non ha nessuna coppia valida, la togli.",
+      "audio": "course/audio/08-07/m1.mp3",
+      "durationMs": 19848,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 19598
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Le due caselle sono riga cinque, colonna cinque e riga otto, colonna sei. La prima ha uno e otto, la seconda cinque e sei.",
+      "audio": "course/audio/08-07/m2.mp3",
+      "durationMs": 9408,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 9188
+        }
+      ],
+      "scene": [
+        "note r5c5: 1 8",
+        "note r8c6: 5 6",
+        "colora r5c5 blu",
+        "colora r8c6 verde"
+      ]
+    },
+    {
+      "text": "Proviamo l'otto nella prima. Con ogni cifra possibile della seconda, la coppia deve essere compatibile con le altre caselle che le vedono entrambe.",
+      "audio": "course/audio/08-07/m3.mp3",
+      "durationMs": 9384,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9214
+        }
+      ],
+      "scene": [
+        "colora candidato r5c5 8 rosso"
+      ]
+    },
+    {
+      "text": "Coppia otto e cinque: la casella riga nove, colonna cinque vede entrambe e ha solo cinque e otto: se mettessimo l'otto e il cinque, a lei non resterebbe nulla.",
+      "audio": "course/audio/08-07/m4.mp3",
+      "durationMs": 9744,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 9514
+        }
+      ],
+      "scene": [
+        "colora candidato r8c6 5 arancio"
+      ]
+    },
+    {
+      "text": "Coppia otto e sei: la casella riga cinque, colonna sei vede entrambe e ha solo sei e otto: se mettessimo l'otto e il sei, a lei non resterebbe nulla.",
+      "audio": "course/audio/08-07/m5.mp3",
+      "durationMs": 10368,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10078
+        }
+      ],
+      "scene": [
+        "colora candidato r8c6 6 arancio"
+      ]
+    },
+    {
+      "text": "Nessuna coppia con l'otto nella prima casella è possibile. Allora l'otto non può stare in riga cinque, colonna cinque. Lo togliamo.",
+      "audio": "course/audio/08-07/m6.mp3",
+      "durationMs": 8856,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 8586
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r5c5: 1 8",
+        "togli r5c5: 8"
+      ]
+    },
+    {
+      "text": "È una tecnica lenta, da usare con parsimonia: serve a chi vuole controllare una cifra sospetta, non a cercare a caso.",
+      "audio": "course/audio/08-07/m7.mp3",
+      "durationMs": 7656,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 7476
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cosa si prova nella Aligned Pair Exclusion?",
+      "choices": [
+        "le righe intere",
+        "tutte le coppie di cifre delle due caselle",
+        "una sola cifra a caso"
+      ],
+      "correct": 1,
+      "why": "Si elencano le coppie e si escludono quelle impossibili."
+    },
+    {
+      "q": "Quando una coppia è esclusa?",
+      "choices": [
+        "mai",
+        "quando una casella che vede entrambe resterebbe senza cifre",
+        "quando le cifre sono pari"
+      ],
+      "correct": 1,
+      "why": "Se una casella vede le due e ha solo quelle cifre, non le resterebbe nulla."
+    },
+    {
+      "q": "Se una cifra non ha nessuna coppia valida, cosa fai?",
+      "choices": [
+        "la lasci",
+        "la togli dalla casella",
+        "la scrivi"
+      ],
+      "correct": 1,
+      "why": "Nessuna coppia valida vuol dire cifra impossibile."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "09-03",
+  "title": "Forcing net e Kraken Fish — quando tutte le strade portano allo stesso posto",
+  "grid": "000016002020700061618020407174602005953070026862030704000200003080103279230007608",
+  "steps": [
+    {
+      "text": "Finora una delle due ipotesi finiva male. Ma c'è un caso più sorprendente: nessuna delle due finisce male, eppure entrambe portano alla stessa conseguenza. Se è così, quella conseguenza è vera comunque. Si chiama rete di forzatura.",
+      "audio": "course/audio/09-03/m1.mp3",
+      "durationMs": 15648,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 15408
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cella r5c4"
+      ]
+    },
+    {
+      "text": "Riga cinque, colonna quattro, ha due candidati: il quattro e l'otto.",
+      "audio": "course/audio/09-03/m2.mp3",
+      "durationMs": 5088,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 4808
+        }
+      ],
+      "scene": [
+        "note r5c4: 4 8"
+      ]
+    },
+    {
+      "text": "Primo ramo: il quattro. Allora il quattro in riga cinque cancella il quattro dalla riga, e i singoli fanno il resto. In pochi passi, in riga cinque, colonna sette, va l'uno, e in riga quattro, colonna cinque, va il nove.",
+      "audio": "course/audio/09-03/m3.mp3",
+      "durationMs": 15816,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 15616
+        }
+      ],
+      "scene": [
+        "colora candidato r5c4 4 blu",
+        "evidenzia cella r5c7",
+        "evidenzia cella r4c5"
+      ]
+    },
+    {
+      "text": "Secondo ramo: l'otto. Qui la strada è più corta: l'otto in riga cinque porta subito il nove in riga quattro, colonna cinque, e l'uno in riga cinque, colonna sette.",
+      "audio": "course/audio/09-03/m4.mp3",
+      "durationMs": 11136,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10846
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r5c4 8 giallo",
+        "evidenzia cella r5c7",
+        "evidenzia cella r4c5"
+      ]
+    },
+    {
+      "text": "Senza nessuna contraddizione, i due rami arrivano alla stessa scrittura: un nove in riga quattro, colonna cinque, e un uno in riga cinque, colonna sette. Non sappiamo ancora se il quattro o l'otto sia giusto, ma non ci serve.",
+      "audio": "course/audio/09-03/m5.mp3",
+      "durationMs": 14736,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 14486
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Qualunque sia la scelta vera, il nove e l'uno vanno lì. Li possiamo scrivere.",
+      "audio": "course/audio/09-03/m6.mp3",
+      "durationMs": 5904,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 5644
+        }
+      ],
+      "scene": [
+        "scrivi r4c5=9",
+        "scrivi r5c7=1"
+      ]
+    },
+    {
+      "text": "C'è un fratello di questa tecnica per i disegni su una cifra, per esempio i pesci. Si chiama Kraken Fish. Un pesce con una pinna non permette di togliere nulla da solo; il Kraken prova ogni candidato della pinna e vede dove finiscono tutti. Se tutti i rami arrivano alla stessa eliminazione, quella eliminazione è sicura.",
+      "audio": "course/audio/09-03/m7.mp3",
+      "durationMs": 22728,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 22488
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ricorda: con un solo ramo che finisce in assurdo si toglie un candidato. Con più rami, nessuno assurdo, ma uno stesso risultato, si scrive quel risultato.",
+      "audio": "course/audio/09-03/m8.mp3",
+      "durationMs": 9144,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 9114
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quando una rete di forzatura permette di scrivere un numero?",
+      "choices": [
+        "quando un ramo porta a un assurdo",
+        "quando un ramo è più corto",
+        "quando tutti i rami portano allo stesso numero nella stessa casella"
+      ],
+      "correct": 2,
+      "why": "Se ogni ramo ha lo stesso esito, quell'esito è vero qualunque ramo sia quello giusto."
+    },
+    {
+      "q": "In riga cinque, colonna quattro, i due rami portano a quali risultati comuni?",
+      "choices": [
+        "nove in r4c5 e uno in r5c7",
+        "due in r5c4",
+        "nessun risultato comune"
+      ],
+      "correct": 0,
+      "why": "Con il quattro o con l'otto, si scrivono r4c5=9 e r5c7=1: sono sicuri."
+    },
+    {
+      "q": "Cosa fa il Kraken Fish?",
+      "choices": [
+        "elimina la pinna senza provare",
+        "sceglie una cifra a caso",
+        "prova ogni candidato della pinna e cerca la stessa eliminazione in tutti i rami"
+      ],
+      "correct": 2,
+      "why": "Il Kraken prova tutti i candidati della pinna e tiene ciò che è comune a tutti i rami."
+    }
+  ]
+}

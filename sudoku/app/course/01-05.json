@@ -1,0 +1,199 @@
+{
+  "id": "01-05",
+  "title": "Il singolo nascosto in riga e colonna",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Il singolo nascosto non vive solo nei riquadri. Vale anche per una riga intera, o per una colonna intera. Guardiamo la riga cinque.",
+      "audio": "course/audio/01-05/m1.mp3",
+      "durationMs": 9264,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 8964
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia riga 5"
+      ]
+    },
+    {
+      "text": "Nella riga cinque manca il sette. Accendiamo i sette.",
+      "audio": "course/audio/01-05/m2.mp3",
+      "durationMs": 4656,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 4436
+        }
+      ],
+      "scene": [
+        "evidenzia cifra 7"
+      ]
+    },
+    {
+      "text": "Le caselle libere della riga sono cinque. Il sette della colonna cinque, in alto, esclude la casella riga cinque, colonna cinque.",
+      "audio": "course/audio/01-05/m3.mp3",
+      "durationMs": 10488,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 10178
+        }
+      ],
+      "scene": [
+        "colora r5c5 rosso"
+      ]
+    },
+    {
+      "text": "Il sette della colonna otto, in basso, esclude la casella riga cinque, colonna otto.",
+      "audio": "course/audio/01-05/m4.mp3",
+      "durationMs": 6048,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 5768
+        }
+      ],
+      "scene": [
+        "colora r5c8 rosso"
+      ]
+    },
+    {
+      "text": "Il sette in riga sei, colonna uno, è nello stesso riquadro di due caselle della nostra riga. Le esclude tutte e due.",
+      "audio": "course/audio/01-05/m5.mp3",
+      "durationMs": 8496,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 8016
+        }
+      ],
+      "scene": [
+        "colora r5c2 rosso",
+        "colora r5c3 rosso"
+      ]
+    },
+    {
+      "text": "Resta una sola casella: riga cinque, colonna sette.",
+      "audio": "course/audio/01-05/m6.mp3",
+      "durationMs": 5808,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 4988
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c7"
+      ]
+    },
+    {
+      "text": "Ci va il sette.",
+      "audio": "course/audio/01-05/m7.mp3",
+      "durationMs": 2376,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 1736
+        }
+      ],
+      "scene": [
+        "scrivi r5c7=7"
+      ]
+    },
+    {
+      "text": "Ora una colonna. La colonna cinque ha bisogno del quattro.",
+      "audio": "course/audio/01-05/m8.mp3",
+      "durationMs": 5856,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 5346
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia colonna 5",
+        "evidenzia cifra 4"
+      ]
+    },
+    {
+      "text": "Il quattro della riga cinque esclude la casella riga cinque, colonna cinque. Il quattro del riquadro otto esclude la casella riga sette, colonna cinque.",
+      "audio": "course/audio/01-05/m9.mp3",
+      "durationMs": 10368,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 10108
+        }
+      ],
+      "scene": [
+        "colora r5c5 rosso",
+        "colora r7c5 rosso"
+      ]
+    },
+    {
+      "text": "Resta la casella riga tre, colonna cinque. Qui va il quattro.",
+      "audio": "course/audio/01-05/m10.mp3",
+      "durationMs": 6576,
+      "markers": [
+        {
+          "mark": "m10",
+          "atMs": 6256
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c5",
+        "scrivi r3c5=4"
+      ]
+    },
+    {
+      "text": "Stesso ragionamento, in una riga o in una colonna: un numero, un solo posto possibile.",
+      "audio": "course/audio/01-05/m11.mp3",
+      "durationMs": 5808,
+      "markers": [
+        {
+          "mark": "m11",
+          "atMs": 5568
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Nella riga cinque, dove va il sette?",
+      "choices": [
+        "riga cinque, colonna cinque",
+        "riga cinque, colonna due",
+        "riga cinque, colonna sette"
+      ],
+      "correct": 2,
+      "why": "Le altre caselle libere sono escluse da altri sette nelle colonne cinque e otto e nel riquadro quattro."
+    },
+    {
+      "q": "Il singolo nascosto si trova anche in una colonna?",
+      "choices": [
+        "sì",
+        "no, solo nei riquadri",
+        "solo nelle righe"
+      ],
+      "correct": 0,
+      "why": "Vale per ogni riga, colonna o riquadro: sono tutte unità con nove numeri."
+    },
+    {
+      "q": "In una riga, un numero ha tre caselle possibili. È un singolo nascosto?",
+      "choices": [
+        "no, ne servirebbe una sola",
+        "sì, se è vicino al bordo",
+        "sì"
+      ],
+      "correct": 0,
+      "why": "Il singolo nascosto ha una sola casella possibile."
+    }
+  ]
+}

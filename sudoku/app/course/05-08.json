@@ -1,0 +1,137 @@
+{
+  "id": "05-08",
+  "title": "Colorazione multipla: due catene",
+  "grid": "502609704479005806601704950753962148894173265216548379125806407368407501947051680",
+  "steps": [
+    {
+      "text": "A volte ci sono due catene separate sulla stessa cifra, il tre. Ognuna ha i suoi due colori. Le coloriamo con colori diversi: la prima verde e rosso, la seconda blu e giallo.",
+      "audio": "course/audio/05-08/m1.mp3",
+      "durationMs": 13608,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 13348
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 3",
+        "colora candidato r7c5 3 verde",
+        "colora candidato r9c9 3 verde",
+        "colora candidato r2c4 3 verde",
+        "colora candidato r9c4 3 rosso",
+        "colora candidato r7c8 3 rosso",
+        "colora candidato r3c9 3 rosso",
+        "colora candidato r1c2 3 blu",
+        "colora candidato r3c2 3 giallo"
+      ]
+    },
+    {
+      "text": "In ciascuna catena un colore è vero e l'altro è falso. Ma non sappiamo quale. Guarda: la cella riga tre, colonna nove e la cella riga tre, colonna due si vedono, e hanno colori di catene diverse.",
+      "audio": "course/audio/05-08/m2.mp3",
+      "durationMs": 14784,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14554
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c9",
+        "evidenzia cella r3c2"
+      ]
+    },
+    {
+      "text": "Quei due colori non possono essere veri insieme: due tre che si vedono. Quindi almeno uno dei due è falso. E allora almeno uno dei due colori opposti è vero.",
+      "audio": "course/audio/05-08/m3.mp3",
+      "durationMs": 10224,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 10194
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c9",
+        "evidenzia cella r3c2"
+      ]
+    },
+    {
+      "text": "I colori opposti hanno, tra le loro celle, riga sette, colonna cinque e riga uno, colonna due. Una cella che le vede tutte e due, con il tre tra i candidati, non può averlo. Qui è riga uno, colonna cinque.",
+      "audio": "course/audio/05-08/m4.mp3",
+      "durationMs": 13416,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 13216
+        }
+      ],
+      "scene": [
+        "evidenzia cella r7c5",
+        "evidenzia cella r1c2",
+        "evidenzia cella r1c5",
+        "note r1c5: 1 3 8"
+      ]
+    },
+    {
+      "text": "Togliamo il tre da riga uno, colonna cinque.",
+      "audio": "course/audio/05-08/m5.mp3",
+      "durationMs": 3024,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 2694
+        }
+      ],
+      "scene": [
+        "togli r1c5: 3"
+      ]
+    },
+    {
+      "text": "Ricorda: due catene sulla stessa cifra. Se due colori si vedono, almeno uno dei due colori opposti è vero.",
+      "audio": "course/audio/05-08/m6.mp3",
+      "durationMs": 8016,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 7466
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa serve alla colorazione multipla?",
+      "choices": [
+        "una catena sola",
+        "due catene sulla stessa cifra",
+        "due cifre diverse"
+      ],
+      "correct": 1,
+      "why": "Si usano due catene di link forti sulla stessa cifra."
+    },
+    {
+      "q": "Se due colori di catene diverse si vedono, cosa si sa?",
+      "choices": [
+        "sono entrambi falsi",
+        "non possono essere veri insieme",
+        "sono entrambi veri"
+      ],
+      "correct": 1,
+      "why": "Due cifre uguali non possono vedersi: almeno uno dei due è falso."
+    },
+    {
+      "q": "Chi perde la cifra?",
+      "choices": [
+        "tutta la griglia",
+        "una cella che vede un colore opposto di ciascuna catena",
+        "una cella dentro la catena"
+      ],
+      "correct": 1,
+      "why": "Almeno uno dei due colori opposti è vero, chi li vede entrambi non può avere la cifra."
+    }
+  ]
+}

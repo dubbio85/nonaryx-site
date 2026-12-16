@@ -1,0 +1,141 @@
+{
+  "id": "10-05",
+  "title": "Il progresso porta progresso",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Ecco la regola più utile di tutto il modulo: il progresso porta progresso. Quando scrivi un numero, il prossimo passo di solito è lì vicino. Non ripartire dal giro iniziale.",
+      "audio": "course/audio/10-05/m1.mp3",
+      "durationMs": 11376,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 11126
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Prendiamo un esempio. Scriviamo l'uno in riga uno, colonna otto. È un singolo nascosto.",
+      "audio": "course/audio/10-05/m2.mp3",
+      "durationMs": 6816,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 6506
+        }
+      ],
+      "scene": [
+        "scrivi r1c8=1",
+        "evidenzia cifra 1"
+      ]
+    },
+    {
+      "text": "Adesso non vado a guardare un'altra cifra. Resto sull'uno. Cerco gli altri uno: la riga, la colonna e il riquadro di questo uno sono cambiati. Guardo la riga tre: ora c'è un solo posto per l'uno. Riga tre, colonna uno.",
+      "audio": "course/audio/10-05/m3.mp3",
+      "durationMs": 16248,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 16048
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c1",
+        "scrivi r3c1=1"
+      ]
+    },
+    {
+      "text": "Sempre l'uno. La riga sette ha un solo posto per l'uno: colonna tre.",
+      "audio": "course/audio/10-05/m4.mp3",
+      "durationMs": 5664,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 5304
+        }
+      ],
+      "scene": [
+        "evidenzia cella r7c3",
+        "scrivi r7c3=1"
+      ]
+    },
+    {
+      "text": "E ancora. Nel riquadro in basso a destra l'uno ha un solo posto: riga nove, colonna sette.",
+      "audio": "course/audio/10-05/m5.mp3",
+      "durationMs": 7488,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 6808
+        }
+      ],
+      "scene": [
+        "evidenzia cella r9c7",
+        "scrivi r9c7=1"
+      ]
+    },
+    {
+      "text": "Quattro uno scritti uno dopo l'altro, senza cercare altrove. Questo è il progresso che porta progresso. Chi ricomincia da capo ogni volta spreca il vantaggio che ha appena creato.",
+      "audio": "course/audio/10-05/m6.mp3",
+      "durationMs": 9888,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 9768
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Così funziona in pratica: tieni in testa una piccola lista degli ultimi numeri scritti, e dopo ogni mossa ci torni sopra. Quando la lista non porta più nulla, allora cambi cifra o fascia.",
+      "audio": "course/audio/10-05/m7.mp3",
+      "durationMs": 11736,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 11536
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dopo aver scritto un numero, cosa conviene fare?",
+      "choices": [
+        "cancellare le note",
+        "ricominciare dal primo riquadro",
+        "tornare subito su quella cifra e guardare riga, colonna e riquadro"
+      ],
+      "correct": 2,
+      "why": "Il numero appena scritto ha cambiato proprio quelle unità."
+    },
+    {
+      "q": "Quanti uno si scrivono in fila partendo da r1c8?",
+      "choices": [
+        "uno",
+        "nessuno",
+        "quattro (compreso r1c8)"
+      ],
+      "correct": 2,
+      "why": "r1c8, r3c1, r7c3 e r9c7: ognuno è un singolo nascosto."
+    },
+    {
+      "q": "Quando si cambia cifra?",
+      "choices": [
+        "subito dopo ogni mossa",
+        "quando i numeri recenti non danno più niente",
+        "mai"
+      ],
+      "correct": 1,
+      "why": "Si torna sugli ultimi numeri finché portano progresso."
+    }
+  ]
+}

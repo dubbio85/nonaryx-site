@@ -1,0 +1,143 @@
+{
+  "id": "13-04",
+  "title": "Come si costruisce un Sudoku",
+  "grid": "002790004700540200056028300000000000003000010600200000800009060300004000000000930",
+  "steps": [
+    {
+      "text": "Come si fa un Sudoku? Si parte dalla fine. Prima si prende una griglia completa e corretta. Poi si tolgono i numeri, uno alla volta, e a ogni passo si controlla che la soluzione resti una sola. Se togliendo un numero le soluzioni diventano due, quel numero si rimette e si prova con un altro.",
+      "audio": "course/audio/13-04/m1.mp3",
+      "durationMs": 18168,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 17928
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Ho fatto la prova sei volte, sulla stessa griglia completa, togliendo in ordine casuale. Alla fine restano ventiquattro numeri, una volta ventitré. Cambia l'ordine, cambia il risultato, ma il minimo è sempre lì vicino.",
+      "audio": "course/audio/13-04/m2.mp3",
+      "durationMs": 13608,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 13408
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "La parte bella è scegliere quali numeri lasciare. Il costruttore pensa alla geometria. Se vuole un singolo nudo, lascia attorno a una casella otto cifre diverse. Guarda la casella riga tre, colonna quattro.",
+      "audio": "course/audio/13-04/m3.mp3",
+      "durationMs": 14664,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 14444
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c4",
+        "evidenzia riga 3",
+        "evidenzia colonna 4",
+        "evidenzia riquadro 2"
+      ]
+    },
+    {
+      "text": "Nella sua riga, nella sua colonna e nel suo riquadro vede otto cifre diverse. Resta solo l'uno. Il programma lo conferma.",
+      "audio": "course/audio/13-04/m4.mp3",
+      "durationMs": 8544,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 8454
+        }
+      ],
+      "scene": [
+        "scrivi r3c4=1"
+      ]
+    },
+    {
+      "text": "Se invece vuole un singolo nascosto, ripete una cifra attorno a un riquadro. Guarda il riquadro uno e il quattro. Un quattro è in riga uno, un altro quattro è in riga due.",
+      "audio": "course/audio/13-04/m5.mp3",
+      "durationMs": 11136,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10926
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia riquadro 1",
+        "barra riga 1 nel riquadro 1",
+        "barra riga 2 nel riquadro 1"
+      ]
+    },
+    {
+      "text": "Quelle due righe sono sbarrate nel riquadro. Alla fine il quattro può andare solo in riga tre, colonna uno.",
+      "audio": "course/audio/13-04/m6.mp3",
+      "durationMs": 6648,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 6348
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c1"
+      ]
+    },
+    {
+      "text": "C'è anche una statistica. In centoventi griglie senza numeri superflui fatte dal programma, cinquantatré non avevano nemmeno un singolo nudo all'inizio. I singoli nascosti, invece, erano molto più frequenti. Per questo, all'inizio, conviene guardare le cifre e non le caselle.",
+      "audio": "course/audio/13-04/m7.mp3",
+      "durationMs": 17976,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 17746
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Come si toglie un numero da una griglia completa per costruire un Sudoku?",
+      "choices": [
+        "si tolgono tutti i numeri uguali",
+        "si toglie, si controlla che la soluzione sia ancora una sola, altrimenti si rimette",
+        "si toglie a caso senza controllare"
+      ],
+      "correct": 1,
+      "why": "Il controllo dell'unicità dopo ogni numero tolto è il cuore della costruzione."
+    },
+    {
+      "q": "Come si fa a creare un singolo nudo con i numeri dati?",
+      "choices": [
+        "si mette la stessa cifra due volte nel riquadro",
+        "si lasciano attorno alla casella otto cifre diverse",
+        "si lascia vuota tutta la riga"
+      ],
+      "correct": 1,
+      "why": "Con otto cifre diverse nelle caselle che la vedono, alla casella resta un solo candidato."
+    },
+    {
+      "q": "Dove si piazza la stessa cifra per creare un singolo nascosto in un riquadro?",
+      "choices": [
+        "nelle fasce e nelle pile accanto al riquadro, così sbarrano righe e colonne",
+        "solo nel riquadro stesso",
+        "nella casella al centro"
+      ],
+      "correct": 0,
+      "why": "Le copie fuori dal riquadro sbarrano righe e colonne, e resta una casella sola."
+    }
+  ]
+}

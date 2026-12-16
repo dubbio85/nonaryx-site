@@ -1,0 +1,153 @@
+{
+  "id": "01-09",
+  "title": "Il primo Sudoku intero, guidato",
+  "grid": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Ora mettiamo insieme tutto. Una griglia vera, dall'inizio. Ricorda il percorso: prima la scansione, poi le note, poi di nuovo la scansione. Partiamo.",
+      "audio": "course/audio/01-09/m1.mp3",
+      "durationMs": 10128,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 10038
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Prima mossa. Nel riquadro tre, il cinque può andare solo in riga tre, colonna sette. Singolo nascosto.",
+      "audio": "course/audio/01-09/m2.mp3",
+      "durationMs": 8496,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 8286
+        }
+      ],
+      "scene": [
+        "evidenzia riquadro 3",
+        "scrivi r3c7=5"
+      ]
+    },
+    {
+      "text": "Seconda mossa. Nel riquadro sette, l'otto ha un solo posto: riga otto, colonna due.",
+      "audio": "course/audio/01-09/m3.mp3",
+      "durationMs": 6816,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 6516
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia riquadro 7",
+        "scrivi r8c2=8"
+      ]
+    },
+    {
+      "text": "Terza mossa. Nella riga cinque, il sette ha un solo posto: colonna sette.",
+      "audio": "course/audio/01-09/m4.mp3",
+      "durationMs": 6816,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 6366
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia riga 5",
+        "scrivi r5c7=7"
+      ]
+    },
+    {
+      "text": "Quarta mossa. Nella colonna cinque, il quattro ha un solo posto: riga tre.",
+      "audio": "course/audio/01-09/m5.mp3",
+      "durationMs": 5736,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 5506
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia colonna 5",
+        "scrivi r3c5=4"
+      ]
+    },
+    {
+      "text": "Quinta mossa. Con le note, la casella al centro ha solo il cinque. Singolo nudo.",
+      "audio": "course/audio/01-09/m6.mp3",
+      "durationMs": 6264,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 6034
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "note r5c5: 5",
+        "scrivi r5c5=5"
+      ]
+    },
+    {
+      "text": "Cinque mosse fatte. Ne mancano ancora quarantasei, ma il metodo non cambia: cerca un singolo, scrivilo, e poi guarda cosa ti ha regalato. Questa griglia si risolve tutta così, senza indovinare mai.",
+      "audio": "course/audio/01-09/m7.mp3",
+      "durationMs": 13296,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 13096
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Prova a continuare da solo. Una mossa alla volta.",
+      "audio": "course/audio/01-09/m8.mp3",
+      "durationMs": 4224,
+      "markers": [],
+      "scene": []
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Qual è l'ordine di lavoro che abbiamo seguito?",
+      "choices": [
+        "solo note",
+        "solo tentativi",
+        "scansione, note, singoli, e di nuovo scansione"
+      ],
+      "correct": 2,
+      "why": "Si cerca un singolo, si scrive, poi si ricomincia con la griglia cambiata."
+    },
+    {
+      "q": "Per risolvere questa griglia serve indovinare?",
+      "choices": [
+        "no, bastano singoli nascosti e nudi",
+        "sì, spesso",
+        "sì, alla fine"
+      ],
+      "correct": 0,
+      "why": "Ogni mossa è certa: si risolve solo con la logica."
+    },
+    {
+      "q": "Dopo aver scritto un numero, cosa conviene fare?",
+      "choices": [
+        "guardare cosa è cambiato nelle unità vicine",
+        "cancellare le note",
+        "chiudere l'app"
+      ],
+      "correct": 0,
+      "why": "Un numero nuovo può creare nuovi singoli nelle sue righe, colonne e riquadri."
+    }
+  ]
+}

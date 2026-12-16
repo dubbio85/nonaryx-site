@@ -1,0 +1,137 @@
+{
+  "id": "01-06",
+  "title": "L'ultima cella — quando manca un solo numero",
+  "grid": "530070000600195000098000060800060003426853091700020006060000280000419005000080079",
+  "steps": [
+    {
+      "text": "Ecco la mossa più facile di tutte. Si chiama ultima cella. In inglese, full house.",
+      "audio": "course/audio/01-06/m1.mp3",
+      "durationMs": 6744,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 6544
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Guarda la riga cinque. Ci sono scritti quattro, due, sei, otto, cinque, tre, nove e uno. Otto numeri su nove.",
+      "audio": "course/audio/01-06/m2.mp3",
+      "durationMs": 11856,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 11656
+        }
+      ],
+      "scene": [
+        "evidenzia riga 5"
+      ]
+    },
+    {
+      "text": "Quale manca? Per saperlo passa i numeri da uno a nove e spunta quelli che vedi: quello che non trovi è il tuo. Il sette.",
+      "audio": "course/audio/01-06/m3.mp3",
+      "durationMs": 9264,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9024
+        }
+      ],
+      "scene": [
+        "evidenzia cella r5c7"
+      ]
+    },
+    {
+      "text": "C'è una sola casella vuota, riga cinque, colonna sette. E c'è un solo numero che manca. Allora ci va il sette.",
+      "audio": "course/audio/01-06/m4.mp3",
+      "durationMs": 9144,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 8894
+        }
+      ],
+      "scene": [
+        "scrivi r5c7=7"
+      ]
+    },
+    {
+      "text": "Perché funziona? Ogni riga, ogni colonna e ogni riquadro contiene tutti i numeri da uno a nove, una volta sola. Se otto sono già scritti, il nono non può andare da nessun'altra parte: la casella vuota è obbligata.",
+      "audio": "course/audio/01-06/m5.mp3",
+      "durationMs": 15144,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 14904
+        }
+      ],
+      "scene": [
+        "evidenzia riga 5"
+      ]
+    },
+    {
+      "text": "Non serve scansione, non servono note. Vale per le righe, per le colonne e per i riquadri. Appena un'unità ha otto numeri, la nona casella è regalata.",
+      "audio": "course/audio/01-06/m6.mp3",
+      "durationMs": 10536,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 10446
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Un consiglio. Dopo ogni mossa, dai un'occhiata alle unità quasi piene. Spesso una mossa ne prepara un'altra, e a volte tutta la griglia si chiude a catena.",
+      "audio": "course/audio/01-06/m7.mp3",
+      "durationMs": 11808,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 11578
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Una colonna ha otto numeri scritti. Cosa fai?",
+      "choices": [
+        "aspetti",
+        "scrivi il numero che manca nella casella vuota",
+        "cerchi un altro posto"
+      ],
+      "correct": 1,
+      "why": "Una sola casella vuota e un solo numero mancante: la mossa è certa."
+    },
+    {
+      "q": "Nella riga cinque, quale numero manca?",
+      "choices": [
+        "il due",
+        "il sette",
+        "il nove"
+      ],
+      "correct": 1,
+      "why": "Ci sono già quattro, due, sei, otto, cinque, tre, nove e uno: manca il sette."
+    },
+    {
+      "q": "L'ultima cella vale anche per un riquadro?",
+      "choices": [
+        "sì, per righe, colonne e riquadri",
+        "no, solo per le righe",
+        "no, solo per le colonne"
+      ],
+      "correct": 0,
+      "why": "È la stessa idea: nove caselle, nove numeri, una sola vuota."
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "03-03",
+  "title": "Coppia nuda",
+  "grid": "000271489891463200247958136714389562356724891982516743020807610000102308108605920",
+  "steps": [
+    {
+      "text": "Guardiamo la riga sette. Alcune caselle hanno molti candidati, altre pochi.",
+      "audio": "course/audio/03-03/m1.mp3",
+      "durationMs": 6528,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 6298
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia riga 7",
+        "note r7c1: 4 5",
+        "note r7c3: 3 5 9",
+        "note r7c5: 3 4 9",
+        "note r7c9: 4 5"
+      ]
+    },
+    {
+      "text": "Riga sette, colonna uno: solo quattro o cinque. E riga sette, colonna nove: ancora solo quattro o cinque.",
+      "audio": "course/audio/03-03/m2.mp3",
+      "durationMs": 8544,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 8174
+        }
+      ],
+      "scene": [
+        "evidenzia cella r7c1",
+        "evidenzia cella r7c9"
+      ]
+    },
+    {
+      "text": "Due caselle, due numeri. Una prende il quattro, l'altra prende il cinque. Non sappiamo quale, ma quei due numeri sono finiti. Questa è una coppia nuda.",
+      "audio": "course/audio/03-03/m3.mp3",
+      "durationMs": 9504,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9254
+        }
+      ],
+      "scene": [
+        "colora r7c1 giallo",
+        "colora r7c9 giallo"
+      ]
+    },
+    {
+      "text": "Quindi nel resto della riga il quattro e il cinque non servono più. Riga sette, colonna tre: via il cinque.",
+      "audio": "course/audio/03-03/m4.mp3",
+      "durationMs": 7536,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 7436
+        }
+      ],
+      "scene": [
+        "togli r7c3: 5"
+      ]
+    },
+    {
+      "text": "Riga sette, colonna cinque: via il quattro.",
+      "audio": "course/audio/03-03/m5.mp3",
+      "durationMs": 3864,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 3604
+        }
+      ],
+      "scene": [
+        "togli r7c5: 4"
+      ]
+    },
+    {
+      "text": "Perché funziona? Due caselle e due soli numeri: se una prende il quattro, l'altra deve prendere il cinque, e viceversa. In entrambi i casi quei due numeri sono già sistemati, e nelle altre caselle della riga non hanno più posto.",
+      "audio": "course/audio/03-03/m6.mp3",
+      "durationMs": 14136,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 13936
+        }
+      ],
+      "scene": [
+        "evidenzia cella r7c1",
+        "evidenzia cella r7c9"
+      ]
+    },
+    {
+      "text": "Nuda vuol dire che si vede subito: le due caselle non hanno altro. Cerca due caselle con gli stessi due candidati, nella stessa riga, colonna o riquadro.",
+      "audio": "course/audio/03-03/m7.mp3",
+      "durationMs": 9744,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 9464
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Un errore da evitare. Le due caselle devono avere gli stessi due numeri, e nient'altro. Se una avesse un terzo candidato, non sarebbe una coppia nuda, e togliere i numeri sarebbe sbagliato.",
+      "audio": "course/audio/03-03/m8.mp3",
+      "durationMs": 12336,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 12076
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa è una coppia nuda?",
+      "choices": [
+        "due numeri uguali scritti vicini",
+        "due caselle della stessa unità con gli stessi due soli candidati",
+        "due caselle vuote"
+      ],
+      "correct": 1,
+      "why": "I due numeri devono per forza andare in quelle due caselle."
+    },
+    {
+      "q": "Dove si tolgono il quattro e il cinque?",
+      "choices": [
+        "dalle due caselle della coppia",
+        "da tutta la griglia",
+        "dalle altre caselle della stessa riga"
+      ],
+      "correct": 2,
+      "why": "Nelle altre caselle della riga quei numeri sono già occupati dalla coppia."
+    },
+    {
+      "q": "Se due caselle hanno 4 5 ma una terza ha 4 5 9, è una coppia?",
+      "choices": [
+        "solo se la terza è vuota",
+        "no, mai",
+        "sì, le due con soli 4 e 5"
+      ],
+      "correct": 2,
+      "why": "Conta il fatto che due caselle abbiano solo quei due numeri."
+    }
+  ]
+}

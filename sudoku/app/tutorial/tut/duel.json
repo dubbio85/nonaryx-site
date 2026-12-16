@@ -1,0 +1,116 @@
+{
+ "titolo": "Batti un amico",
+ "icona": "⚔️",
+ "passi": [
+  {
+   "t": "Batti un amico: sfidi una persona, anche se non è online. Stesso schema per entrambi, e vince chi è più veloce.",
+   "a": "audio/duel-1.mp3",
+   "ms": 8616,
+   "s": "<h4>Batti un amico</h4><div class=\"ctr\"><div class='big'>⚔️</div><div class='gs'>stesso schema · vince il più veloce</div></div>",
+   "f": [
+    200,
+    300
+   ]
+  },
+  {
+   "t": "Tocca Crea una sfida. Prima di giocare scegli le regole.",
+   "a": "audio/duel-2.mp3",
+   "ms": 4296,
+   "s": "<h4>Regole della sfida</h4><div class=\"g2 hl\"><i>⚖️</i><span>Regole standard</span></div><div class=\"g2\"><i>⏱️</i><span>Con limiti</span></div><div class=\"g2\"><i>🕊️</i><span>Senza limiti</span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Con limiti puoi fissare un numero massimo di errori e un tempo limite. Queste regole valgono per te e per chi accetta la sfida, così giocate alla pari.",
+   "a": "audio/duel-3.mp3",
+   "ms": 9264,
+   "s": "<h4>Con limiti</h4><div class=\"g2 hl\"><i>❌</i><span>Limite errori<small>Nessuno · 3 · 5</small></span></div><div class=\"g2 hl\"><i>⏱️</i><span>Tempo limite<small>No · 10 · 20 min</small></span></div><div class=\"gb\">Gioca con queste regole</div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Poi giochi la tua partita, rispettando le regole che hai scelto.",
+   "a": "audio/duel-4.mp3",
+   "ms": 4584,
+   "s": "<h4>La tua partita</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"h\"></i><i class=\"h\"></i><i class=\"h\">1</i><i class=\"\">9</i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    200,
+    230
+   ]
+  },
+  {
+   "t": "Alla fine tocca Condividi sfida: si apre il messaggio con il tuo risultato e il link, da inviare a chi vuoi tu.",
+   "a": "audio/duel-5.mp3",
+   "ms": 6408,
+   "s": "<h4>Hai finito!</h4><div class=\"gc\"><b>12:31 · 980 punti</b><small>Errori 1 · aiuti 0</small></div><div class=\"gb hl\">📤 Condividi sfida</div>",
+   "f": [
+    200,
+    250
+   ]
+  },
+  {
+   "t": "Chi riceve il link lo apre e la sfida parte da sola: stesso schema, stesse regole. Se non sa ancora giocare, può imparare prima.",
+   "a": "audio/duel-6.mp3",
+   "ms": 8256,
+   "s": "<h4>Ti hanno sfidato!</h4><div class=\"gc\"><small>Stesso schema per entrambi: vince chi lo completa con il tempo corretto migliore.</small></div><div class=\"gb hl\">▶ Gioca questa sfida</div>",
+   "f": [
+    200,
+    235
+   ]
+  },
+  {
+   "t": "Se la sfida include il fantasma, mentre giochi vedi le celle di chi ti ha sfidato illuminarsi sulla griglia: una gara contro la sua ombra, non contro una persona online.",
+   "a": "audio/duel-7.mp3",
+   "ms": 10296,
+   "s": "<h4>👻 Fantasma di Marta</h4><div class=\"mg\"><i class=\"\">5</i><i class=\"\">3</i><i class=\"gh\"></i><i class=\"gh\"></i><i class=\"\">7</i><i class=\"gh\"></i><i class=\"gh\"></i><i class=\"gh\"></i><i class=\"gh\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"gh\"></i><i class=\"gh\">1</i><i class=\"\">9</i><i class=\"gh\">5</i><i class=\"gh\"></i><i class=\"gh\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">9</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">3</i><i class=\"\">4</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\">3</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">1</i><i class=\"\">7</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\">6</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">2</i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">4</i><i class=\"\">1</i><i class=\"\">9</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">5</i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\"></i><i class=\"\">8</i><i class=\"\"></i><i class=\"\"></i><i class=\"\">7</i><i class=\"\">9</i></div>",
+   "f": [
+    200,
+    230
+   ]
+  },
+  {
+   "t": "Vince il miglior tempo corretto: per ogni aiuto logico si aggiungono 30 secondi, per ogni rivelazione 45, per ogni vita extra 60. Così tutti sono alla pari.",
+   "a": "audio/duel-8.mp3",
+   "ms": 11184,
+   "s": "<h4>Tempo corretto</h4><div class=\"g2 hl\"><i>💡</i><span>Aiuto logico<small>+30 secondi</small></span></div><div class=\"g2 hl\"><i>👁️</i><span>Rivelazione<small>+45 secondi</small></span></div><div class=\"g2 hl\"><i>❤️</i><span>Vita extra<small>+60 secondi</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "A fine partita vedi il confronto: Hai vinto, Vince il tuo amico, oppure Pareggio, con i due tempi corretti.",
+   "a": "audio/duel-9.mp3",
+   "ms": 7056,
+   "s": "<h4>Risultato</h4><div class=\"gc hl\"><b>Hai vinto contro Marta</b><small>Tempo corretto — tu 12:40 · Marta 13:15</small></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Puoi rispondere con il tuo tempo, o chiedere la Rivincita. Più in basso, I tuoi rivali tiene il conto di vinte, perse e pari contro ogni amico.",
+   "a": "audio/duel-10.mp3",
+   "ms": 9216,
+   "s": "<h4>I tuoi rivali</h4><div class=\"gb hl\">🔁 Rivincita</div><div class=\"g2\"><i>👤</i><span>Marta<small>2 vinte · 1 persa · 0 pari</small></span></div><div class=\"g2\"><i>👤</i><span>Luca<small>1 vinta · 0 perse · 1 pari</small></span></div>",
+   "f": [
+    200,
+    135
+   ]
+  },
+  {
+   "t": "Puoi anche giocare coppe da quattro schemi. Ora tocca a te: sfida un amico!",
+   "a": "audio/duel-11.mp3",
+   "ms": 5376,
+   "s": "<h4>Coppa da 4 schemi</h4><div class=\"g2\"><i>1️⃣</i><span>Schema 1</span></div><div class=\"g2\"><i>2️⃣</i><span>Schema 2</span></div><div class=\"g2\"><i>3️⃣</i><span>Schema 3</span></div><div class=\"g2\"><i>4️⃣</i><span>Schema 4</span></div>",
+   "f": [
+    200,
+    300
+   ]
+  }
+ ]
+}

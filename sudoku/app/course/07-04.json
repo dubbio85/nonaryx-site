@@ -1,0 +1,200 @@
+{
+  "id": "07-04",
+  "title": "XY-Chain: caselle con due candidati",
+  "grid": "608030100215060403009021080090040861452000937186379004000090010024000308061703040",
+  "steps": [
+    {
+      "text": "L'XY-Chain usa solo caselle con due candidati. In ogni casella il link forte è interno: o è una cifra, o è l'altra. Il link debole è tra due caselle che si vedono e hanno la stessa cifra. Le cifre cambiano da una casella all'altra.",
+      "audio": "course/audio/07-04/m1.mp3",
+      "durationMs": 16704,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 16464
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Partiamo dal sei in riga cinque, colonna sei. Nella casella in riga cinque, colonna sei sono rimasti solo il sei e l'otto: se non è il sei, è per forza l'otto. Link forte.",
+      "audio": "course/audio/07-04/m2.mp3",
+      "durationMs": 13344,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 13134
+        }
+      ],
+      "scene": [
+        "note r5c6: 6 8",
+        "colora candidato r5c6 6 blu",
+        "note r5c6: 6 8",
+        "colora candidato r5c6 8 arancio",
+        "evidenzia cella r5c6"
+      ]
+    },
+    {
+      "text": "L'otto in riga cinque, colonna cinque guarda l'otto in riga cinque, colonna sei nella riga cinque: non possono essere veri insieme. Link debole.",
+      "audio": "course/audio/07-04/m3.mp3",
+      "durationMs": 9696,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 9446
+        }
+      ],
+      "scene": [
+        "note r5c5: 1 8",
+        "colora candidato r5c5 8 blu",
+        "link debole r5c6:8 - r5c5:8"
+      ]
+    },
+    {
+      "text": "Nella casella in riga cinque, colonna cinque sono rimasti solo l'otto e l'uno: se non è l'otto, è per forza l'uno. Link forte.",
+      "audio": "course/audio/07-04/m4.mp3",
+      "durationMs": 9024,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 8744
+        }
+      ],
+      "scene": [
+        "note r5c5: 1 8",
+        "colora candidato r5c5 1 arancio",
+        "evidenzia cella r5c5"
+      ]
+    },
+    {
+      "text": "L'uno in riga otto, colonna cinque guarda l'uno in riga cinque, colonna cinque nella colonna cinque: non possono essere veri insieme. Link debole.",
+      "audio": "course/audio/07-04/m5.mp3",
+      "durationMs": 10368,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 10108
+        }
+      ],
+      "scene": [
+        "note r8c5: 1 5",
+        "colora candidato r8c5 1 blu",
+        "link debole r5c5:1 - r8c5:1"
+      ]
+    },
+    {
+      "text": "Nella casella in riga otto, colonna cinque sono rimasti solo l'uno e il cinque: se non è l'uno, è per forza il cinque. Link forte.",
+      "audio": "course/audio/07-04/m6.mp3",
+      "durationMs": 9408,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 9168
+        }
+      ],
+      "scene": [
+        "note r8c5: 1 5",
+        "colora candidato r8c5 5 arancio",
+        "evidenzia cella r8c5"
+      ]
+    },
+    {
+      "text": "Il cinque in riga otto, colonna sei guarda il cinque in riga otto, colonna cinque nella riga otto: non possono essere veri insieme. Link debole.",
+      "audio": "course/audio/07-04/m7.mp3",
+      "durationMs": 10368,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 10118
+        }
+      ],
+      "scene": [
+        "note r8c6: 5 6",
+        "colora candidato r8c6 5 blu",
+        "link debole r8c5:5 - r8c6:5"
+      ]
+    },
+    {
+      "text": "Nella casella in riga otto, colonna sei sono rimasti solo il cinque e il sei: se non è il cinque, è per forza il sei. Link forte.",
+      "audio": "course/audio/07-04/m8.mp3",
+      "durationMs": 9624,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 9264
+        }
+      ],
+      "scene": [
+        "note r8c6: 5 6",
+        "colora candidato r8c6 6 arancio",
+        "evidenzia cella r8c6"
+      ]
+    },
+    {
+      "text": "Riassumiamo. Il primo estremo, il sei in riga cinque, colonna sei, e l'ultimo, il sei in riga otto, colonna sei, sono uniti da una catena che parte e finisce con un link forte: almeno uno dei due è vero. Un candidato che non può convivere con nessuno dei due è falso. Togliamo il sei in riga sette, colonna sei.",
+      "audio": "course/audio/07-04/m9.mp3",
+      "durationMs": 23856,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 23646
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r5c6 6 blu",
+        "colora candidato r8c6 6 blu",
+        "note r7c6: 2 4 5 6 8",
+        "togli r7c6: 6"
+      ]
+    },
+    {
+      "text": "Per cercarla, parti da una casella con due candidati e segui la cifra che esce da ciascuna casella verso la prossima. Se torni a una cifra uguale all'inizio, hai chiuso la catena.",
+      "audio": "course/audio/07-04/m10.mp3",
+      "durationMs": 10536,
+      "markers": [
+        {
+          "mark": "m10",
+          "atMs": 10506
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quali caselle usa una XY-Chain?",
+      "choices": [
+        "caselle con tre candidati",
+        "solo caselle con due candidati",
+        "solo caselle vuote senza note"
+      ],
+      "correct": 1,
+      "why": "In ogni casella il link forte è interno: due candidati, uno dei due è vero."
+    },
+    {
+      "q": "Dove sta il link forte in una XY-Chain?",
+      "choices": [
+        "nelle cifre già scritte",
+        "dentro ogni casella",
+        "tra caselle lontane"
+      ],
+      "correct": 1,
+      "why": "Una casella con due candidati dà un link forte tra le due cifre."
+    },
+    {
+      "q": "Che cosa collega una casella alla successiva?",
+      "choices": [
+        "un link debole sulla stessa cifra",
+        "una cifra diversa",
+        "un link forte sulla stessa cifra"
+      ],
+      "correct": 0,
+      "why": "Le due caselle si vedono e hanno la stessa cifra: non possono averla tutte e due."
+    }
+  ]
+}

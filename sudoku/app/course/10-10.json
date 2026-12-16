@@ -1,0 +1,128 @@
+{
+  "id": "10-10",
+  "title": "Controllare e correggere",
+  "grid": "534678912672195348198042567859761423426853791713924856961537284287419635345286179",
+  "steps": [
+    {
+      "text": "Quando finisci una griglia, controlla. Qui abbiamo appena scritto un quattro in riga tre, colonna quattro, e la griglia sembra completa. Non rileggere tutto: ci vogliono cinque secondi. Fai scorrere il dito sulle nove righe, e per ogni riga controlli due cose: che non ci siano caselle vuote e che non ci siano due cifre uguali.",
+      "audio": "course/audio/10-10/m1.mp3",
+      "durationMs": 21744,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 21454
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "scrivi r3c4=4",
+        "evidenzia riga 1"
+      ]
+    },
+    {
+      "text": "Riga uno: cinque, tre, quattro, sei, sette, otto, nove, uno, due. Tutte diverse. Ma guarda la riga tre.",
+      "audio": "course/audio/10-10/m2.mp3",
+      "durationMs": 10368,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 10108
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "evidenzia riga 3"
+      ]
+    },
+    {
+      "text": "Uno, nove, otto, quattro, quattro, due, cinque, sei, sette. Due quattro. C'è un errore, e sta in una di queste due caselle: riga tre colonna quattro, o riga tre colonna cinque.",
+      "audio": "course/audio/10-10/m3.mp3",
+      "durationMs": 16224,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 15994
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c4",
+        "evidenzia cella r3c5"
+      ]
+    },
+    {
+      "text": "Come capire quale? La colonna quattro ha già un quattro altrove, e il riquadro in alto al centro ha un altro quattro. Quindi il quattro sbagliato è in riga tre, colonna quattro.",
+      "audio": "course/audio/10-10/m4.mp3",
+      "durationMs": 11016,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10776
+        }
+      ],
+      "scene": [
+        "evidenzia colonna 4",
+        "evidenzia riquadro 2"
+      ]
+    },
+    {
+      "text": "Cosa va al suo posto? Cerchiamo la cifra che manca nella riga tre: il tre. Correggiamo senza ricominciare.",
+      "audio": "course/audio/10-10/m5.mp3",
+      "durationMs": 7608,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 7358
+        }
+      ],
+      "scene": [
+        "scrivi r3c4=3"
+      ]
+    },
+    {
+      "text": "Impara a ripararla, non a cancellare tutto. Chi sa correggere un errore perde dieci secondi, non dieci minuti. Un errore vicino ai numeri certi si ripara quasi sempre; solo se l'errore è antico e profondo conviene ripartire.",
+      "audio": "course/audio/10-10/m6.mp3",
+      "durationMs": 15936,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 15686
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Come si controlla una griglia in cinque secondi?",
+      "choices": [
+        "si rilegge solo la prima riga",
+        "si scorre ogni riga cercando caselle vuote e cifre ripetute",
+        "si cancella e si riscrive"
+      ],
+      "correct": 1,
+      "why": "Una riga alla volta, due cose da verificare."
+    },
+    {
+      "q": "Nella griglia mostrata, dove sta l'errore?",
+      "choices": [
+        "in nessun posto",
+        "in riga uno",
+        "in riga tre, dove il quattro compare due volte"
+      ],
+      "correct": 2,
+      "why": "La riga tre ha due quattro; quello in colonna quattro è sbagliato."
+    },
+    {
+      "q": "Cosa si fa trovato l'errore?",
+      "choices": [
+        "si ignora",
+        "si ricomincia sempre",
+        "si ripara con il valore che manca nella riga"
+      ],
+      "correct": 2,
+      "why": "Mancava il tre in riga tre."
+    }
+  ]
+}

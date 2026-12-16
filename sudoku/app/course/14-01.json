@@ -1,0 +1,109 @@
+{
+  "id": "14-01",
+  "title": "Come funziona un campionato",
+  "grid": "001700000068590300200600090000054973010370200009860051305287004007400500000030002",
+  "steps": [
+    {
+      "text": "Un campionato di Sudoku non è una sola griglia. È una serie di prove, chiamate round. Ogni round ha un tempo, per esempio venti o trenta minuti, e dentro ci sono tante griglie da risolvere, di difficoltà diversa.",
+      "audio": "course/audio/14-01/m1.mp3",
+      "durationMs": 15528,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 15348
+        }
+      ],
+      "scene": [
+        "mostra griglia"
+      ]
+    },
+    {
+      "text": "Ogni griglia vale un certo numero di punti. Le facili poco, le difficili di più. Una griglia sbagliata di solito non dà punti, oppure ne toglie. E quando finisci prima del tempo, spesso c'è un bonus per ogni minuto che avanza.",
+      "audio": "course/audio/14-01/m2.mp3",
+      "durationMs": 15168,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 14948
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Nel libretto del campionato del duemilaventitré, per esempio, si parlava di dieci punti per minuto. I numeri cambiano ogni anno, quindi leggi sempre il regolamento prima di partire. Quello che resta uguale è la logica: punti per ogni griglia giusta, e tempo che vale.",
+      "audio": "course/audio/14-01/m3.mp3",
+      "durationMs": 15768,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 15568
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Ci sono round di Sudoku classico e round di varianti. E ci sono prove a squadre, dove il punteggio è di tutti insieme. Le vedremo nelle lezioni dedicate.",
+      "audio": "course/audio/14-01/m4.mp3",
+      "durationMs": 10896,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10656
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Prima di ogni round succedono tre cose. Leggi le regole delle griglie, perché a volte cambiano. Guardi quante griglie ci sono e quanto vale ognuna. E decidi, in pochi secondi, da dove cominciare. È un piano, non una rincorsa.",
+      "audio": "course/audio/14-01/m5.mp3",
+      "durationMs": 15696,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 15446
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa è un round?",
+      "choices": [
+        "una singola mossa",
+        "una prova a tempo con più griglie, ognuna con i suoi punti",
+        "una squadra"
+      ],
+      "correct": 1,
+      "why": "Un campionato è fatto di più round, e in ciascuno si cerca di accumulare punti."
+    },
+    {
+      "q": "Cosa succede di solito a una griglia sbagliata?",
+      "choices": [
+        "dà il doppio dei punti",
+        "non dà punti, o ne toglie",
+        "viene rimossa dalla gara"
+      ],
+      "correct": 1,
+      "why": "Un errore costa: per questo conta la sicurezza, come vedrai nella lezione sul margine di errore."
+    },
+    {
+      "q": "Perché leggere il regolamento prima di ogni gara?",
+      "choices": [
+        "non serve",
+        "i punteggi e i tempi cambiano da un'edizione all'altra",
+        "è obbligatorio solo per i giudici"
+      ],
+      "correct": 1,
+      "why": "I numeri cambiano ogni anno, la logica no."
+    }
+  ]
+}

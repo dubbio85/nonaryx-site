@@ -1,0 +1,176 @@
+{
+  "id": "04-04",
+  "title": "Skyscraper",
+  "grid": "403902658890306274620840193269483517308060942540029836132008469784691325956234781",
+  "steps": [
+    {
+      "text": "Lo skyscraper, grattacielo. Guardiamo il sette.",
+      "audio": "course/audio/04-04/m1.mp3",
+      "durationMs": 4344,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 3984
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "evidenzia cifra 7"
+      ]
+    },
+    {
+      "text": "Nella riga tre il sette ha solo due posti: colonna tre e colonna sei. È un link forte.",
+      "audio": "course/audio/04-04/m2.mp3",
+      "durationMs": 6576,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 6296
+        }
+      ],
+      "scene": [
+        "evidenzia riga 3",
+        "note r3c3: 5 7",
+        "note r3c6: 5 7",
+        "link forte r3c3:7 - r3c6:7"
+      ]
+    },
+    {
+      "text": "Anche nella riga sei: colonna tre e colonna quattro. Un altro link forte.",
+      "audio": "course/audio/04-04/m3.mp3",
+      "durationMs": 5136,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 4956
+        }
+      ],
+      "scene": [
+        "evidenzia riga 6",
+        "note r6c3: 1 7",
+        "note r6c4: 1 7",
+        "link forte r6c3:7 - r6c4:7"
+      ]
+    },
+    {
+      "text": "Le due righe hanno una colonna in comune, la tre. Sono i due piani bassi del grattacielo. Le due caselle in colonna tre si vedono, e sono unite da un link debole.",
+      "audio": "course/audio/04-04/m4.mp3",
+      "durationMs": 10968,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 10738
+        }
+      ],
+      "scene": [
+        "schema skyscraper",
+        "link debole r3c3:7 - r6c3:7"
+      ]
+    },
+    {
+      "text": "Ragiona. Se il sette della riga tre sta in colonna sei, ottimo. Altrimenti sta in colonna tre. Allora la casella in colonna tre della riga sei non è sette, e il sette della riga sei sta in colonna quattro.",
+      "audio": "course/audio/04-04/m5.mp3",
+      "durationMs": 14928,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 14698
+        }
+      ],
+      "scene": [
+        "evidenzia cella r3c6",
+        "evidenzia cella r6c4"
+      ]
+    },
+    {
+      "text": "In ogni caso uno dei due vertici in alto è sette: riga tre, colonna sei, oppure riga sei, colonna quattro.",
+      "audio": "course/audio/04-04/m6.mp3",
+      "durationMs": 7704,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 7464
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "schema skyscraper"
+      ]
+    },
+    {
+      "text": "Allora la casella che vede tutte e due, riga cinque, colonna sei, non può essere sette. La vede dalla colonna sei e dal riquadro cinque.",
+      "audio": "course/audio/04-04/m7.mp3",
+      "durationMs": 9576,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 9266
+        }
+      ],
+      "scene": [
+        "note r5c6: 5 7",
+        "evidenzia cella r5c6"
+      ]
+    },
+    {
+      "text": "Via il sette.",
+      "audio": "course/audio/04-04/m8.mp3",
+      "durationMs": 1704,
+      "markers": [
+        {
+          "mark": "m8",
+          "atMs": 1414
+        }
+      ],
+      "scene": [
+        "togli r5c6: 7"
+      ]
+    },
+    {
+      "text": "Ricorda: due link forti, collegati da un link debole alla base. Le due punte sono le sole possibili: togli dalle caselle che le vedono entrambe.",
+      "audio": "course/audio/04-04/m9.mp3",
+      "durationMs": 9696,
+      "markers": [
+        {
+          "mark": "m9",
+          "atMs": 9446
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Cosa forma la base del grattacielo?",
+      "choices": [
+        "due righe uguali",
+        "le punte",
+        "due caselle nella stessa colonna, una per ogni link forte"
+      ],
+      "correct": 2,
+      "why": "La base è il link debole che collega i due link forti."
+    },
+    {
+      "q": "Perché una delle punte è sempre sette?",
+      "choices": [
+        "per caso",
+        "perché è la cifra più grande",
+        "perché se la base di una riga non lo è, lo è l'altra riga"
+      ],
+      "correct": 2,
+      "why": "Le due caselle di base non possono essere sette insieme."
+    },
+    {
+      "q": "Dove si toglie il sette?",
+      "choices": [
+        "nelle punte",
+        "nelle caselle che vedono entrambe le punte",
+        "nella base"
+      ],
+      "correct": 1,
+      "why": "Una casella che vede tutte e due le punte non può essere sette."
+    }
+  ]
+}

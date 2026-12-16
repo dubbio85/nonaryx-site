@@ -1,0 +1,152 @@
+{
+  "id": "08-02",
+  "title": "ALS-XZ",
+  "grid": "317000090968010045452908000600000900120500067000003402836741529200000104041000603",
+  "steps": [
+    {
+      "text": "L'ALS-XZ unisce due insiemi quasi bloccati. Servono due cose: una cifra collegante, che chiamiamo X, e una cifra comune, che chiamiamo Z. Con queste due si elimina.",
+      "audio": "course/audio/08-02/m1.mp3",
+      "durationMs": 15336,
+      "markers": [
+        {
+          "mark": "m1",
+          "atMs": 15126
+        }
+      ],
+      "scene": [
+        "mostra griglia",
+        "pulisci"
+      ]
+    },
+    {
+      "text": "Primo insieme: due caselle nella riga sei: riga sei, colonna uno e riga sei, colonna tre. Insieme hanno tre cifre: cinque, sette e nove.",
+      "audio": "course/audio/08-02/m2.mp3",
+      "durationMs": 11376,
+      "markers": [
+        {
+          "mark": "m2",
+          "atMs": 11126
+        }
+      ],
+      "scene": [
+        "note r6c1: 5 7",
+        "colora r6c1 blu",
+        "note r6c3: 5 9",
+        "colora r6c3 blu"
+      ]
+    },
+    {
+      "text": "Secondo insieme: la casella riga otto, colonna tre, con soli due candidati: cinque e nove.",
+      "audio": "course/audio/08-02/m3.mp3",
+      "durationMs": 6336,
+      "markers": [
+        {
+          "mark": "m3",
+          "atMs": 6066
+        }
+      ],
+      "scene": [
+        "note r8c3: 5 9",
+        "colora r8c3 verde"
+      ]
+    },
+    {
+      "text": "Il nove è la cifra collegante. Nel primo insieme sta in riga sei, colonna tre, nel secondo in riga otto, colonna tre. Ogni casella del primo con il nove vede ogni casella del secondo con il nove. Quindi il nove può essere vero in uno solo dei due insiemi.",
+      "audio": "course/audio/08-02/m4.mp3",
+      "durationMs": 16368,
+      "markers": [
+        {
+          "mark": "m4",
+          "atMs": 16138
+        }
+      ],
+      "scene": [
+        "colora candidato r6c3 9 giallo",
+        "colora candidato r8c3 9 giallo",
+        "link debole r6c3:9 - r8c3:9"
+      ]
+    },
+    {
+      "text": "Ora la cifra cinque, comune a tutti e due. L'insieme senza il nove ha tante cifre quante caselle, e allora contiene il cinque. Per cui il cinque è nel primo insieme o nel secondo, sicuro.",
+      "audio": "course/audio/08-02/m5.mp3",
+      "durationMs": 11904,
+      "markers": [
+        {
+          "mark": "m5",
+          "atMs": 11594
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r6c1 5 arancio",
+        "colora candidato r6c3 5 arancio",
+        "colora candidato r8c3 5 arancio"
+      ]
+    },
+    {
+      "text": "Chi vede tutte le caselle con il cinque dei due insiemi non può avere il cinque. Togliamo il cinque in riga quattro, colonna tre.",
+      "audio": "course/audio/08-02/m6.mp3",
+      "durationMs": 9288,
+      "markers": [
+        {
+          "mark": "m6",
+          "atMs": 8278
+        }
+      ],
+      "scene": [
+        "pulisci",
+        "colora candidato r6c1 5 arancio",
+        "colora candidato r6c3 5 arancio",
+        "colora candidato r8c3 5 arancio",
+        "note r4c3: 3 4 5",
+        "togli r4c3: 5"
+      ]
+    },
+    {
+      "text": "Riepilogo: due ALS, una cifra collegante che non può essere vera in tutti e due, una cifra comune. Chi vede tutte le caselle con la cifra comune la perde.",
+      "audio": "course/audio/08-02/m7.mp3",
+      "durationMs": 10824,
+      "markers": [
+        {
+          "mark": "m7",
+          "atMs": 10444
+        }
+      ],
+      "scene": [
+        "pulisci"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Che cos'è la cifra collegante dell'ALS-XZ?",
+      "choices": [
+        "una cifra con una sola casella",
+        "una cifra le cui caselle nei due insiemi si vedono tutte tra loro",
+        "una cifra scritta"
+      ],
+      "correct": 1,
+      "why": "Così può essere vera in uno solo dei due insiemi."
+    },
+    {
+      "q": "Se la cifra collegante manca in un insieme, che cosa succede in quell'insieme?",
+      "choices": [
+        "non succede nulla",
+        "si svuota",
+        "diventa bloccato e contiene la cifra comune"
+      ],
+      "correct": 2,
+      "why": "Con una cifra in meno, le altre riempiono le caselle."
+    },
+    {
+      "q": "Chi perde la cifra comune?",
+      "choices": [
+        "tutta la griglia",
+        "le caselle dei due insiemi",
+        "le caselle che vedono tutte le sue caselle nei due insiemi"
+      ],
+      "correct": 2,
+      "why": "Una di quelle caselle è vera, e chi la vede non può averla."
+    }
+  ]
+}
