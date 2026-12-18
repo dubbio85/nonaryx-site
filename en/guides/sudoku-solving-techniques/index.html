@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudoku techniques: from hidden single to X-Wing | Nonaryx</title>
+<meta name="description" content="Naked single, hidden single, pairs, pointing candidates and X-Wing: logical techniques in plain words.">
+<meta name="theme-color" content="#0d0f24">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://nonaryx.it/en/guides/sudoku-solving-techniques/">
+<link rel="alternate" hreflang="it" href="https://nonaryx.it/guide/tecniche-sudoku/">
+<link rel="alternate" hreflang="en" href="https://nonaryx.it/en/guides/sudoku-solving-techniques/">
+<link rel="alternate" hreflang="x-default" href="https://nonaryx.it/guide/tecniche-sudoku/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sudoku techniques: from hidden single to X-Wing | Nonaryx">
+<meta property="og:description" content="Naked single, hidden single, pairs, pointing candidates and X-Wing: logical techniques in plain words.">
+<meta property="og:url" content="https://nonaryx.it/en/guides/sudoku-solving-techniques/">
+<meta property="og:image" content="https://nonaryx.it/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Nonaryx","item":"https://nonaryx.it/en/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://nonaryx.it/en/guides/"},{"@type":"ListItem","position":3,"name":"Sudoku techniques: from hidden single to X-Wing","item":"https://nonaryx.it/en/guides/sudoku-solving-techniques/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Sudoku solving techniques","description":"Naked single, hidden single, pairs, pointing candidates and X-Wing: logical techniques in plain words.","inLanguage":"en","datePublished":"2026-12-18","dateModified":"2026-12-18","mainEntityOfPage":"https://nonaryx.it/en/guides/sudoku-solving-techniques/","image":"https://nonaryx.it/og-image.png","author":{"@type":"Organization","name":"Nonaryx","url":"https://nonaryx.it/"},"publisher":{"@type":"Organization","name":"Nonaryx","logo":{"@type":"ImageObject","url":"https://nonaryx.it/icon-256.png"}}}</script>
+<link rel="stylesheet" href="/nonaryx.css?v=20261218a">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nx-top"><div class="wrap">
+  <a class="nx-brand" href="/en/" aria-label="Nonaryx"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="8" height="8" rx="2.5" fill="#fbbf24"/><rect x="11" y="1" width="8" height="8" rx="2.5" fill="#f59e0b"/><rect x="21" y="1" width="8" height="8" rx="2.5" fill="#ec4899"/><rect x="1" y="11" width="8" height="8" rx="2.5" fill="#f472b6"/><rect x="11" y="11" width="8" height="8" rx="2.5" fill="#ec4899"/><rect x="21" y="11" width="8" height="8" rx="2.5" fill="#8b5cf6"/><rect x="1" y="21" width="8" height="8" rx="2.5" fill="#8b5cf6"/><rect x="11" y="21" width="8" height="8" rx="2.5" fill="#6366f1"/><rect x="21" y="21" width="8" height="8" rx="2.5" fill="#22d3ee"/></svg>Nonaryx</a>
+  <nav class="nx-nav" aria-label="Nonaryx"><a href="/en/sudoku/">Sudoku</a><a href="/en/guides/">Guides</a><a href="https://app.nonaryx.it/">Nonaryx AI</a><a class="lang" href="/guide/tecniche-sudoku/" data-setlang="it" hreflang="it">IT</a></nav>
+</div></header>
+<main id="main" class="wrap prose">
+<article>
+<h1>Sudoku solving techniques</h1>
+<p><strong>Candidates</strong> are the numbers a cell can still hold. Every technique narrows them down until one is left. Here are the main ones, easiest first.</p>
+<h2>Naked single</h2><p>A cell has only one candidate: the other eight numbers are already in its row, column or box. That number goes there.</p>
+<h2>Hidden single</h2><p>In a row, column or box, a number fits in only one cell, even if that cell has other candidates. The number goes there.</p>
+<h2>Naked pair</h2><p>Two cells in the same group have the same two candidates, say 2 and 7. Those two cells will take 2 and 7, so you can remove them from the rest of the group.</p>
+<h2>Pointing candidates</h2><p>If, inside a box, a number can only sit on one row (or column), you can remove it from the rest of that row (or column) outside the box.</p>
+<h2>X-Wing</h2><p>A number fits in only two cells of one row, and in another row only in the same two columns. The four cells form a rectangle: the number will take two opposite corners. So you can remove it from the rest of those two columns. It also works with rows and columns swapped.</p>
+<h2>Which to use first</h2><p>Always look for singles first. Move on to pairs and pointing candidates only when there are none left, and keep the X-Wing for the toughest puzzles.</p>
+<p class="actions"><a class="btn" href="/sudoku/app/">Play now in your browser</a><a class="btn ghost" href="/en/sudoku/">About Sudoku Nonaryx</a></p>
+<h2>More guides</h2>
+<ul><li><a href="/en/guides/how-to-play-sudoku/">How to play Sudoku</a></li><li><a href="/en/guides/hard-sudoku/">How to solve a hard Sudoku</a></li></ul>
+</article>
+</main>
+<footer class="nx-foot"><div class="wrap">
+  <a href="/en/">Nonaryx home</a>
+  <a href="/en/sudoku/">Sudoku</a>
+  <a href="https://app.nonaryx.it/">Nonaryx AI</a>
+  <a href="/en/guides/">Sudoku guides</a>
+  <a href="/en/faq/">FAQ</a>
+  <a href="/en/about/">About us</a>
+  <a href="/classifica/">Sudoku leaderboard</a>
+  <a href="/regole.html">Community rules</a>
+  <a href="/bot/privacy.html">Nonaryx AI privacy</a>
+  <a href="/condizioni.html">Terms of Use</a>
+  <a href="/privacy.html">Sudoku privacy policy</a>
+  <a href="/cookie.html">Cookies</a>
+  <small>Google Play and the Google Play logo are trademarks of Google LLC.</small>
+</div></footer>
+<script src="/nonaryx.js?v=20261218a"></script>
+</body>
+</html>

@@ -1,3 +1,8 @@
+// La lingua scelta col tasto viene ricordata.
+document.querySelectorAll('a[data-setlang]').forEach(function (a) {
+  a.addEventListener('click', function () { try { localStorage.setItem('nx-lang', a.dataset.setlang); } catch (e) {} });
+});
+
 // Italiano o inglese: segue il telefono, e il tasto in alto cambia al volo.
 (function () {
   var els = document.querySelectorAll('[data-en]'), alts = document.querySelectorAll('[data-en-alt]');
@@ -5,6 +10,18 @@
   if (!button) return;
   els.forEach(function (e) { e.dataset.it = e.textContent; });
   alts.forEach(function (e) { e.dataset.itAlt = e.alt; });
+  var alternate = document.querySelector('link[rel="alternate"][hreflang="en"]');
+  if (alternate) {
+    // La pagina ha un indirizzo inglese tutto suo: niente traduzione sul posto.
+    var path = new URL(alternate.href).pathname;
+    var go = function () { location.assign(path + location.search + location.hash); };
+    var choice = null;
+    try { choice = localStorage.getItem('nx-lang'); } catch (e) {}
+    if (choice === 'en') { location.replace(path + location.search + location.hash); return; }
+    button.hidden = false;
+    button.onclick = function () { try { localStorage.setItem('nx-lang', 'en'); } catch (e) {} go(); };
+    return;
+  }
   var saved = null;
   try { saved = localStorage.getItem('nx-lang'); } catch (e) {}
   var lang = saved || (/^it|^sc/i.test(navigator.language || 'it') ? 'it' : 'en');

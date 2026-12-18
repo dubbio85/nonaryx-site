@@ -1,0 +1,23 @@
+# Nonaryx
+
+> Nonaryx (nonaryx.it) is an Italian project by Francesco Flore with two apps: Sudoku Nonaryx, a free sudoku game, and Nonaryx AI, a pay-as-you-go artificial intelligence creation service.
+
+- Sudoku Nonaryx: free in the browser and on Android (Google Play). Five difficulty levels, daily challenge, world leaderboard, lessons, duels with friends.
+- Nonaryx AI: music, images, video, voice, documents and chat. Used through the Telegram bot @nonaryxBot or at https://app.nonaryx.it/. Paid with prepaid credits (PayPal).
+- Contact: info@nonaryx.it
+
+## Pages
+
+- [Home](https://nonaryx.it/en/)
+- [Sudoku Nonaryx](https://nonaryx.it/en/sudoku/)
+- [FAQ](https://nonaryx.it/en/faq/)
+- [About](https://nonaryx.it/en/about/)
+- [How to play Sudoku](https://nonaryx.it/en/guides/how-to-play-sudoku/): Sudoku rules explained simply, with a method to solve your first puzzle.
+- [Sudoku solving techniques](https://nonaryx.it/en/guides/sudoku-solving-techniques/): Naked single, hidden single, pairs, pointing candidates and X-Wing: logical techniques in plain words.
+- [How to solve a hard Sudoku](https://nonaryx.it/en/guides/hard-sudoku/): A five-step method for tackling hard puzzles without guessing.
+
+## Italiano
+
+- [Home](https://nonaryx.it/)
+- [Guide al Sudoku](https://nonaryx.it/guide/)
+- [Domande frequenti](https://nonaryx.it/faq/)

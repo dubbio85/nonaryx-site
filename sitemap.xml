@@ -1,11 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nonaryx.it/</loc></url>
-  <url><loc>https://nonaryx.it/sudoku/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://nonaryx.it/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/"/></url>
+  <url><loc>https://nonaryx.it/en/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/"/></url>
+  <url><loc>https://nonaryx.it/sudoku/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/sudoku/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/sudoku/"/></url>
+  <url><loc>https://nonaryx.it/en/sudoku/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/sudoku/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/sudoku/"/></url>
+  <url><loc>https://nonaryx.it/guide/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/guide/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/guides/"/></url>
+  <url><loc>https://nonaryx.it/en/guides/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/guide/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/guides/"/></url>
+  <url><loc>https://nonaryx.it/guide/come-si-gioca-a-sudoku/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/guide/come-si-gioca-a-sudoku/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/guides/how-to-play-sudoku/"/></url>
+  <url><loc>https://nonaryx.it/en/guides/how-to-play-sudoku/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/guide/come-si-gioca-a-sudoku/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/guides/how-to-play-sudoku/"/></url>
+  <url><loc>https://nonaryx.it/guide/tecniche-sudoku/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/guide/tecniche-sudoku/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/guides/sudoku-solving-techniques/"/></url>
+  <url><loc>https://nonaryx.it/en/guides/sudoku-solving-techniques/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/guide/tecniche-sudoku/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/guides/sudoku-solving-techniques/"/></url>
+  <url><loc>https://nonaryx.it/guide/sudoku-difficile/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/guide/sudoku-difficile/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/guides/hard-sudoku/"/></url>
+  <url><loc>https://nonaryx.it/en/guides/hard-sudoku/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/guide/sudoku-difficile/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/guides/hard-sudoku/"/></url>
+  <url><loc>https://nonaryx.it/faq/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/faq/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/faq/"/></url>
+  <url><loc>https://nonaryx.it/en/faq/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/faq/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/faq/"/></url>
+  <url><loc>https://nonaryx.it/chi-siamo/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/chi-siamo/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/about/"/></url>
+  <url><loc>https://nonaryx.it/en/about/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="it" href="https://nonaryx.it/chi-siamo/"/><xhtml:link rel="alternate" hreflang="en" href="https://nonaryx.it/en/about/"/></url>
   <url><loc>https://nonaryx.it/sudoku/app/</loc></url>
   <url><loc>https://nonaryx.it/classifica/</loc></url>
   <url><loc>https://nonaryx.it/aggiornamenti/</loc></url>
-  <url><loc>https://nonaryx.it/bot/</loc></url>
   <url><loc>https://nonaryx.it/regole.html</loc></url>
   <url><loc>https://nonaryx.it/condizioni.html</loc></url>
   <url><loc>https://nonaryx.it/privacy.html</loc></url>
